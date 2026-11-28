@@ -566,7 +566,7 @@
   "smn:temperaturas extremas calor - alerta amarilla": {
    "nivel": 1,
    "nombre": "ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-11-27T18:20:33.616015-03:00"
   }
  },
@@ -578,7 +578,7 @@
    "rafaga_max": 29.2
   },
   "motivo": "Alerta amarilla del SMN por ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR (hasta hoy 20:44)",
-  "ausente": 0
+  "ausente": 1
  },
  "ultimo_envio": {
   "fecha": "2026-11-28T20:40:19.239864-03:00",
