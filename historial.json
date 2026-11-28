@@ -515,5 +515,30 @@
    "escenarios": 82,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-11-28T16:10:26.364136-03:00",
+  "aviso": "baja",
+  "id": "int:calor",
+  "fuente": "pronostico",
+  "fenomeno": "calor",
+  "nivel": 1,
+  "desde": "2026-11-29T00:00:00-03:00",
+  "hasta": "2026-12-01T00:00:00-03:00",
+  "comunas": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "max": {
+   "tmax": 35.5
+  },
+  "prob": {
+   "nivel": 38,
+   "amarillo": 38,
+   "escenarios": 82,
+   "confianza": "media"
+  }
  }
 ]
