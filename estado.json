@@ -288,9 +288,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261128135511_Tormenta_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_28_1734_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_28_1824_cap_es.xml": {
    "caba": false
   }
@@ -311,7 +308,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-11-28T16:10:27.018795-03:00",
+  "ultimo": "2026-11-28T16:40:22.524268-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 45.4
@@ -320,8 +317,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-11-28T16:10:27.018755-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR (hasta hoy 20:44)\n16:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 45 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 45 km/h (sin alerta)\n🌡️ 32° ahora · mínima 27°\n\nHora por hora (máx. en la Ciudad):\n16h 🌤️ 0,0 mm · 💨 45 km/h\n17h 🌤️ 0,0 mm · 💨 44 km/h\n18h 🌤️ 0,0 mm · 💨 41 km/h\n19h 🌤️ 0,0 mm · 💨 41 km/h\n20h 🌤️ 0,0 mm · 💨 29 km/h\n21h 🌤️ 0,0 mm · 💨 19 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-11-28T16:40:22.524151-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR (hasta hoy 20:44)\n16:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 45 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 45 km/h (sin alerta)\n🌡️ 32° ahora · mínima 27°\n\nHora por hora (máx. en la Ciudad):\n16h 🌤️ 0,0 mm · 💨 45 km/h\n17h 🌤️ 0,0 mm · 💨 44 km/h\n18h 🌤️ 0,0 mm · 💨 41 km/h\n19h 🌤️ 0,0 mm · 💨 41 km/h\n20h 🌤️ 0,0 mm · 💨 29 km/h\n21h 🌤️ 0,0 mm · 💨 19 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-11-28",
  "tg_offset": 253065130,
