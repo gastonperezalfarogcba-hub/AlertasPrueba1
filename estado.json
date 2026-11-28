@@ -293,22 +293,22 @@
   }
  },
  "eventos": {
-  "smn:temperaturas extremas calor - alerta amarilla": {
-   "nivel": 1,
-   "nombre": "ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR",
-   "ausente": 0,
-   "notificado": "2026-11-27T18:20:33.616015-03:00"
-  },
   "int:calor": {
    "nivel": 2,
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
    "notificado": "2026-11-28T09:50:25.787806-03:00"
+  },
+  "smn:temperaturas extremas calor - alerta amarilla": {
+   "nivel": 1,
+   "nombre": "ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR",
+   "ausente": 0,
+   "notificado": "2026-11-27T18:20:33.616015-03:00"
   }
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-11-28T14:30:27.832349-03:00",
+  "ultimo": "2026-11-28T15:10:21.413189-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 46.8
@@ -317,8 +317,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-11-28T14:30:27.832158-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR (hasta hoy 20:44)\n14:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 40 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 47 km/h (sin alerta)\n🌡️ 32° ahora · mínima 29°\n\nHora por hora (máx. en la Ciudad):\n14h 🌤️ 0,0 mm · 💨 40 km/h\n15h 🌤️ 0,0 mm · 💨 46 km/h\n16h 🌤️ 0,0 mm · 💨 47 km/h\n17h 🌤️ 0,0 mm · 💨 43 km/h\n18h 🌤️ 0,0 mm · 💨 41 km/h\n19h 🌤️ 0,0 mm · 💨 39 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-11-28T15:10:21.413057-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR (hasta hoy 20:44)\n15:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 46 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 47 km/h (sin alerta)\n🌡️ 32° ahora · mínima 28°\n\nHora por hora (máx. en la Ciudad):\n15h 🌤️ 0,0 mm · 💨 46 km/h\n16h 🌤️ 0,0 mm · 💨 47 km/h\n17h 🌤️ 0,0 mm · 💨 43 km/h\n18h 🌤️ 0,0 mm · 💨 41 km/h\n19h 🌤️ 0,0 mm · 💨 39 km/h\n20h 🌤️ 0,0 mm · 💨 31 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-11-28",
  "tg_offset": 253065130,
