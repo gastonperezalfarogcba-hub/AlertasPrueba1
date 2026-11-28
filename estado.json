@@ -587,7 +587,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-11-28T18:11:25.873100-03:00",
+  "ultimo": "2026-11-28T18:40:18.786058-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 41.4
@@ -596,8 +596,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-11-28T18:11:25.872989-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR (hasta hoy 20:44)\n18:11 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 41 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 41 km/h (sin alerta)\n🌡️ 30° ahora · mínima 26°\n\nHora por hora (máx. en la Ciudad):\n18h 🌤️ 0,0 mm · 💨 41 km/h\n19h 🌤️ 0,0 mm · 💨 41 km/h\n20h 🌤️ 0,0 mm · 💨 29 km/h\n21h 🌤️ 0,0 mm · 💨 19 km/h\n22h 🌤️ 0,0 mm · 💨 20 km/h\n23h 🌤️ 0,0 mm · 💨 18 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-11-28T18:40:18.785944-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR (hasta hoy 20:44)\n18:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 41 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 41 km/h (sin alerta)\n🌡️ 30° ahora · mínima 26°\n\nHora por hora (máx. en la Ciudad):\n18h 🌤️ 0,0 mm · 💨 41 km/h\n19h 🌤️ 0,0 mm · 💨 41 km/h\n20h 🌤️ 0,0 mm · 💨 29 km/h\n21h 🌤️ 0,0 mm · 💨 19 km/h\n22h 🌤️ 0,0 mm · 💨 20 km/h\n23h 🌤️ 0,0 mm · 💨 18 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-11-28",
  "tg_offset": 253065130,
