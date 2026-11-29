@@ -487,10 +487,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-11-28T21:00:33.821455-03:00",
-  "texto": "📡 Seguimiento finalizado\nYa no hay alertas vigentes para la Ciudad. Se dejan de enviar los partes cada 30 minutos."
+  "fecha": "2026-11-29T08:00:30.214534-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMartes 01/12 · 21° / 31° · 💧 66 %\n   🟡 Tormentas: tormentas (probabilidad 66 %) · Toda la Ciudad\n   confianza media\nMiércoles 02/12 · 15° / 23° · 💧 67 %\nJueves 03/12 · 11° / 25°\nViernes 04/12 · 15° / 30°\nSábado 05/12 · 20° / 31°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-11-28",
+ "resumen_fecha": "2026-11-29",
  "tg_offset": 253065130,
  "lluvia": {
   "estado": "seco",
@@ -715,5 +715,5 @@
    }
   }
  },
- "resumen_turno": "2026-11-28@20"
+ "resumen_turno": "2026-11-29@8"
 }
