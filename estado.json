@@ -474,12 +474,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261129084711_Viento_Patagonia_alertas_alertas_6.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_1857_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_1858_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_1903_cap_es.xml": {
    "caba": false
   },
@@ -506,9 +500,18 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_2038_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_2104_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
+  "int:tormenta": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-11-29T18:10:23.191840-03:00"
+  },
   "int:calor": {
    "nivel": 1,
    "nombre": "Temperaturas extremas · calor",
@@ -526,8 +529,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-11-29T15:20:25.925616-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: 01/12 12:00 a 01/12 15:00\n📍 Dónde: Comunas 1, 2, 13, 14 (aprox.)\n🌧️ Acumulado hasta 42 mm en 12 h (máx. 25,5 mm en 1 h)\n🧮 WRF-SMN 42 mm 🟡 · Open-Meteo 0 mm ⚪ · más lluvia en Comunas 1, 2, 3 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-11-29T18:10:23.191711-03:00",
+  "texto": "🟡 ALERTA AMARILLA · Tormentas\n📊 Por pronóstico (no oficial)\n🕒 Cuándo: 01/12 17:00 a 01/12 18:00\n📍 Dónde: Comunas 9, 10, 11 (aprox.)\n⛈️ Tormentas\n\nAbrir las alertas en el tablero"
  },
  "resumen_fecha": "2026-11-29",
  "tg_offset": 253065130,
