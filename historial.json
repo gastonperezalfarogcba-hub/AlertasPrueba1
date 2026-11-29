@@ -546,5 +546,31 @@
   "aviso": "fin",
   "id": "smn:temperaturas extremas calor - alerta amarilla",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-11-29T15:20:25.925716-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-01T12:00:00-03:00",
+  "hasta": "2026-12-01T15:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   13,
+   14
+  ],
+  "max": {
+   "lluvia_12h": 42.4,
+   "lluvia_1h": 25.5
+  },
+  "prob": {
+   "nivel": 0,
+   "amarillo": 0,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]

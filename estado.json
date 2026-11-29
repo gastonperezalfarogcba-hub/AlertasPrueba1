@@ -473,6 +473,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261129084711_Viento_Patagonia_alertas_alertas_6.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_1812_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -481,14 +484,20 @@
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
    "notificado": "2026-11-28T16:10:26.364152-03:00"
+  },
+  "int:lluvia": {
+   "nivel": 1,
+   "nombre": "Lluvias",
+   "ausente": 0,
+   "notificado": "2026-11-29T15:20:25.925729-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-11-29T08:00:30.214534-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMartes 01/12 · 21° / 31° · 💧 66 %\n   🟡 Tormentas: tormentas (probabilidad 66 %) · Toda la Ciudad\n   confianza media\nMiércoles 02/12 · 15° / 23° · 💧 67 %\nJueves 03/12 · 11° / 25°\nViernes 04/12 · 15° / 30°\nSábado 05/12 · 20° / 31°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-11-29T15:20:25.925616-03:00",
+  "texto": "🟡 ALERTA AMARILLA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: 01/12 12:00 a 01/12 15:00\n📍 Dónde: Comunas 1, 2, 13, 14 (aprox.)\n🌧️ Acumulado hasta 42 mm en 12 h (máx. 25,5 mm en 1 h)\n🧮 WRF-SMN 42 mm 🟡 · Open-Meteo 0 mm ⚪ · más lluvia en Comunas 1, 2, 3 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-11-29",
  "tg_offset": 253065130,
@@ -497,7 +506,7 @@
   "seco_desde": "2026-11-21T19:10:20.349896-03:00"
  },
  "ensambles": {
-  "calculado": "2026-11-29T14:20:25.041977-03:00",
+  "calculado": "2026-11-29T15:20:24.577440-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -518,7 +527,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 24,
+    "amarillo": 26,
     "naranja": 2,
     "rojo": 0,
     "escenarios": 82
@@ -571,7 +580,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 24,
+     "amarillo": 26,
      "naranja": 2,
      "rojo": 0,
      "escenarios": 82
@@ -597,7 +606,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 7,
+     "amarillo": 9,
      "naranja": 2,
      "rojo": 0,
      "escenarios": 82
