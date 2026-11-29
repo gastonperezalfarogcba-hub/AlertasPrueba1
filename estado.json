@@ -485,20 +485,23 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_1858_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_1903_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
-  "int:lluvia": {
-   "nivel": 1,
-   "nombre": "Lluvias",
-   "ausente": 0,
-   "notificado": "2026-11-29T15:20:25.925729-03:00"
-  },
   "int:calor": {
    "nivel": 1,
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
    "notificado": "2026-11-28T16:10:26.364152-03:00"
+  },
+  "int:lluvia": {
+   "nivel": 1,
+   "nombre": "Lluvias",
+   "ausente": 0,
+   "notificado": "2026-11-29T15:20:25.925729-03:00"
   }
  },
  "seguimiento": {
