@@ -591,5 +591,11 @@
    "granizo": false
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-11-29T22:10:20.732672-03:00",
+  "aviso": "fin",
+  "id": "int:lluvia",
+  "nivel": 0
  }
 ]
