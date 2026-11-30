@@ -728,6 +728,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_30_0028_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_30_0042_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -746,7 +749,7 @@
   "int:lluvia": {
    "nivel": 1,
    "nombre": "Lluvias",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-11-29T15:20:25.925729-03:00"
   }
  },
