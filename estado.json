@@ -1782,9 +1782,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261201122851_Tormenta_Patagonia_alertas_alertas_97.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1843_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1854_cap_es.xml": {
    "caba": false
   },
@@ -1807,6 +1804,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_2017_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_2041_cap_es.xml": {
    "caba": false
   }
  },
