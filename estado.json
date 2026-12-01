@@ -755,6 +755,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1131_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1211_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1213_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -769,8 +775,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-01T08:20:32.697802-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 1,6 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 14 h aprox. · hasta 5 mm más (Comuna 9)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-01T09:20:28.498382-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 1,6 mm/h en Comuna 8)\n🛩️ Aeroparque (09:00, observado): lluvia débil\n🛩️ San Fernando (09:00, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 15 h aprox. · hasta 5 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-01",
  "tg_offset": 253065130,
@@ -779,11 +785,11 @@
   "seco_desde": "2026-12-01T07:00:29.478120-03:00",
   "anticipado": "2026-12-01T07:11:54.812623-03:00",
   "desde": "2026-12-01T07:20:25.657427-03:00",
-  "ultimo": "2026-12-01T08:20:32.697873-03:00",
+  "ultimo": "2026-12-01T09:20:28.498536-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-01T08:20:31.807064-03:00",
+  "calculado": "2026-12-01T09:20:25.272970-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -961,7 +967,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 16,
+     "amarillo": 21,
      "naranja": 1,
      "rojo": 1,
      "escenarios": 82
@@ -987,7 +993,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 15,
+     "amarillo": 20,
      "naranja": 1,
      "rojo": 1,
      "escenarios": 82
