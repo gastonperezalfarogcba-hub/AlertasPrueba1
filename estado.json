@@ -805,17 +805,20 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-11-30T22:00:29.733124-03:00",
-  "texto": "✅ FINALIZÓ · Viento · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-01T05:20:31.292659-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 1,5 mm/h en Comuna 1)\n⏳ Próximas horas: lluvia hasta las 09 h aprox. · hasta 3 mm más (Comuna 1)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-11-30",
  "tg_offset": 253065130,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-11-21T19:10:20.349896-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-11-21T19:10:20.349896-03:00",
+  "desde": "2026-12-01T05:20:31.292810-03:00",
+  "ultimo": "2026-12-01T05:20:31.292814-03:00",
+  "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-01T04:20:31.446727-03:00",
+  "calculado": "2026-12-01T05:20:24.240630-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
