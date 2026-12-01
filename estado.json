@@ -6,9 +6,6 @@
   "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87544_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1213_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1223_cap_es.xml": {
    "caba": false
   },
@@ -1818,7 +1815,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-01T10:21:12.855653-03:00",
+  "calculado": "2026-12-01T11:20:20.884126-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
