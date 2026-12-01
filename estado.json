@@ -769,10 +769,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-01T07:20:25.657294-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 1,0 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 13 h aprox. · hasta 4 mm más (Comuna 8)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-01T08:00:26.879925-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nJueves 03/12 · 10° / 24°\nViernes 04/12 · 14° / 31°\nSábado 05/12 · 20° / 31°\nDomingo 06/12 · 19° / 33° · 💧 35 %\nLunes 07/12 · 21° / 36°\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-11-30",
+ "resumen_fecha": "2026-12-01",
  "tg_offset": 253065130,
  "lluvia": {
   "estado": "lloviendo",
@@ -1001,5 +1001,5 @@
    }
   }
  },
- "resumen_turno": "2026-11-30@20"
+ "resumen_turno": "2026-12-01@8"
 }
