@@ -1782,9 +1782,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261201122851_Tormenta_Patagonia_alertas_alertas_97.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1615_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1656_cap_es.xml": {
    "caba": false
   },
@@ -1798,6 +1795,12 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1805_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1810_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1813_cap_es.xml": {
    "caba": false
   }
  },
@@ -1813,18 +1816,21 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-01T15:00:29.491574-03:00",
-  "texto": "🌂 AVISO · Se espera lluvia en la próxima hora\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 2,2 mm/h en Comuna 12)\n🛩️ Ezeiza (14:00, observado): lluvia débil\n\nVer el radar en el tablero"
+  "fecha": "2026-12-01T15:20:34.003417-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 2,2 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 18 h aprox. · hasta 3 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-01",
  "tg_offset": 253065130,
  "lluvia": {
-  "estado": "anticipado",
+  "estado": "lloviendo",
   "seco_desde": "2026-12-01T14:30:26.196921-03:00",
-  "anticipado": "2026-12-01T15:00:29.491706-03:00"
+  "anticipado": "2026-12-01T15:00:29.491706-03:00",
+  "desde": "2026-12-01T15:20:34.003531-03:00",
+  "ultimo": "2026-12-01T15:20:34.003535-03:00",
+  "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-01T14:20:36.185179-03:00",
+  "calculado": "2026-12-01T15:20:26.669322-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
