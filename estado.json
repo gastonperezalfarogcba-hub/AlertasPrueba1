@@ -1804,8 +1804,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-01T11:40:21.703129-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (11:00, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 17 h aprox. · hasta 2 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-01T13:00:38.688952-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (12:55, observado): lluvia\n🛩️ San Fernando (12:45, observado): lluvia\n🛩️ El Palomar (12:24, observado): lluvia\n⏳ Próximas horas: lluvia hasta las 18 h aprox. · hasta 3 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-01",
  "tg_offset": 253065130,
@@ -1814,8 +1814,8 @@
   "seco_desde": "2026-12-01T07:00:29.478120-03:00",
   "anticipado": "2026-12-01T07:11:54.812623-03:00",
   "desde": "2026-12-01T07:20:25.657427-03:00",
-  "ultimo": "2026-12-01T11:40:21.703293-03:00",
-  "secos": 1
+  "ultimo": "2026-12-01T13:00:38.689072-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-01T12:20:25.211904-03:00",
