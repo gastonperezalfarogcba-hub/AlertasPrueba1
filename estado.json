@@ -1810,14 +1810,15 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-01T14:30:26.196801-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 07:20.\nInformación, no es una alerta."
+  "fecha": "2026-12-01T15:00:29.491574-03:00",
+  "texto": "🌂 AVISO · Se espera lluvia en la próxima hora\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 2,2 mm/h en Comuna 12)\n🛩️ Ezeiza (14:00, observado): lluvia débil\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-01",
  "tg_offset": 253065130,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-01T14:30:26.196921-03:00"
+  "estado": "anticipado",
+  "seco_desde": "2026-12-01T14:30:26.196921-03:00",
+  "anticipado": "2026-12-01T15:00:29.491706-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-01T14:20:36.185179-03:00",
