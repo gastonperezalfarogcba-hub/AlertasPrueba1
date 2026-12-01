@@ -6,12 +6,6 @@
   "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87544_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_2047_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_2051_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_2104_cap_es.xml": {
    "caba": false
   },
@@ -707,8 +701,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-01T19:11:34.395752-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Viento\n🏛️ Oficial SMN\n🕒 Cuándo: mañana 09:00 a mañana 14:59\n📍 Dónde: Toda la Ciudad\n\nEl área será afectada por vientos del sector sur, con velocidades entre 30 y 45 km/h con ráfagas que pueden alcanzar los 70 km/h.\nQué hacer: 1- Evitá salir. 2- Retirá o asegurá objetos que puedan ser arrastrados por el viento, como macetas, sillas o toldos. 3- Cerrá y alejate de puertas y ventanas. 4- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. 5- Tené…\nAlerta completa y recomendaciones en el SMN"
+  "fecha": "2026-12-01T20:00:41.336122-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nJueves 03/12 · 11° / 26°\nViernes 04/12 · 15° / 31°\nSábado 05/12 · 19° / 31°\nDomingo 06/12 · 19° / 35° · 💧 31 %\nLunes 07/12 · 19° / 32°\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-01",
  "tg_offset": 253065130,
@@ -935,5 +929,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-01@8"
+ "resumen_turno": "2026-12-01@20"
 }
