@@ -679,5 +679,11 @@
   "aviso": "fin",
   "id": "int:viento",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-01T16:20:30.342399-03:00",
+  "aviso": "fin",
+  "id": "int:tormenta",
+  "nivel": 0
  }
 ]

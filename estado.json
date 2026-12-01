@@ -1802,35 +1802,27 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1903_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_01_1909_cap_es.xml": {
+   "caba": false
   }
  },
- "eventos": {
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-11-29T23:00:24.795523-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-01T15:20:34.003417-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 2,2 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 18 h aprox. · hasta 3 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-01T16:20:30.901097-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 15:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-01",
  "tg_offset": 253065130,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-01T14:30:26.196921-03:00",
-  "anticipado": "2026-12-01T15:00:29.491706-03:00",
-  "desde": "2026-12-01T15:20:34.003531-03:00",
-  "ultimo": "2026-12-01T15:20:34.003535-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-01T16:20:30.901135-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-01T15:20:26.669322-03:00",
+  "calculado": "2026-12-01T16:20:28.299416-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1851,7 +1843,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 2,
+    "amarillo": 1,
     "naranja": 1,
     "rojo": 1,
     "escenarios": 82
@@ -1982,7 +1974,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 2,
+     "amarillo": 1,
      "naranja": 1,
      "rojo": 1,
      "escenarios": 82
@@ -2034,7 +2026,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 21,
+     "amarillo": 22,
      "naranja": 1,
      "rojo": 1,
      "escenarios": 82
