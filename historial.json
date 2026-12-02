@@ -714,5 +714,33 @@
   ],
   "max": null,
   "prob": null
+ },
+ {
+  "fecha": "2026-12-02T09:50:28.445761-03:00",
+  "aviso": "nueva",
+  "id": "int:calor",
+  "fuente": "pronostico",
+  "fenomeno": "calor",
+  "nivel": 1,
+  "desde": "2026-12-06T00:00:00-03:00",
+  "hasta": "2026-12-07T00:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "max": {
+   "tmax": 33.9
+  },
+  "prob": {
+   "nivel": 2,
+   "amarillo": 2,
+   "escenarios": 82,
+   "confianza": "baja"
+  }
  }
 ]
