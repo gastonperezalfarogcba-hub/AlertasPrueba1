@@ -663,9 +663,6 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261201211057_Viento_Llanura_alertas_alertas_9.xml": {
    "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_02_0708_cap_es.xml": {
-   "caba": false
   }
  },
  "eventos": {
@@ -690,7 +687,7 @@
   "seco_desde": "2026-12-01T16:20:30.901135-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-02T04:20:22.378157-03:00",
+  "calculado": "2026-12-02T05:20:23.635365-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
