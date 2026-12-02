@@ -246,7 +246,7 @@
   "int:calor": {
    "nivel": 1,
    "nombre": "Temperaturas extremas · calor",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-12-02T09:50:28.445778-03:00"
   }
  },
