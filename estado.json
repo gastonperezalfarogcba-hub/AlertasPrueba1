@@ -252,7 +252,7 @@
   "smn:viento": {
    "nivel": 1,
    "nombre": "Viento",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-12-01T19:11:34.395904-03:00"
   }
  },
@@ -264,7 +264,7 @@
    "rafaga_max": 51.1
   },
   "motivo": "Alerta amarilla del SMN por Viento (hasta hoy 14:59)",
-  "ausente": 0
+  "ausente": 1
  },
  "ultimo_envio": {
   "fecha": "2026-12-02T14:50:24.392041-03:00",
