@@ -243,32 +243,32 @@
   }
  },
  "eventos": {
-  "smn:viento": {
-   "nivel": 1,
-   "nombre": "Viento",
-   "ausente": 0,
-   "notificado": "2026-12-01T19:11:34.395904-03:00"
-  },
   "int:calor": {
    "nivel": 1,
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
    "notificado": "2026-12-02T09:50:28.445778-03:00"
+  },
+  "smn:viento": {
+   "nivel": 1,
+   "nombre": "Viento",
+   "ausente": 0,
+   "notificado": "2026-12-01T19:11:34.395904-03:00"
   }
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-02T13:30:26.540728-03:00",
+  "ultimo": "2026-12-02T14:20:20.419845-03:00",
   "prev": {
    "lluvia_max": 0,
-   "rafaga_max": 55.1
+   "rafaga_max": 51.1
   },
   "motivo": "Alerta amarilla del SMN por Viento (hasta hoy 14:59)",
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-02T13:30:26.540592-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Viento (hasta hoy 14:59)\n13:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 55 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 55 km/h (sin alerta)\n🌡️ 21° ahora · mínima 20°\n\nHora por hora (máx. en la Ciudad):\n13h 🌤️ 0,0 mm · 💨 55 km/h\n14h 🌤️ 0,0 mm · 💨 51 km/h\n15h 🌤️ 0,0 mm · 💨 50 km/h\n16h 🌤️ 0,0 mm · 💨 48 km/h\n17h 🌤️ 0,0 mm · 💨 48 km/h\n18h 🌤️ 0,0 mm · 💨 45 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-02T14:20:20.419697-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Viento (hasta hoy 14:59)\n14:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 51 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 51 km/h (sin alerta)\n🌡️ 22° ahora · mínima 19°\n\nHora por hora (máx. en la Ciudad):\n14h 🌤️ 0,0 mm · 💨 51 km/h\n15h 🌤️ 0,0 mm · 💨 50 km/h\n16h 🌤️ 0,0 mm · 💨 48 km/h\n17h 🌤️ 0,0 mm · 💨 48 km/h\n18h 🌤️ 0,0 mm · 💨 45 km/h\n19h 🌤️ 0,0 mm · 💨 46 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-02",
  "tg_offset": 253065130,
@@ -277,7 +277,7 @@
   "seco_desde": "2026-12-01T16:20:30.901135-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-02T13:21:08.562025-03:00",
+  "calculado": "2026-12-02T14:20:19.731006-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
