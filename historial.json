@@ -742,5 +742,11 @@
    "escenarios": 82,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-02T15:10:27.000820-03:00",
+  "aviso": "fin",
+  "id": "smn:viento",
+  "nivel": 0
  }
 ]
