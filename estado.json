@@ -309,7 +309,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-02T07:00:31.290992-03:00",
+  "ultimo": "2026-12-02T08:16:59.334573-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 62.3
@@ -318,10 +318,10 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-02T07:00:31.290878-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Viento (hasta hoy 14:59)\n07:00 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 58 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 62 km/h (sin alerta)\n🌡️ 18° ahora · mínima 16°\n\nHora por hora (máx. en la Ciudad):\n07h 🌤️ 0,0 mm · 💨 58 km/h\n08h 🌤️ 0,0 mm · 💨 60 km/h\n09h 🌤️ 0,0 mm · 💨 58 km/h\n10h 🌤️ 0,0 mm · 💨 58 km/h\n11h 🌤️ 0,0 mm · 💨 62 km/h\n12h 🌤️ 0,0 mm · 💨 62 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-02T08:16:59.957714-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nViernes 04/12 · 14° / 30°\nSábado 05/12 · 19° / 31°\nDomingo 06/12 · 20° / 34°\nLunes 07/12 · 19° / 33°\nMartes 08/12 · 19° / 29°\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-01",
+ "resumen_fecha": "2026-12-02",
  "tg_offset": 253065130,
  "lluvia": {
   "estado": "seco",
@@ -546,5 +546,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-01@20"
+ "resumen_turno": "2026-12-02@8"
 }
