@@ -243,17 +243,17 @@
   }
  },
  "eventos": {
-  "int:calor": {
-   "nivel": 1,
-   "nombre": "Temperaturas extremas · calor",
-   "ausente": 0,
-   "notificado": "2026-12-02T09:50:28.445778-03:00"
-  },
   "smn:viento": {
    "nivel": 1,
    "nombre": "Viento",
    "ausente": 0,
    "notificado": "2026-12-01T19:11:34.395904-03:00"
+  },
+  "int:calor": {
+   "nivel": 1,
+   "nombre": "Temperaturas extremas · calor",
+   "ausente": 0,
+   "notificado": "2026-12-02T09:50:28.445778-03:00"
   }
  },
  "seguimiento": {
@@ -277,7 +277,7 @@
   "seco_desde": "2026-12-01T16:20:30.901135-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-02T12:20:24.214509-03:00",
+  "calculado": "2026-12-02T13:21:08.562025-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
