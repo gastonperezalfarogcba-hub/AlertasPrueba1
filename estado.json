@@ -664,9 +664,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261201211057_Viento_Llanura_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_02_0209_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_02_0242_cap_es.xml": {
    "caba": false
   },
@@ -696,7 +693,7 @@
   "seco_desde": "2026-12-01T16:20:30.901135-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-01T23:21:06.361146-03:00",
+  "calculado": "2026-12-02T00:20:21.332959-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -717,9 +714,9 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 2,
-    "naranja": 2,
-    "rojo": 2,
+    "amarillo": 15,
+    "naranja": 10,
+    "rojo": 6,
     "escenarios": 82
    },
    "frio": {
@@ -730,32 +727,6 @@
    }
   },
   "dias": {
-   "2026-12-01": {
-    "lluvia": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "viento": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "calor": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "frio": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    }
-   },
    "2026-12-02": {
     "lluvia": {
      "amarillo": 0,
@@ -764,7 +735,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -875,8 +846,8 @@
     },
     "calor": {
      "amarillo": 15,
-     "naranja": 2,
-     "rojo": 2,
+     "naranja": 10,
+     "rojo": 6,
      "escenarios": 82
     },
     "frio": {
@@ -900,9 +871,35 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 15,
-     "naranja": 2,
-     "rojo": 2,
+     "amarillo": 27,
+     "naranja": 10,
+     "rojo": 6,
+     "escenarios": 82
+    },
+    "frio": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    }
+   },
+   "2026-12-08": {
+    "lluvia": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "viento": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "calor": {
+     "amarillo": 21,
+     "naranja": 9,
+     "rojo": 5,
      "escenarios": 82
     },
     "frio": {
