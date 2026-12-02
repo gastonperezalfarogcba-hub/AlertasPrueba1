@@ -242,20 +242,13 @@
    "caba": false
   }
  },
- "eventos": {
-  "int:calor": {
-   "nivel": 1,
-   "nombre": "Temperaturas extremas · calor",
-   "ausente": 1,
-   "notificado": "2026-12-02T09:50:28.445778-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-02T15:10:27.427442-03:00",
-  "texto": "📡 Seguimiento finalizado\nYa no hay alertas vigentes para la Ciudad. Se dejan de enviar los partes cada 30 minutos."
+  "fecha": "2026-12-02T16:40:29.336738-03:00",
+  "texto": "✅ FINALIZÓ · Temperaturas extremas · calor · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-02",
  "tg_offset": 253065130,

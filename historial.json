@@ -748,5 +748,11 @@
   "aviso": "fin",
   "id": "smn:viento",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-02T16:40:29.336868-03:00",
+  "aviso": "fin",
+  "id": "int:calor",
+  "nivel": 0
  }
 ]
