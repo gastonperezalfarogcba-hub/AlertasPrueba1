@@ -39,10 +39,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-02T20:00:32.237866-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nViernes 04/12 · 14° / 30°\nSábado 05/12 · 19° / 31°\nDomingo 06/12 · 20° / 34°\n   🟡 Viento: ráfagas de hasta 65 km/h · prob. 1 % · Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11\n   confianza baja\nLunes 07/12 · 20° / 34°\nMartes 08/12 · 20° / 34°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-03T08:10:24.340448-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nSábado 05/12 · 19° / 31° · 💧 41 %\nDomingo 06/12 · 20° / 32° · 💧 31 %\nLunes 07/12 · 21° / 34°\nMartes 08/12 · 19° / 29°\nMiércoles 09/12 · 17° / 26° · 💧 82 %\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-02",
+ "resumen_fecha": "2026-12-03",
  "tg_offset": 253065130,
  "lluvia": {
   "estado": "seco",
@@ -267,5 +267,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-02@20"
+ "resumen_turno": "2026-12-03@8"
 }
