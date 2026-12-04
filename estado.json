@@ -49,7 +49,7 @@
   "seco_desde": "2026-12-01T16:20:30.901135-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-03T20:20:22.164122-03:00",
+  "calculado": "2026-12-03T21:20:49.764245-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -70,9 +70,9 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 4,
-    "naranja": 2,
-    "rojo": 1,
+    "amarillo": 6,
+    "naranja": 1,
+    "rojo": 0,
     "escenarios": 82
    },
    "frio": {
@@ -175,8 +175,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 0,
-     "naranja": 0,
+     "amarillo": 4,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -201,9 +201,9 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 4,
-     "naranja": 2,
-     "rojo": 1,
+     "amarillo": 6,
+     "naranja": 1,
+     "rojo": 0,
      "escenarios": 82
     },
     "frio": {
@@ -214,32 +214,6 @@
     }
    },
    "2026-12-08": {
-    "lluvia": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "viento": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "calor": {
-     "amarillo": 4,
-     "naranja": 2,
-     "rojo": 1,
-     "escenarios": 82
-    },
-    "frio": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    }
-   },
-   "2026-12-09": {
     "lluvia": {
      "amarillo": 1,
      "naranja": 0,
@@ -253,9 +227,35 @@
      "escenarios": 82
     },
     "calor": {
+     "amarillo": 4,
+     "naranja": 1,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "frio": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    }
+   },
+   "2026-12-09": {
+    "lluvia": {
      "amarillo": 2,
-     "naranja": 2,
-     "rojo": 1,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "viento": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "calor": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
      "escenarios": 82
     },
     "frio": {
