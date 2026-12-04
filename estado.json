@@ -1,5 +1,9 @@
 {
- "cap_cache": {},
+ "cap_cache": {
+  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87904_cap_es.xml": {
+   "caba": false
+  }
+ },
  "eventos": {},
  "seguimiento": {
   "activo": false
