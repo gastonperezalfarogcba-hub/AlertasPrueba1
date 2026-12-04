@@ -124,7 +124,7 @@
   "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nDomingo 06/12 · 21° / 32° · 💧 33 %\nLunes 07/12 · 21° / 34° · 💧 31 %\n   🟡 Viento: ráfagas de hasta 67 km/h · prob. 0 % · Comunas 12, 13, 14, 15\n   confianza media\nMartes 08/12 · 19° / 30°\nMiércoles 09/12 · 17° / 26° · 💧 82 %\n   🟡 Tormentas: tormentas (probabilidad 82 %) · Comunas 9, 10, 11, 12, 13, 14, 15\n   confianza baja\nJueves 10/12 · 16° / 27° · 💧 48 %\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-04",
- "tg_offset": 253065131,
+ "tg_offset": 253065133,
  "lluvia": {
   "estado": "seco",
   "seco_desde": "2026-12-01T16:20:30.901135-03:00"
