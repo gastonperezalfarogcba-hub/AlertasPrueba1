@@ -1,25 +1,21 @@
 {
  "cap_cache": {},
- "eventos": {
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-05T09:30:28.341780-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-05T09:30:28.341659-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Tormentas\n📊 Por pronóstico (no oficial)\n🕒 Cuándo: mañana 21:00 a mañana 22:00\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11 (aprox.)\n⛈️ Tormentas\n\nAbrir las alertas en el tablero"
+  "fecha": "2026-12-05T16:10:17.311961-03:00",
+  "texto": "🌦️ AVISO · Está lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (16:00, observado): tormenta con lluvia débil\n🛩️ Ezeiza (16:00, observado): tormenta con lluvia débil\n⏳ Próximas horas: lluvia hasta las 22 h aprox. · hasta 2 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-05",
  "tg_offset": 253065133,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-01T16:20:30.901135-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-01T16:20:30.901135-03:00",
+  "desde": "2026-12-05T16:10:17.311990-03:00",
+  "ultimo": "2026-12-05T16:10:17.311992-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-05T15:30:22.197758-03:00",
