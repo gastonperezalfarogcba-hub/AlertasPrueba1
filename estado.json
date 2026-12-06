@@ -4,7 +4,7 @@
   "int:tormenta": {
    "nivel": 1,
    "nombre": "Tormentas",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-12-06T09:30:22.924462-03:00"
   }
  },
