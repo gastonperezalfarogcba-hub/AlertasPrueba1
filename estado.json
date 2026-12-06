@@ -12,14 +12,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-06T09:30:22.924317-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Tormentas\n📊 Por pronóstico (no oficial)\n🕒 Cuándo: hoy 20:00 a hoy 21:00\n📍 Dónde: Comunas 8, 9, 10, 11 (aprox.)\n⛈️ Tormentas\n\nAbrir las alertas en el tablero"
+  "fecha": "2026-12-06T10:10:24.244907-03:00",
+  "texto": "🌦️ AVISO · Está lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (10:00, observado): lluvia débil\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-06",
  "tg_offset": 253065133,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-06T02:10:19.062098-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-06T02:10:19.062098-03:00",
+  "desde": "2026-12-06T10:10:24.245023-03:00",
+  "ultimo": "2026-12-06T10:10:24.245030-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-06T09:30:20.874245-03:00",
