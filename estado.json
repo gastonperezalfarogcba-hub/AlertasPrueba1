@@ -1,12 +1,19 @@
 {
  "cap_cache": {},
- "eventos": {},
+ "eventos": {
+  "int:tormenta": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-12-06T09:30:22.924462-03:00"
+  }
+ },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-06T08:00:27.754909-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMartes 08/12 · 19° / 25°\nMiércoles 09/12 · 19° / 24° · 💧 93 %\nJueves 10/12 · 17° / 29°\nViernes 11/12 · 20° / 30° · 💧 44 %\nSábado 12/12 · 20° / 30°\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-06T09:30:22.924317-03:00",
+  "texto": "🟡 ALERTA AMARILLA · Tormentas\n📊 Por pronóstico (no oficial)\n🕒 Cuándo: hoy 20:00 a hoy 21:00\n📍 Dónde: Comunas 8, 9, 10, 11 (aprox.)\n⛈️ Tormentas\n\nAbrir las alertas en el tablero"
  },
  "resumen_fecha": "2026-12-06",
  "tg_offset": 253065133,
@@ -15,7 +22,7 @@
   "seco_desde": "2026-12-06T02:10:19.062098-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-06T08:30:26.637455-03:00",
+  "calculado": "2026-12-06T09:30:20.874245-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -24,7 +31,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 1,
+    "amarillo": 0,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
@@ -129,7 +136,7 @@
    },
    "2026-12-09": {
     "lluvia": {
-     "amarillo": 0,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -155,13 +162,13 @@
    },
    "2026-12-10": {
     "lluvia": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 2,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
