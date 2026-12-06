@@ -15,7 +15,7 @@
   "seco_desde": "2026-12-06T12:20:17.998671-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-06T19:30:36.688066-03:00",
+  "calculado": "2026-12-06T20:30:21.284524-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -129,7 +129,7 @@
    },
    "2026-12-09": {
     "lluvia": {
-     "amarillo": 6,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -207,7 +207,7 @@
    },
    "2026-12-12": {
     "lluvia": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
