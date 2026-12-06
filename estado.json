@@ -15,7 +15,7 @@
   "seco_desde": "2026-12-06T02:10:19.062098-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-06T07:30:22.183270-03:00",
+  "calculado": "2026-12-06T08:30:26.637455-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -57,7 +57,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -129,7 +129,7 @@
    },
    "2026-12-09": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -207,13 +207,13 @@
    },
    "2026-12-12": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
