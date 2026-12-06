@@ -1,19 +1,12 @@
 {
  "cap_cache": {},
- "eventos": {
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-06T09:30:22.924462-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-06T12:20:17.998543-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 10:10.\nInformación, no es una alerta."
+  "fecha": "2026-12-06T16:30:41.739289-03:00",
+  "texto": "✅ FINALIZÓ · Tormentas · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-06",
  "tg_offset": 253065133,
@@ -22,7 +15,7 @@
   "seco_desde": "2026-12-06T12:20:17.998671-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-06T15:30:23.253610-03:00",
+  "calculado": "2026-12-06T16:30:28.788980-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
