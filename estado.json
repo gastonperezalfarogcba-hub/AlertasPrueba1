@@ -12,17 +12,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-06T11:10:28.205477-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (11:00, observado): lluvia débil\n\nVer el radar en el tablero"
+  "fecha": "2026-12-06T12:20:17.998543-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 10:10.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-06",
  "tg_offset": 253065133,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-06T02:10:19.062098-03:00",
-  "desde": "2026-12-06T10:10:24.245023-03:00",
-  "ultimo": "2026-12-06T11:10:28.205600-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-06T12:20:17.998671-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-06T11:30:26.348346-03:00",
