@@ -5,8 +5,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-06T21:20:32.256106-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 4,8 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 23 h aprox. · hasta 5 mm más (Comuna 8)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-06T22:20:25.160968-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 4,8 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 23 h aprox. · hasta 5 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-06",
  "tg_offset": 253065134,
@@ -14,7 +14,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-06T12:20:17.998671-03:00",
   "desde": "2026-12-06T21:20:32.256218-03:00",
-  "ultimo": "2026-12-06T21:20:32.256222-03:00",
+  "ultimo": "2026-12-06T22:20:25.161095-03:00",
   "secos": 0
  },
  "ensambles": {
