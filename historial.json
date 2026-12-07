@@ -864,5 +864,22 @@
    "escenarios": 82,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-07T13:00:46.854454-03:00",
+  "aviso": "nueva",
+  "id": "int:tormenta",
+  "fuente": "pronostico",
+  "fenomeno": "tormenta",
+  "nivel": 1,
+  "desde": "2026-12-09T12:00:00-03:00",
+  "hasta": "2026-12-09T13:00:00-03:00",
+  "comunas": [
+   8
+  ],
+  "max": {
+   "granizo": false
+  },
+  "prob": null
  }
 ]
