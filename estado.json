@@ -6,26 +6,23 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-07T13:00:46.854468-03:00"
-  },
-  "int:viento": {
-   "nivel": 1,
-   "nombre": "Viento",
-   "ausente": 1,
-   "notificado": "2026-12-07T09:30:32.092807-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-07T13:00:46.854335-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Tormentas\n📊 Por pronóstico (no oficial)\n🕒 Cuándo: 09/12 12:00 a 09/12 13:00\n📍 Dónde: Comuna 8 (aprox.)\n⛈️ Tormentas\n\nAbrir las alertas en el tablero"
+  "fecha": "2026-12-07T16:00:31.788839-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 8, 9, 10, 11\n💧 Intensidad: débil (hasta 1,0 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 17 h aprox. · hasta 1 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-07",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-07T03:20:19.341677-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-07T03:20:19.341677-03:00",
+  "desde": "2026-12-07T16:00:31.788867-03:00",
+  "ultimo": "2026-12-07T16:00:31.788869-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-07T15:30:26.855810-03:00",

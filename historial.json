@@ -881,5 +881,11 @@
    "granizo": false
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-12-07T16:00:31.214805-03:00",
+  "aviso": "fin",
+  "id": "int:viento",
+  "nivel": 0
  }
 ]
