@@ -15,7 +15,7 @@
   "seco_desde": "2026-12-06T23:10:19.757250-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-06T23:30:28.239320-03:00",
+  "calculado": "2026-12-07T00:30:27.193291-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -49,32 +49,6 @@
    }
   },
   "dias": {
-   "2026-12-06": {
-    "lluvia": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "viento": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "calor": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "frio": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    }
-   },
    "2026-12-07": {
     "lluvia": {
      "amarillo": 0,
@@ -207,7 +181,33 @@
    },
    "2026-12-12": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "viento": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "calor": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "frio": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    }
+   },
+   "2026-12-13": {
+    "lluvia": {
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
