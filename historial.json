@@ -838,5 +838,31 @@
   "aviso": "fin",
   "id": "int:tormenta",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-07T09:30:32.092793-03:00",
+  "aviso": "nueva",
+  "id": "int:viento",
+  "fuente": "pronostico",
+  "fenomeno": "viento",
+  "nivel": 1,
+  "desde": "2026-12-07T15:00:00-03:00",
+  "hasta": "2026-12-07T17:00:00-03:00",
+  "comunas": [
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "viento": 27.8,
+   "rafagas": 67.3
+  },
+  "prob": {
+   "nivel": 0,
+   "amarillo": 0,
+   "escenarios": 82,
+   "confianza": "baja"
+  }
  }
 ]
