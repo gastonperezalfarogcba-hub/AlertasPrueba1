@@ -1,19 +1,12 @@
 {
  "cap_cache": {},
- "eventos": {
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-07T13:00:46.854468-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-07T20:00:37.838013-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMiércoles 09/12 · 19° / 25° · 💧 91 %\n   🟡 Tormentas: tormentas (probabilidad 91 %) · Toda la Ciudad\n   confianza media\nJueves 10/12 · 18° / 30° · 💧 47 %\nViernes 11/12 · 20° / 29°\nSábado 12/12 · 21° / 30°\nDomingo 13/12 · 19° / 29° · 💧 49 %\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-07T22:20:41.724018-03:00",
+  "texto": "✅ FINALIZÓ · Tormentas · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-07",
  "tg_offset": 253065134,
