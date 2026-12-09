@@ -22,7 +22,7 @@
   "seco_desde": "2026-12-07T17:10:26.106015-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-08T23:40:22.666508-03:00",
+  "calculado": "2026-12-09T00:40:22.867955-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -31,13 +31,13 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 13,
-    "naranja": 2,
+    "amarillo": 15,
+    "naranja": 3,
     "rojo": 0,
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 1,
+    "amarillo": 2,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -56,35 +56,9 @@
    }
   },
   "dias": {
-   "2026-12-08": {
-    "lluvia": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "viento": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "calor": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "frio": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    }
-   },
    "2026-12-09": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -110,13 +84,13 @@
    },
    "2026-12-10": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 5,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -188,7 +162,7 @@
    },
    "2026-12-13": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -214,13 +188,39 @@
    },
    "2026-12-14": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
      "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "calor": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "frio": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    }
+   },
+   "2026-12-15": {
+    "lluvia": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "viento": {
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
