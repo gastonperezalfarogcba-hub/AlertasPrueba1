@@ -960,5 +960,11 @@
    "granizo": false
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-12-09T04:00:32.621532-03:00",
+  "aviso": "fin",
+  "id": "int:tormenta",
+  "nivel": 0
  }
 ]
