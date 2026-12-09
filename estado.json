@@ -5,10 +5,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-09T04:00:32.621426-03:00",
-  "texto": "✅ FINALIZÓ · Tormentas · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-09T08:00:31.464955-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nViernes 11/12 · 21° / 28°\nSábado 12/12 · 21° / 29°\nDomingo 13/12 · 21° / 32° · 💧 42 %\nLunes 14/12 · 16° / 25° · 💧 43 %\n   🟡 Viento: ráfagas de hasta 69 km/h · prob. 0 % · Comunas 1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 15\n   confianza baja\nMartes 15/12 · 15° / 26°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-08",
+ "resumen_fecha": "2026-12-09",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "seco",
@@ -233,5 +233,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-08@20"
+ "resumen_turno": "2026-12-09@8"
 }
