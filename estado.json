@@ -18,8 +18,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-09T19:20:20.409194-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: fuerte (hasta 9,8 mm/h en Comuna 8)\n🛩️ Aeroparque (19:14, observado): lluvia débil\n🛩️ San Fernando (19:18, observado): lluvia débil\n🛩️ El Palomar (19:09, observado): tormenta con lluvia débil\n⏳ Próximas horas: lluvia hasta las 00 h aprox. · hasta 16 mm más (Comuna 8)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-09T20:00:28.788124-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nViernes 11/12 · 19° / 26° · 💧 31 %\nSábado 12/12 · 20° / 29°\nDomingo 13/12 · 22° / 32°\nLunes 14/12 · 20° / 30° · 💧 59 %\nMartes 15/12 · 16° / 24°\n   🟡 Viento: ráfagas de hasta 65 km/h · prob. 0 % · Comunas 1, 2, 3, 4, 5, 6, 7\n   confianza baja\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-09",
  "tg_offset": 253065134,
@@ -250,5 +250,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-09@8"
+ "resumen_turno": "2026-12-09@20"
 }
