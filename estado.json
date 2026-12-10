@@ -1,29 +1,18 @@
 {
  "cap_cache": {},
- "eventos": {
-  "int:lluvia": {
-   "nivel": 1,
-   "nombre": "Lluvias",
-   "ausente": 1,
-   "notificado": "2026-12-09T18:50:33.728690-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-10T04:10:23.919990-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 2,2 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 05 h aprox. · hasta 2 mm más (Comuna 1)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-10T05:10:26.153646-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 01:10.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-09",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-10T00:10:24.758351-03:00",
-  "anticipado": "2026-12-10T01:00:23.705540-03:00",
-  "desde": "2026-12-10T01:10:20.666858-03:00",
-  "ultimo": "2026-12-10T04:10:23.920079-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-10T05:10:26.153673-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-10T04:40:26.246997-03:00",
