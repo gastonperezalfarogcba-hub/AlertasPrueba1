@@ -12,18 +12,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-09T23:20:25.779996-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n💧 Intensidad: débil (hasta 1,2 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 03 h aprox. · hasta 2 mm más (Comuna 9)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-10T00:10:24.758247-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 18:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-09",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-09T17:10:30.492420-03:00",
-  "anticipado": "2026-12-09T18:00:26.680779-03:00",
-  "desde": "2026-12-09T18:20:22.348428-03:00",
-  "ultimo": "2026-12-09T23:20:25.780142-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-10T00:10:24.758351-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-09T23:40:29.542879-03:00",
