@@ -32,7 +32,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-09T20:40:25.570176-03:00",
+  "calculado": "2026-12-09T21:40:24.112819-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -41,8 +41,8 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 11,
-    "naranja": 2,
+    "amarillo": 3,
+    "naranja": 0,
     "rojo": 0,
     "escenarios": 122
    },
@@ -68,7 +68,7 @@
   "dias": {
    "2026-12-09": {
     "lluvia": {
-     "amarillo": 9,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -94,7 +94,7 @@
    },
    "2026-12-10": {
     "lluvia": {
-     "amarillo": 4,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
