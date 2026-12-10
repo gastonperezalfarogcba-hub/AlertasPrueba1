@@ -5,10 +5,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-10T05:10:26.153646-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 01:10.\nInformación, no es una alerta."
+  "fecha": "2026-12-10T08:00:24.719190-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nSábado 12/12 · 20° / 29°\nDomingo 13/12 · 21° / 28° · 💧 31 %\nLunes 14/12 · 18° / 28° · 💧 60 %\n   🟡 Tormentas: tormentas (probabilidad 60 %) · Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n   confianza baja\nMartes 15/12 · 16° / 24°\nMiércoles 16/12 · 15° / 28°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-09",
+ "resumen_fecha": "2026-12-10",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "seco",
@@ -233,5 +233,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-09@20"
+ "resumen_turno": "2026-12-10@8"
 }
