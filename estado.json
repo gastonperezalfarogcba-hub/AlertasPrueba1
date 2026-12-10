@@ -12,14 +12,15 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-10T00:10:24.758247-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 18:20.\nInformación, no es una alerta."
+  "fecha": "2026-12-10T01:00:23.705430-03:00",
+  "texto": "🌂 AVISO · Se espera lluvia en la próxima hora\nInformación, no es una alerta.\n📍 Dónde: Comunas 9, 10, 11\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 9)\n🛩️ San Fernando (00:55, observado): lluvia\n🛩️ Ezeiza (00:45, observado): lluvia débil\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-09",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-10T00:10:24.758351-03:00"
+  "estado": "anticipado",
+  "seco_desde": "2026-12-10T00:10:24.758351-03:00",
+  "anticipado": "2026-12-10T01:00:23.705540-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-10T00:40:28.350056-03:00",
