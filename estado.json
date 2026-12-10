@@ -26,7 +26,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-09T22:40:24.243009-03:00",
+  "calculado": "2026-12-09T23:40:29.542879-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -35,7 +35,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 3,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
