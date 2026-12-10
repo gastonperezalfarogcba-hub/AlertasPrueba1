@@ -4,7 +4,7 @@
   "int:lluvia": {
    "nivel": 1,
    "nombre": "Lluvias",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-12-09T18:50:33.728690-03:00"
   }
  },
