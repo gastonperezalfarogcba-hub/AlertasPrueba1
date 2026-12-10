@@ -1028,5 +1028,11 @@
    "escenarios": 122,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-09T22:10:26.392618-03:00",
+  "aviso": "fin",
+  "id": "int:tormenta",
+  "nivel": 0
  }
 ]

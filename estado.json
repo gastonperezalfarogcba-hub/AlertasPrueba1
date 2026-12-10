@@ -6,20 +6,14 @@
    "nombre": "Lluvias",
    "ausente": 0,
    "notificado": "2026-12-09T18:50:33.728690-03:00"
-  },
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-09T11:20:25.881285-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-09T21:20:40.685218-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 3,3 mm/h en Comuna 8)\n🛩️ Aeroparque (21:00, observado): lluvia\n🛩️ San Fernando (21:00, observado): lluvia\n🛩️ El Palomar (21:00, observado): lluvia\n⏳ Próximas horas: lluvia hasta las 03 h aprox. · hasta 6 mm más (Comuna 8)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-09T22:10:26.392484-03:00",
+  "texto": "✅ FINALIZÓ · Tormentas · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-09",
  "tg_offset": 253065134,
