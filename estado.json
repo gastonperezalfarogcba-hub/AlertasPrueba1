@@ -12,8 +12,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-09T22:20:37.649648-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 2,2 mm/h en Comuna 8)\n🛩️ Aeroparque (22:00, observado): lluvia débil\n🛩️ San Fernando (22:00, observado): lluvia débil\n🛩️ Ezeiza (22:00, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 03 h aprox. · hasta 4 mm más (Comuna 8)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-09T23:20:25.779996-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n💧 Intensidad: débil (hasta 1,2 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 03 h aprox. · hasta 2 mm más (Comuna 9)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-09",
  "tg_offset": 253065134,
@@ -22,7 +22,7 @@
   "seco_desde": "2026-12-09T17:10:30.492420-03:00",
   "anticipado": "2026-12-09T18:00:26.680779-03:00",
   "desde": "2026-12-09T18:20:22.348428-03:00",
-  "ultimo": "2026-12-09T22:20:37.649757-03:00",
+  "ultimo": "2026-12-09T23:20:25.780142-03:00",
   "secos": 0
  },
  "ensambles": {
