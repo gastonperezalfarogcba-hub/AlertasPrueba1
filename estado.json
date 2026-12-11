@@ -1,12 +1,19 @@
 {
  "cap_cache": {},
- "eventos": {},
+ "eventos": {
+  "int:tormenta": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-12-11T10:10:29.484060-03:00"
+  }
+ },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-11T08:00:29.413890-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nDomingo 13/12 · 20° / 29° · 💧 33 %\nLunes 14/12 · 18° / 28° · 💧 43 %\nMartes 15/12 · 16° / 27°\nMiércoles 16/12 · 17° / 31°\nJueves 17/12 · 20° / 33°\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-11T10:10:29.483933-03:00",
+  "texto": "🟡 ALERTA AMARILLA · Tormentas\n📊 Por pronóstico (no oficial)\n🕒 Cuándo: mañana 19:00 a 13/12 09:00\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15 (aprox.)\n⛈️ Tormentas\n\nAbrir las alertas en el tablero"
  },
  "resumen_fecha": "2026-12-11",
  "tg_offset": 253065134,
