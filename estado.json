@@ -990,9 +990,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261211143551_Nevada_Cordillera_alertas_alertas_7.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_1928_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_1942_cap_es.xml": {
    "caba": false
   }
@@ -1019,7 +1016,7 @@
   "seco_desde": "2026-12-11T17:10:31.487297-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-11T16:40:22.634480-03:00",
+  "calculado": "2026-12-11T17:40:25.858948-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
