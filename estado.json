@@ -992,6 +992,9 @@
   },
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87007_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_2204_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
