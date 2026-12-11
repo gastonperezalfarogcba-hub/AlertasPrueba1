@@ -990,9 +990,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261211143551_Nevada_Cordillera_alertas_alertas_7.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_1801_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_1928_cap_es.xml": {
    "caba": false
   },
@@ -1012,17 +1009,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-11T16:00:35.070613-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 1,1 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 17 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-11T17:10:31.487191-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 16:00.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-11",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-10T05:10:26.153673-03:00",
-  "desde": "2026-12-11T16:00:35.070728-03:00",
-  "ultimo": "2026-12-11T16:00:35.070730-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-11T17:10:31.487297-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-11T16:40:22.634480-03:00",
