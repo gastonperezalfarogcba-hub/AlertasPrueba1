@@ -1102,5 +1102,25 @@
   "aviso": "fin",
   "id": "int:tormenta",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-12T04:00:25.073722-03:00",
+  "aviso": "nueva",
+  "id": "int:tormenta",
+  "fuente": "pronostico",
+  "fenomeno": "tormenta",
+  "nivel": 1,
+  "desde": "2026-12-14T03:00:00-03:00",
+  "hasta": "2026-12-14T04:00:00-03:00",
+  "comunas": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "max": {
+   "granizo": false
+  },
+  "prob": null
  }
 ]
