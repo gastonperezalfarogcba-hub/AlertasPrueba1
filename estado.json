@@ -959,6 +959,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261212124901_Nevada_Patagonia_alertas_alertas_1.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1334_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -983,7 +986,7 @@
   "seco_desde": "2026-12-11T17:10:31.487297-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-12T09:40:24.761910-03:00",
+  "calculado": "2026-12-12T10:40:21.248977-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
