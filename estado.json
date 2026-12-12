@@ -994,20 +994,13 @@
    "caba": false
   }
  },
- "eventos": {
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-11T10:10:29.484060-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-11T20:00:26.171806-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nDomingo 13/12 · 20° / 29° · 💧 55 %\nLunes 14/12 · 19° / 28° · 💧 49 %\nMartes 15/12 · 17° / 28°\nMiércoles 16/12 · 17° / 31°\nJueves 17/12 · 21° / 34° · 💧 32 %\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-11T22:10:21.658490-03:00",
+  "texto": "✅ FINALIZÓ · Tormentas · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-11",
  "tg_offset": 253065134,
