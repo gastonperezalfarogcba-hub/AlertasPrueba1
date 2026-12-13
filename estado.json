@@ -698,6 +698,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261213032150_Viento_Cordillera_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0529_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -722,7 +725,7 @@
   "seco_desde": "2026-12-11T17:10:31.487297-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-13T01:40:22.847200-03:00",
+  "calculado": "2026-12-13T02:40:22.147850-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -743,8 +746,8 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 5,
-    "naranja": 1,
+    "amarillo": 4,
+    "naranja": 0,
     "rojo": 0,
     "escenarios": 82
    },
@@ -874,8 +877,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
-     "naranja": 1,
+     "amarillo": 4,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -900,8 +903,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 10,
-     "naranja": 1,
+     "amarillo": 4,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -926,8 +929,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 6,
-     "naranja": 1,
+     "amarillo": 0,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
