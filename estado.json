@@ -3,9 +3,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0947_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0956_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261213092329_Lluvia_Patagonia_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -446,6 +443,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261213092735_Tormenta_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1101_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -460,17 +460,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-13T08:00:27.175871-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMartes 15/12 · 16° / 27°\nMiércoles 16/12 · 16° / 28°\nJueves 17/12 · 20° / 33°\nViernes 18/12 · 19° / 30° · 💧 51 %\n   🟡 Tormentas: tormentas (probabilidad 51 %) · Comunas 4, 7, 8, 9, 10\n   confianza baja\nSábado 19/12 · 18° / 29°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-13T08:10:26.232954-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 04:00.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-13",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-11T17:10:31.487297-03:00",
-  "desde": "2026-12-13T04:00:26.859472-03:00",
-  "ultimo": "2026-12-13T07:00:27.423449-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-13T08:10:26.233051-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-13T07:40:23.983749-03:00",
