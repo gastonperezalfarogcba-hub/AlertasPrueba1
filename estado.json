@@ -473,6 +473,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1213_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1246_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_1250_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -497,7 +503,7 @@
   "seco_desde": "2026-12-13T08:10:26.233051-03:00",
   "desde": "2026-12-13T08:20:34.273610-03:00",
   "ultimo": "2026-12-13T09:30:24.922184-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-13T09:40:22.427178-03:00",
