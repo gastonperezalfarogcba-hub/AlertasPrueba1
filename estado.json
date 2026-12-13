@@ -698,6 +698,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0640_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0654_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -712,14 +715,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-12T20:00:24.074038-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nLunes 14/12 · 20° / 28° · 💧 84 %\n   🟡 Tormentas: tormentas (probabilidad 84 %) · Comunas 8, 9, 10, 11\n   confianza media\nMartes 15/12 · 17° / 28°\nMiércoles 16/12 · 17° / 30°\nJueves 17/12 · 22° / 33°\nViernes 18/12 · 21° / 30° · 💧 47 %\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-13T04:00:26.859364-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 1,0 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 10 h aprox. · hasta 6 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-12",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-11T17:10:31.487297-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-11T17:10:31.487297-03:00",
+  "desde": "2026-12-13T04:00:26.859472-03:00",
+  "ultimo": "2026-12-13T04:00:26.859476-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-13T03:40:25.089501-03:00",
