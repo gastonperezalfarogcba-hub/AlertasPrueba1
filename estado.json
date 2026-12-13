@@ -959,6 +959,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_2340_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_2354_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
