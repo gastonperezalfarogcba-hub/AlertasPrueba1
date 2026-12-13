@@ -1,8 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0847_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0947_cap_es.xml": {
    "caba": false
   },
@@ -463,17 +460,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-13T07:00:27.423341-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 3,0 mm/h en Comuna 12)\n🛩️ San Fernando (06:00, observado): lluvia débil\n🛩️ El Palomar (06:00, observado): lluvia débil\n🛩️ Ezeiza (06:00, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 13 h aprox. · hasta 5 mm más (Comuna 8)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-13T08:00:27.175871-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMartes 15/12 · 16° / 27°\nMiércoles 16/12 · 16° / 28°\nJueves 17/12 · 20° / 33°\nViernes 18/12 · 19° / 30° · 💧 51 %\n   🟡 Tormentas: tormentas (probabilidad 51 %) · Comunas 4, 7, 8, 9, 10\n   confianza baja\nSábado 19/12 · 18° / 29°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-12",
+ "resumen_fecha": "2026-12-13",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "lloviendo",
   "seco_desde": "2026-12-11T17:10:31.487297-03:00",
   "desde": "2026-12-13T04:00:26.859472-03:00",
   "ultimo": "2026-12-13T07:00:27.423449-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-13T07:40:23.983749-03:00",
@@ -694,5 +691,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-12@20"
+ "resumen_turno": "2026-12-13@8"
 }
