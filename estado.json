@@ -1,8 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1135_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1154_cap_es.xml": {
    "caba": false
   },
@@ -203,7 +200,7 @@
   "seco_desde": "2026-12-14T04:50:18.449360-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-14T09:40:24.366483-03:00",
+  "calculado": "2026-12-14T10:40:20.556573-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
