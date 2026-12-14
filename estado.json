@@ -203,6 +203,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261214183525_Tormenta_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_1933_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {},
@@ -220,7 +223,7 @@
   "seco_desde": "2026-12-14T04:50:18.449360-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-14T15:40:36.861927-03:00",
+  "calculado": "2026-12-14T16:40:25.437420-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
