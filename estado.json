@@ -358,29 +358,20 @@
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
    "notificado": "2026-12-14T04:40:22.422872-03:00"
-  },
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-12T04:00:25.073736-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-14T04:40:22.422690-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Temperaturas extremas · calor\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: 17/12 al 18/12\n📍 Dónde: Comunas 8, 9, 10, 11 (aprox.)\n🌡️ Temperaturas máximas de hasta 34 °C, con noches cálidas\n\nAbrir las alertas en el tablero"
+  "fecha": "2026-12-14T04:50:18.449330-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 04:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-13",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-14T02:20:23.642191-03:00",
-  "desde": "2026-12-14T04:20:24.514386-03:00",
-  "ultimo": "2026-12-14T04:20:24.514393-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-14T04:50:18.449360-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-14T04:40:21.721347-03:00",
