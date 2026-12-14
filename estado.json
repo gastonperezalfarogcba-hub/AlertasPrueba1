@@ -1,15 +1,6 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0219_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0308_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0311_cap_es.xml": {
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0329_cap_es.xml": {
@@ -362,6 +353,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0449_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0505_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -376,17 +370,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-14T01:10:18.974602-03:00",
-  "texto": "🌦️ AVISO · Está lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (01:00, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 07 h aprox. · hasta 13 mm más (Comuna 1)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-14T02:20:23.642067-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 01:10.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-13",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-13T10:10:29.131771-03:00",
-  "desde": "2026-12-14T01:10:18.974715-03:00",
-  "ultimo": "2026-12-14T01:10:18.974721-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-14T02:20:23.642191-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-14T01:40:18.354280-03:00",
