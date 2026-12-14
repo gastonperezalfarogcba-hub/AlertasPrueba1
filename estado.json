@@ -205,20 +205,13 @@
    "caba": false
   }
  },
- "eventos": {
-  "int:calor": {
-   "nivel": 1,
-   "nombre": "Temperaturas extremas · calor",
-   "ausente": 1,
-   "notificado": "2026-12-14T04:40:22.422872-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-14T08:00:28.288537-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMiércoles 16/12 · 18° / 32°\nJueves 17/12 · 22° / 34°\n   🟡 Temperaturas extremas · calor: máximas de hasta 34 °C · prob. 7 % · Comunas 8, 9, 10, 11\n   confianza media\nViernes 18/12 · 22° / 34° · 💧 39 %\n   🟡 Temperaturas extremas · calor: máximas de hasta 34 °C · prob. 7 % · Comunas 8, 9, 10, 11\n   confianza baja\nSábado 19/12 · 20° / 30°\nDomingo 20/12 · 21° / 32° · 💧 35 %\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-14T16:20:25.887621-03:00",
+  "texto": "✅ FINALIZÓ · Temperaturas extremas · calor · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-14",
  "tg_offset": 253065134,

@@ -1153,5 +1153,11 @@
   "aviso": "fin",
   "id": "int:tormenta",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-14T16:20:25.887722-03:00",
+  "aviso": "fin",
+  "id": "int:calor",
+  "nivel": 0
  }
 ]
