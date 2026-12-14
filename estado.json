@@ -126,8 +126,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-14T16:20:25.887621-03:00",
-  "texto": "✅ FINALIZÓ · Temperaturas extremas · calor · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-14T20:00:27.987406-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMiércoles 16/12 · 17° / 31°\nJueves 17/12 · 21° / 35°\nViernes 18/12 · 21° / 32° · 💧 55 %\nSábado 19/12 · 20° / 32°\nDomingo 20/12 · 20° / 30° · 💧 39 %\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-14",
  "tg_offset": 253065134,
@@ -354,5 +354,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-14@8"
+ "resumen_turno": "2026-12-14@20"
 }
