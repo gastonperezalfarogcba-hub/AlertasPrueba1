@@ -396,8 +396,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-15T08:00:28.846625-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nJueves 17/12 · 20° / 35°\nViernes 18/12 · 21° / 30° · 💧 61 %\nSábado 19/12 · 19° / 30°\nDomingo 20/12 · 20° / 29° · 💧 39 %\nLunes 21/12 · 22° / 30° · 💧 31 %\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-15T20:00:27.258709-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nJueves 17/12 · 21° / 35° · 💧 55 %\nViernes 18/12 · 19° / 31° · 💧 67 %\n   🟡 Tormentas: tormentas (probabilidad 67 %) · Comunas 9, 10, 11\n   confianza media\nSábado 19/12 · 21° / 32°\nDomingo 20/12 · 20° / 31° · 💧 38 %\nLunes 21/12 · 21° / 30° · 💧 41 %\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-15",
  "tg_offset": 253065134,
@@ -624,5 +624,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-15@8"
+ "resumen_turno": "2026-12-15@20"
 }
