@@ -419,8 +419,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-16T19:11:07.759072-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Tormentas\n🏛️ Oficial SMN\n🕒 Cuándo: 18/12 03:00 a 18/12 08:59\n📍 Dónde: Toda la Ciudad\n\nEl área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, caída de granizo, ráfagas intensas y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.\nQué hacer: 1- Evitá salir. 2- No saques la basura y limpiá desagües y sumideros. 3- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua 4- Cerrá y alejate de puertas y ventanas. 5- Retirá o asegurá objetos que puedan ser arrastrados por el…\nAlerta completa y recomendaciones en el SMN"
+  "fecha": "2026-12-16T20:00:27.490569-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nViernes 18/12 · 20° / 29° · 💧 93 %\nSábado 19/12 · 20° / 29°\nDomingo 20/12 · 22° / 34°\nLunes 21/12 · 20° / 29° · 💧 45 %\nMartes 22/12 · 20° / 32° · 💧 33 %\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-16",
  "tg_offset": 253065134,
@@ -647,5 +647,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-16@8"
+ "resumen_turno": "2026-12-16@20"
 }
