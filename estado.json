@@ -741,14 +741,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-17T13:10:31.380406-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 11:30.\nInformación, no es una alerta."
+  "fecha": "2026-12-17T15:10:21.390209-03:00",
+  "texto": "🌦️ AVISO · Está lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (15:00, observado): tormenta con lluvia\n🛩️ Ezeiza (15:00, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 21 h aprox. · hasta 1 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-17",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-17T13:10:31.380517-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-17T13:10:31.380517-03:00",
+  "desde": "2026-12-17T15:10:21.390322-03:00",
+  "ultimo": "2026-12-17T15:10:21.390326-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-17T14:50:22.511400-03:00",
