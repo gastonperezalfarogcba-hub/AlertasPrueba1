@@ -429,7 +429,7 @@
   "seco_desde": "2026-12-14T04:50:18.449360-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-16T22:50:29.751950-03:00",
+  "calculado": "2026-12-16T23:50:29.211934-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -607,7 +607,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 7,
+     "amarillo": 9,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -633,7 +633,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 4,
+     "amarillo": 5,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
