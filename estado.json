@@ -949,22 +949,22 @@
   }
  },
  "eventos": {
-  "smn:tormentas": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 0,
-   "notificado": "2026-12-16T19:11:07.759192-03:00"
-  },
   "int:tormenta": {
    "nivel": 1,
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-16T22:20:43.048177-03:00"
+  },
+  "smn:tormentas": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-12-16T19:11:07.759192-03:00"
   }
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-17T19:00:28.176099-03:00",
+  "ultimo": "2026-12-17T19:40:21.518445-03:00",
   "prev": {
    "lluvia_max": 8.7,
    "rafaga_max": 19.4
@@ -973,8 +973,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-17T19:00:28.175972-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 08:59)\n19:00 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 9 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 12: 8 · 5 mm · pico 23 h\n   • Comuna 14: 6 · 5 mm · pico 23 h\n   • Comuna 13: 6 · 5 mm · pico 23 h\n   • Comuna 15: 6 · 5 mm · pico 23 h\n   • Otras 11 comunas: entre 2 y 5 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 19 km/h (sin alerta)\n⛈️ Tormentas: probables 23 h · Comunas 9, 10, 11\n🌡️ 25° ahora · mínima 23°\n\nHora por hora (máx. en la Ciudad):\n19h ☁️ 0,4 mm · 💨 9 km/h\n20h 🌧️ 0,7 mm · 💨 18 km/h · 1 com.\n21h ☁️ 0,2 mm · 💨 19 km/h\n22h 🌧️ 1,8 mm · 💨 17 km/h · 15 com.\n23h ⛈️ 3,7 mm · 💨 14 km/h · 15 com.\n00h 🌧️ 1,9 mm · 💨 16 km/h · 15 com.\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-17T19:40:21.518303-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 08:59)\n19:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 9 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 12: 8 · 5 mm · pico 23 h\n   • Comuna 14: 6 · 5 mm · pico 23 h\n   • Comuna 13: 6 · 5 mm · pico 23 h\n   • Comuna 15: 6 · 5 mm · pico 23 h\n   • Otras 11 comunas: entre 2 y 5 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 19 km/h (sin alerta)\n⛈️ Tormentas: probables 23 h · Comunas 9, 10, 11\n🌡️ 25° ahora · mínima 23°\n\nHora por hora (máx. en la Ciudad):\n19h ☁️ 0,4 mm · 💨 9 km/h\n20h 🌧️ 0,7 mm · 💨 18 km/h · 1 com.\n21h ☁️ 0,2 mm · 💨 19 km/h\n22h 🌧️ 1,8 mm · 💨 17 km/h · 15 com.\n23h ⛈️ 3,7 mm · 💨 14 km/h · 15 com.\n00h 🌧️ 1,9 mm · 💨 16 km/h · 15 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-17",
  "tg_offset": 253065134,
