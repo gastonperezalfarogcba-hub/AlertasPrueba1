@@ -718,31 +718,34 @@
   }
  },
  "eventos": {
-  "smn:tormentas": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 0,
-   "notificado": "2026-12-16T19:11:07.759192-03:00"
-  },
   "int:tormenta": {
    "nivel": 1,
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-16T22:20:43.048177-03:00"
+  },
+  "smn:tormentas": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-12-16T19:11:07.759192-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-17T08:00:58.481543-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nSábado 19/12 · 20° / 29°\nDomingo 20/12 · 21° / 34°\nLunes 21/12 · 22° / 33° · 💧 49 %\nMartes 22/12 · 22° / 35° · 💧 37 %\nMiércoles 23/12 · 21° / 30° · 💧 40 %\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-17T11:30:26.171011-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 9, 10, 11\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 15 h aprox. · hasta 1 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-17",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-14T04:50:18.449360-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-14T04:50:18.449360-03:00",
+  "desde": "2026-12-17T11:30:26.171125-03:00",
+  "ultimo": "2026-12-17T11:30:26.171129-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-17T10:50:26.927059-03:00",
