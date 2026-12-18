@@ -538,17 +538,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-18T08:20:43.598104-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,6 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 09 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-18T09:10:28.496600-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 07:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-18",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-18T05:10:26.666702-03:00",
-  "desde": "2026-12-18T07:20:36.053797-03:00",
-  "ultimo": "2026-12-18T08:20:43.598210-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-18T09:10:28.496724-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-18T08:50:26.927809-03:00",
