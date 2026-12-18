@@ -521,6 +521,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1129_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1151_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -545,7 +548,7 @@
   "seco_desde": "2026-12-18T05:10:26.666702-03:00",
   "desde": "2026-12-18T07:20:36.053797-03:00",
   "ultimo": "2026-12-18T08:20:43.598210-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-18T08:50:26.927809-03:00",
