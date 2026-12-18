@@ -1,8 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1907_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1916_cap_es.xml": {
    "caba": false
   },
@@ -431,6 +428,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261218205628_Lluvia_Patagonia_alertas_alertas_3.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2112_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -445,8 +445,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-18T17:20:31.028136-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 19 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-18T18:20:50.792952-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 19 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-18",
  "tg_offset": 253065134,
@@ -455,7 +455,7 @@
   "seco_desde": "2026-12-18T16:30:39.574833-03:00",
   "anticipado": "2026-12-18T17:00:34.218017-03:00",
   "desde": "2026-12-18T17:20:31.028246-03:00",
-  "ultimo": "2026-12-18T17:20:31.028252-03:00",
+  "ultimo": "2026-12-18T18:20:50.793084-03:00",
   "secos": 0
  },
  "ensambles": {
