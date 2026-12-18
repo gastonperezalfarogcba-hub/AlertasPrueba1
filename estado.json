@@ -938,9 +938,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261217211035_Tormenta_Patagonia_alertas_alertas_99.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_0042_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_0106_cap_es.xml": {
    "caba": false
   },
@@ -951,6 +948,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_0224_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_0244_cap_es.xml": {
    "caba": false
   }
  },
@@ -970,7 +970,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-17T23:20:43.147234-03:00",
+  "ultimo": "2026-12-17T23:50:33.861732-03:00",
   "prev": {
    "lluvia_max": 14.6,
    "rafaga_max": 37.1
@@ -979,8 +979,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-17T23:20:43.147112-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 08:59)\n23:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 12 de 15 comunas (máx. 1,1 mm en Comuna 12) · ráfagas hasta 23 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 12: 6 · 12 mm · pico 23 h\n   • Comuna 15: 4 · 12 mm · pico 23 h\n   • Comuna 13: 4 · 12 mm · pico 23 h\n   • Comuna 14: 4 · 12 mm · pico 23 h\n   • Otras 11 comunas: entre 1 y 3 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 37 km/h (sin alerta)\n⛈️ Tormentas: probables 04 h · Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n🌡️ 21° ahora · mínima 19°\n📈 Desde el parte anterior: ⬆️ más lluvia prevista (+4 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n23h 🌧️ 1,1 mm · 💨 23 km/h · 12 com.\n00h 🌧️ 1,0 mm · 💨 27 km/h · 7 com.\n01h 🌧️ 6,1 mm · 💨 32 km/h · 15 com.\n02h 🌧️ 6,0 mm · 💨 34 km/h · 15 com.\n03h 🌧️ 2,9 mm · 💨 33 km/h · 15 com.\n04h ⛈️ 5,3 mm · 💨 37 km/h · 15 com.\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-17T23:50:33.861609-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 08:59)\n23:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 12 de 15 comunas (máx. 1,1 mm en Comuna 12) · ráfagas hasta 23 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 12: 6 · 12 mm · pico 23 h\n   • Comuna 15: 4 · 12 mm · pico 23 h\n   • Comuna 13: 4 · 12 mm · pico 23 h\n   • Comuna 14: 4 · 12 mm · pico 23 h\n   • Otras 11 comunas: entre 1 y 3 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 37 km/h (sin alerta)\n⛈️ Tormentas: probables 04 h · Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n🌡️ 21° ahora · mínima 19°\n\nHora por hora (máx. en la Ciudad):\n23h 🌧️ 1,1 mm · 💨 23 km/h · 12 com.\n00h 🌧️ 1,0 mm · 💨 27 km/h · 7 com.\n01h 🌧️ 6,1 mm · 💨 32 km/h · 15 com.\n02h 🌧️ 6,0 mm · 💨 34 km/h · 15 com.\n03h 🌧️ 2,9 mm · 💨 33 km/h · 15 com.\n04h ⛈️ 5,3 mm · 💨 37 km/h · 15 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-17",
  "tg_offset": 253065134,
@@ -992,7 +992,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-17T22:50:24.462051-03:00",
+  "calculado": "2026-12-17T23:50:29.879262-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1001,7 +1001,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 1,
+    "amarillo": 0,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
@@ -1013,7 +1013,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 23,
+    "amarillo": 28,
     "naranja": 9,
     "rojo": 0,
     "escenarios": 82
@@ -1118,7 +1118,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 7,
+     "amarillo": 10,
      "naranja": 4,
      "rojo": 0,
      "escenarios": 82
@@ -1144,7 +1144,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 23,
+     "amarillo": 28,
      "naranja": 9,
      "rojo": 0,
      "escenarios": 82
@@ -1170,7 +1170,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 21,
+     "amarillo": 23,
      "naranja": 9,
      "rojo": 0,
      "escenarios": 82
@@ -1184,7 +1184,7 @@
    },
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 6,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
