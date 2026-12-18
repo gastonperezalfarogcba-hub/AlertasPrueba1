@@ -515,6 +515,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1014_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -529,14 +532,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-18T05:10:26.666573-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 19:20.\nInformación, no es una alerta."
+  "fecha": "2026-12-18T07:20:36.053634-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,6 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 09 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-17",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-18T05:10:26.666702-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-18T05:10:26.666702-03:00",
+  "desde": "2026-12-18T07:20:36.053797-03:00",
+  "ultimo": "2026-12-18T07:20:36.053805-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-18T06:50:30.907729-03:00",
