@@ -663,9 +663,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1737_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1743_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1747_cap_es.xml": {
    "caba": false
   },
@@ -691,6 +688,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1826_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1840_cap_es.xml": {
    "caba": false
   }
  },
@@ -719,7 +719,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-18T14:50:30.580458-03:00",
+  "calculado": "2026-12-18T15:50:50.640531-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
