@@ -420,9 +420,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2117_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2119_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2122_cap_es.xml": {
    "caba": false
   },
@@ -430,6 +427,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2201_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2217_cap_es.xml": {
    "caba": false
   }
  },
