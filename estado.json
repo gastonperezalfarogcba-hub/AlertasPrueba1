@@ -532,8 +532,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-18T08:00:35.208785-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nDomingo 20/12 · 21° / 31° · 💧 41 %\nLunes 21/12 · 22° / 32° · 💧 60 %\n   🟡 Tormentas: tormentas (probabilidad 60 %) · Toda la Ciudad\n   confianza media\nMartes 22/12 · 21° / 31° · 💧 57 %\nMiércoles 23/12 · 23° / 30° · 💧 33 %\nJueves 24/12 · 22° / 31° · 💧 57 %\n   🟡 Tormentas: tormentas (probabilidad 57 %) · Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n   confianza baja\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-18T08:20:43.598104-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,6 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 09 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-18",
  "tg_offset": 253065134,
@@ -541,7 +541,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-18T05:10:26.666702-03:00",
   "desde": "2026-12-18T07:20:36.053797-03:00",
-  "ultimo": "2026-12-18T07:20:36.053805-03:00",
+  "ultimo": "2026-12-18T08:20:43.598210-03:00",
   "secos": 0
  },
  "ensambles": {
