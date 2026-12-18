@@ -3,9 +3,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2032_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2047_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261218205617_Viento_Cordillera_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -453,7 +450,7 @@
   "anticipado": "2026-12-18T17:00:34.218017-03:00",
   "desde": "2026-12-18T17:20:31.028246-03:00",
   "ultimo": "2026-12-18T18:20:50.793084-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-18T18:50:45.458798-03:00",
