@@ -1,12 +1,6 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1501_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1519_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1559_cap_es.xml": {
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261218152049_Viento_Patagonia_alertas_alertas_1.xml": {
@@ -662,6 +656,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1650_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1656_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1702_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -676,14 +676,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-18T09:10:28.496600-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 07:20.\nInformación, no es una alerta."
+  "fecha": "2026-12-18T14:11:00.483640-03:00",
+  "texto": "🌦️ AVISO · Está lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (14:00, observado): tormenta con lluvia débil\n🛩️ El Palomar (14:00, observado): tormenta\n🛩️ Ezeiza (14:00, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 17 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-18",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-18T09:10:28.496724-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-18T09:10:28.496724-03:00",
+  "desde": "2026-12-18T14:11:00.483746-03:00",
+  "ultimo": "2026-12-18T14:11:00.483748-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-18T13:50:44.847327-03:00",
