@@ -648,9 +648,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261218152050_Tormenta_Patagonia_alertas_alertas_94.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1817_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1821_cap_es.xml": {
    "caba": false
   },
@@ -691,15 +688,18 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-18T17:00:34.217883-03:00",
-  "texto": "🌂 AVISO · Se espera lluvia en la próxima hora\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-18T17:20:31.028136-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 19 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-18",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "anticipado",
+  "estado": "lloviendo",
   "seco_desde": "2026-12-18T16:30:39.574833-03:00",
-  "anticipado": "2026-12-18T17:00:34.218017-03:00"
+  "anticipado": "2026-12-18T17:00:34.218017-03:00",
+  "desde": "2026-12-18T17:20:31.028246-03:00",
+  "ultimo": "2026-12-18T17:20:31.028252-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-18T16:50:29.912245-03:00",
