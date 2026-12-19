@@ -6,9 +6,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2141_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2149_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219213428_Viento_Cordillera_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -879,8 +876,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-19T19:02:28.717582-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Tormentas\n🏛️ Oficial SMN\n🕒 Cuándo: mañana 03:00 a mañana 14:59\n📍 Dónde: Toda la Ciudad\n\nEl área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.\nQué hacer: 1- Evitá salir. 2- No saques la basura y limpiá desagües y sumideros. 3- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua 4- Cerrá y alejate de puertas y ventanas. 5- Retirá o asegurá objetos que puedan ser arrastrados por el…\nAlerta completa y recomendaciones en el SMN"
+  "fecha": "2026-12-19T20:00:29.874067-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nLunes 21/12 · 23° / 36° · 💧 63 %\n   🟡 Temperaturas extremas · calor: máximas de hasta 36 °C · prob. 35 % · Comunas 2, 3, 4, 5, 7, 8, 9, 10, 11\n   🟡 Tormentas: tormentas (probabilidad 63 %) · Comunas 8, 9, 10, 11\n   confianza media\nMartes 22/12 · 23° / 35° · 💧 75 %\n   🟡 Tormentas: tormentas (probabilidad 75 %) · Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n   🟡 Temperaturas extremas · calor: máximas de hasta 35 °C · prob. 22 % · Comunas 2, 3, 4, 5, 7, 8, 9, 10, 11\n   confianza media\nMiércoles 23/12 · 21° / 33° · 💧 75 %\n   🟡 Tormentas: tormentas (probabilidad 69 %) · Comuna 8\n   confianza baja\nJueves 24/12 · 23° / 35° · 💧 40 %\nViernes 25/12 · 18° / 31°\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
@@ -889,7 +886,7 @@
   "seco_desde": "2026-12-18T22:20:26.423288-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-19T19:00:28.945722-03:00",
+  "calculado": "2026-12-19T20:00:28.304447-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -898,7 +895,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 1,
+    "amarillo": 0,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
@@ -951,7 +948,7 @@
    },
    "2026-12-20": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -977,7 +974,7 @@
    },
    "2026-12-21": {
     "lluvia": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1003,7 +1000,7 @@
    },
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 7,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1081,13 +1078,13 @@
    },
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1107,5 +1104,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-19@8"
+ "resumen_turno": "2026-12-19@20"
 }
