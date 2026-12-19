@@ -1,224 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_1.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_10.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_11.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_12.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_13.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_14.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_15.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_16.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_17.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_18.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_19.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_2.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_20.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_21.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_22.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_23.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_24.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_3.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_4.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_5.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_6.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_7.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_8.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_9.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_1.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_2.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_3.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Viento_Cordillera_alertas_alertas_1.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_1.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_10.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_11.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_12.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_2.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_3.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_4.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_5.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_6.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_7.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_8.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_9.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_1.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_10.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_11.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_12.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_13.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_14.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_15.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_16.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_17.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_18.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_19.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_2.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_20.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_21.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_22.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_23.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_24.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_3.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_4.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_5.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_6.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_7.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_8.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_9.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_1.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_2.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_3.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_4.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_5.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_6.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_7.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_8.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_9.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2027_cap_es.xml": {
    "caba": false
   },
@@ -229,6 +10,228 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2141_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2149_cap_es.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_1.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_10.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_11.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_12.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_13.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_14.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_15.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_16.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_17.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_18.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_19.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_2.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_20.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_21.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_22.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_23.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_24.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_3.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_4.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_5.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_6.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_7.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_8.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_9.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_1.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_2.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_3.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Viento_Cordillera_alertas_alertas_1.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_1.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_10.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_11.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_12.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_2.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_3.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_4.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_5.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_6.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_7.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_8.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_9.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_1.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_10.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_11.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_12.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_13.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_14.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_15.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_16.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_17.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_18.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_19.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_2.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_20.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_21.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_22.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_23.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_24.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_3.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_4.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_5.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_6.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_7.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_8.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_9.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_1.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_2.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_3.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_4.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_5.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_6.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_7.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_8.xml": {
+   "caba": false
+  },
+  "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   }
  },
@@ -260,7 +263,7 @@
   "seco_desde": "2026-12-18T22:20:26.423288-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-19T18:00:29.633278-03:00",
+  "calculado": "2026-12-19T19:00:28.945722-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -281,7 +284,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 44,
+    "amarillo": 35,
     "naranja": 11,
     "rojo": 0,
     "escenarios": 82
@@ -334,8 +337,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 30,
-     "naranja": 9,
+     "amarillo": 23,
+     "naranja": 10,
      "rojo": 0,
      "escenarios": 82
     },
@@ -360,7 +363,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 43,
+     "amarillo": 35,
      "naranja": 11,
      "rojo": 0,
      "escenarios": 82
@@ -386,7 +389,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 21,
+     "amarillo": 22,
      "naranja": 11,
      "rojo": 0,
      "escenarios": 82
@@ -412,8 +415,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
-     "naranja": 4,
+     "amarillo": 2,
+     "naranja": 2,
      "rojo": 0,
      "escenarios": 82
     },
@@ -438,7 +441,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 2,
+     "amarillo": 1,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
@@ -464,8 +467,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 0,
-     "naranja": 0,
+     "amarillo": 1,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
