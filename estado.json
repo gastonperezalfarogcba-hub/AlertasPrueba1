@@ -244,17 +244,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-19T04:30:29.837329-03:00",
-  "texto": "✅ FINALIZÓ · Tormentas · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-19T08:01:07.852284-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nLunes 21/12 · 24° / 36° · 💧 61 %\n   🟡 Temperaturas extremas · calor: máximas de hasta 36 °C · prob. 34 % · Comunas 8, 9, 10, 11\n   confianza media\nMartes 22/12 · 23° / 34° · 💧 69 %\n   🟡 Tormentas: tormentas (probabilidad 69 %) · Toda la Ciudad\n   🟡 Temperaturas extremas · calor: máximas de hasta 34 °C · prob. 24 % · Comunas 8, 9, 10, 11\n   confianza media\nMiércoles 23/12 · 21° / 32° · 💧 73 %\n   🟡 Tormentas: tormentas (probabilidad 57 %) · Comuna 8\n   confianza baja\nJueves 24/12 · 22° / 32° · 💧 51 %\nViernes 25/12 · 21° / 32°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-18",
+ "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "seco",
   "seco_desde": "2026-12-18T22:20:26.423288-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-19T07:00:30.570376-03:00",
+  "calculado": "2026-12-19T08:00:47.081701-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -316,7 +316,7 @@
    },
    "2026-12-20": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -394,7 +394,7 @@
    },
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 4,
+     "amarillo": 2,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
@@ -420,7 +420,7 @@
    },
    "2026-12-24": {
     "lluvia": {
-     "amarillo": 5,
+     "amarillo": 6,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
@@ -446,13 +446,13 @@
    },
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -472,5 +472,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-18@20"
+ "resumen_turno": "2026-12-19@8"
 }
