@@ -1320,5 +1320,11 @@
    "granizo": false
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-12-19T11:30:50.129365-03:00",
+  "aviso": "fin",
+  "id": "int:calor",
+  "nivel": 0
  }
 ]
