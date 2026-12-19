@@ -423,9 +423,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2253_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2301_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_2305_cap_es.xml": {
    "caba": false
   },
@@ -451,8 +448,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-18T20:10:28.542901-03:00",
-  "texto": "🌦️ AVISO · Está lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (20:00, observado): tormenta con lluvia\n\nVer el radar en el tablero"
+  "fecha": "2026-12-18T21:10:45.945177-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (21:00, observado): lluvia fuerte\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-18",
  "tg_offset": 253065134,
@@ -460,7 +457,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-18T19:10:30.618243-03:00",
   "desde": "2026-12-18T20:10:28.543062-03:00",
-  "ultimo": "2026-12-18T20:10:28.543068-03:00",
+  "ultimo": "2026-12-18T21:10:45.945277-03:00",
   "secos": 0
  },
  "ensambles": {
