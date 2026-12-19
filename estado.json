@@ -224,10 +224,16 @@
   }
  },
  "eventos": {
+  "int:tormenta": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-12-19T11:20:40.901393-03:00"
+  },
   "int:calor": {
    "nivel": 1,
    "nombre": "Temperaturas extremas · calor",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-12-18T23:10:42.050677-03:00"
   }
  },
@@ -235,8 +241,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-19T08:01:07.852284-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nLunes 21/12 · 24° / 36° · 💧 61 %\n   🟡 Temperaturas extremas · calor: máximas de hasta 36 °C · prob. 34 % · Comunas 8, 9, 10, 11\n   confianza media\nMartes 22/12 · 23° / 34° · 💧 69 %\n   🟡 Tormentas: tormentas (probabilidad 69 %) · Toda la Ciudad\n   🟡 Temperaturas extremas · calor: máximas de hasta 34 °C · prob. 24 % · Comunas 8, 9, 10, 11\n   confianza media\nMiércoles 23/12 · 21° / 32° · 💧 73 %\n   🟡 Tormentas: tormentas (probabilidad 57 %) · Comuna 8\n   confianza baja\nJueves 24/12 · 22° / 32° · 💧 51 %\nViernes 25/12 · 21° / 32°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-19T11:20:40.901235-03:00",
+  "texto": "🟡 ALERTA AMARILLA · Tormentas\n📊 Por pronóstico (no oficial)\n🕒 Cuándo: mañana 04:00 a mañana 06:00\n📍 Dónde: Toda la Ciudad\n⛈️ Tormentas\n\nAbrir las alertas en el tablero"
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
