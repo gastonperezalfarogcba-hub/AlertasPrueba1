@@ -219,9 +219,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1940_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2027_cap_es.xml": {
    "caba": false
   },
@@ -229,6 +226,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2109_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2141_cap_es.xml": {
    "caba": false
   }
  },
