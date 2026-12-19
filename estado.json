@@ -847,6 +847,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219213429_Tormenta_Patagonia_alertas_alertas_99.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2224_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
