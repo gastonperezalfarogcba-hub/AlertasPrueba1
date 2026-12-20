@@ -1,44 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0713_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0813_cap_es.xml": {
-   "caba": true,
-   "comunas": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "identificador": "urn:oid:2.49.0.1.32.0.2026.12.20.08.13.00",
-   "tipo": "Alert",
-   "enviado": "2026-12-20T08:13:00-03:00",
-   "evento": "TORMENTAS FUERTES",
-   "severidad": "Severe",
-   "urgencia": "Immediate",
-   "certeza": "Observed",
-   "desde": "2026-12-20T08:13:00-03:00",
-   "hasta": "2026-12-20T09:13:00-03:00",
-   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instrucciones": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "web": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0813_cap_es.xml",
-   "areas": [
-    "BUENOS AIRES: GRAL SAN MARTIN - SAN FERNANDO - SAN ISIDRO - TIGRE - VICENTE LOPEZ. CAPITAL FEDERAL: CABA."
-   ]
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220084431_Tormenta_Llanura_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -539,6 +500,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220084434_Lluvia_Patagonia_alertas_alertas_5.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0909_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -557,14 +521,8 @@
   "smn:tormentas fuertes": {
    "nivel": 2,
    "nombre": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "ausente": 0,
-   "notificado": "2026-12-20T05:20:25.167039-03:00"
-  },
-  "smn:tormentas": {
-   "nivel": 1,
-   "nombre": "Tormentas",
    "ausente": 1,
-   "notificado": "2026-12-19T19:02:28.717712-03:00"
+   "notificado": "2026-12-20T05:20:25.167039-03:00"
   }
  },
  "seguimiento": {
@@ -575,11 +533,11 @@
    "rafaga_max": 34.9
   },
   "motivo": "Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO (hasta hoy 09:13)",
-  "ausente": 0
+  "ausente": 1
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T06:10:28.008323-03:00",
-  "texto": "📡 Seguimiento · Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO (hasta hoy 09:13)\n06:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 25 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 35 km/h (sin alerta)\n🌡️ 23° ahora · mínima 23°\n📈 Desde el parte anterior: ⬇️ menos lluvia prevista (-4 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n06h 🌤️ 0,0 mm · 💨 25 km/h\n07h 🌤️ 0,0 mm · 💨 35 km/h\n08h ☁️ 0,0 mm · 💨 35 km/h\n09h ☁️ 0,0 mm · 💨 34 km/h\n10h 🌧️ 0,8 mm · 💨 35 km/h · 4 com.\n11h 🌤️ 0,2 mm · 💨 34 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-20T06:20:25.407771-03:00",
+  "texto": "✅ FINALIZÓ · Tormentas · alerta oficial SMN\nEl SMN ya no tiene esta alerta vigente para la Ciudad."
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
@@ -588,7 +546,7 @@
   "seco_desde": "2026-12-20T01:10:22.603608-03:00",
   "desde": "2026-12-20T05:10:39.656402-03:00",
   "ultimo": "2026-12-20T06:10:28.013882-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-20T06:00:30.868033-03:00",
