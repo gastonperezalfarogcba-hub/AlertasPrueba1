@@ -523,17 +523,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T06:30:31.211739-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 05:10.\nInformación, no es una alerta."
+  "fecha": "2026-12-20T08:00:33.233229-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMartes 22/12 · 23° / 34° · 💧 75 %\n   🟠 Temperaturas extremas · calor: máximas de hasta 34 °C · prob. 10 % · Comunas 8, 9, 10, 11\n   🟡 Tormentas: tormentas (probabilidad 75 %) · Toda la Ciudad\n   confianza media\nMiércoles 23/12 · 22° / 32° · 💧 73 %\n   🟡 Tormentas: tormentas (probabilidad 73 %) · Toda la Ciudad\n   confianza media\nJueves 24/12 · 22° / 31°\nViernes 25/12 · 18° / 30° · 💧 31 %\nSábado 26/12 · 17° / 32°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-19",
+ "resumen_fecha": "2026-12-20",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "seco",
   "seco_desde": "2026-12-20T06:30:31.211762-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-20T07:00:33.871173-03:00",
+  "calculado": "2026-12-20T08:00:32.299881-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -621,13 +621,13 @@
    },
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 9,
-     "naranja": 1,
+     "amarillo": 7,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -647,13 +647,13 @@
    },
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 2,
-     "naranja": 0,
+     "amarillo": 6,
+     "naranja": 2,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 4,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -751,5 +751,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-19@20"
+ "resumen_turno": "2026-12-20@8"
 }
