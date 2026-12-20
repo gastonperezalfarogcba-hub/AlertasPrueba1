@@ -836,13 +836,13 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219213429_Tormenta_Patagonia_alertas_alertas_99.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0548_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0713_cap_es.xml": {
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0728_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0752_cap_es.xml": {
    "caba": false
   }
  },
@@ -887,7 +887,7 @@
   "seco_desde": "2026-12-20T01:10:22.603608-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-20T04:00:51.496074-03:00",
+  "calculado": "2026-12-20T05:00:28.432606-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
