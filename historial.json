@@ -1555,5 +1555,11 @@
   ],
   "max": null,
   "prob": null
+ },
+ {
+  "fecha": "2026-12-20T20:00:29.026408-03:00",
+  "aviso": "fin",
+  "id": "int:lluvia",
+  "nivel": 0
  }
 ]
