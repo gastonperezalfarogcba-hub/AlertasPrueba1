@@ -871,7 +871,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-20T01:00:33.834385-03:00",
+  "ultimo": "2026-12-20T01:30:26.747061-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 42.1
@@ -880,8 +880,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T01:00:33.834236-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)\n01:00 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 36 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 42 km/h (sin alerta)\n🌡️ 24° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n01h 🌤️ 0,1 mm · 💨 36 km/h\n02h 🌤️ 0,0 mm · 💨 34 km/h\n03h ☁️ 0,0 mm · 💨 33 km/h\n04h ☁️ 0,0 mm · 💨 34 km/h\n05h 🌤️ 0,2 mm · 💨 35 km/h\n06h 🌤️ 0,0 mm · 💨 42 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-20T01:30:26.746915-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)\n01:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 36 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 42 km/h (sin alerta)\n🌡️ 24° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n01h 🌤️ 0,1 mm · 💨 36 km/h\n02h 🌤️ 0,0 mm · 💨 34 km/h\n03h ☁️ 0,0 mm · 💨 33 km/h\n04h ☁️ 0,0 mm · 💨 34 km/h\n05h 🌤️ 0,2 mm · 💨 35 km/h\n06h 🌤️ 0,0 mm · 💨 42 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
