@@ -517,36 +517,20 @@
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
    "notificado": "2026-12-20T05:50:23.266696-03:00"
-  },
-  "smn:tormentas fuertes": {
-   "nivel": 2,
-   "nombre": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "ausente": 1,
-   "notificado": "2026-12-20T05:20:25.167039-03:00"
   }
  },
  "seguimiento": {
-  "activo": true,
-  "ultimo": "2026-12-20T06:10:28.008459-03:00",
-  "prev": {
-   "lluvia_max": 0,
-   "rafaga_max": 34.9
-  },
-  "motivo": "Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO (hasta hoy 09:13)",
-  "ausente": 1
+  "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T06:20:25.407771-03:00",
-  "texto": "✅ FINALIZÓ · Tormentas · alerta oficial SMN\nEl SMN ya no tiene esta alerta vigente para la Ciudad."
+  "fecha": "2026-12-20T06:30:31.211739-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 05:10.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-20T01:10:22.603608-03:00",
-  "desde": "2026-12-20T05:10:39.656402-03:00",
-  "ultimo": "2026-12-20T06:10:28.013882-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-20T06:30:31.211762-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-20T06:00:30.868033-03:00",
