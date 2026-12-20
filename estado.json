@@ -836,9 +836,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219213429_Tormenta_Patagonia_alertas_alertas_99.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0427_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0534_cap_es.xml": {
    "caba": false
   },
@@ -868,7 +865,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-20T03:00:40.547993-03:00",
+  "ultimo": "2026-12-20T03:30:46.805490-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 44.6
@@ -877,8 +874,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T03:00:40.547836-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)\n03:00 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 33 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 45 km/h (sin alerta)\n⛈️ Tormentas: probables 08 h · Comuna 8\n🌡️ 23° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n03h ☁️ 0,0 mm · 💨 33 km/h\n04h ☁️ 0,0 mm · 💨 34 km/h\n05h 🌤️ 0,2 mm · 💨 35 km/h\n06h 🌤️ 0,0 mm · 💨 42 km/h\n07h 🌤️ 0,0 mm · 💨 45 km/h\n08h ⛈️ 1,3 mm · 💨 38 km/h · 1 com.\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-20T03:30:46.805359-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)\n03:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 33 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 45 km/h (sin alerta)\n⛈️ Tormentas: probables 08 h · Comuna 8\n🌡️ 23° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n03h ☁️ 0,0 mm · 💨 33 km/h\n04h ☁️ 0,0 mm · 💨 34 km/h\n05h 🌤️ 0,2 mm · 💨 35 km/h\n06h 🌤️ 0,0 mm · 💨 42 km/h\n07h 🌤️ 0,0 mm · 💨 45 km/h\n08h ⛈️ 1,3 mm · 💨 38 km/h · 1 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
