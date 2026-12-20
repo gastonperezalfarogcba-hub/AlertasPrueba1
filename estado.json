@@ -844,12 +844,6 @@
   }
  },
  "eventos": {
-  "smn:tormentas": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 0,
-   "notificado": "2026-12-19T19:02:28.717712-03:00"
-  },
   "int:tormenta": {
    "nivel": 1,
    "nombre": "Tormentas",
@@ -861,21 +855,27 @@
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
    "notificado": "2026-12-19T16:40:33.545529-03:00"
+  },
+  "smn:tormentas": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-12-19T19:02:28.717712-03:00"
   }
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-20T03:30:46.805490-03:00",
+  "ultimo": "2026-12-20T04:10:22.460172-03:00",
   "prev": {
-   "lluvia_max": 0,
+   "lluvia_max": 3.8,
    "rafaga_max": 44.6
   },
   "motivo": "Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)",
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T03:30:46.805359-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)\n03:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 33 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 45 km/h (sin alerta)\n⛈️ Tormentas: probables 08 h · Comuna 8\n🌡️ 23° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n03h ☁️ 0,0 mm · 💨 33 km/h\n04h ☁️ 0,0 mm · 💨 34 km/h\n05h 🌤️ 0,2 mm · 💨 35 km/h\n06h 🌤️ 0,0 mm · 💨 42 km/h\n07h 🌤️ 0,0 mm · 💨 45 km/h\n08h ⛈️ 1,3 mm · 💨 38 km/h · 1 com.\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-20T04:10:22.460094-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)\n04:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 34 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 0 · 4 mm\n💨 Viento: ráfagas de hasta 45 km/h (sin alerta)\n⛈️ Tormentas: probables 08 h · Comuna 8\n🌡️ 23° ahora · mínima 21°\n📈 Desde el parte anterior: ⬆️ más lluvia prevista (+4 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n04h ☁️ 0,0 mm · 💨 34 km/h\n05h 🌤️ 0,2 mm · 💨 35 km/h\n06h 🌤️ 0,0 mm · 💨 42 km/h\n07h 🌤️ 0,0 mm · 💨 45 km/h\n08h ⛈️ 1,3 mm · 💨 38 km/h · 1 com.\n09h 🌧️ 2,5 mm · 💨 44 km/h · 15 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
