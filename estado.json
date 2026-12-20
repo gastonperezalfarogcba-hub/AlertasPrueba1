@@ -501,9 +501,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220084434_Lluvia_Patagonia_alertas_alertas_5.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_1120_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_1205_cap_es.xml": {
    "caba": false
   }
