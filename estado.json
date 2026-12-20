@@ -998,9 +998,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220203625_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2139_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2207_cap_es.xml": {
    "caba": false
   },
@@ -1027,17 +1024,17 @@
    "ausente": 0,
    "notificado": "2026-12-20T16:16:21.794542-03:00"
   },
-  "int:lluvia": {
-   "nivel": 1,
-   "nombre": "Lluvias",
-   "ausente": 0,
-   "notificado": "2026-12-20T16:00:29.004378-03:00"
-  },
   "smn:tormentas": {
    "nivel": 1,
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-20T18:14:38.595159-03:00"
+  },
+  "int:lluvia": {
+   "nivel": 1,
+   "nombre": "Lluvias",
+   "ausente": 1,
+   "notificado": "2026-12-20T16:00:29.004378-03:00"
   }
  },
  "seguimiento": {
