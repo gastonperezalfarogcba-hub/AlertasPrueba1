@@ -844,6 +844,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0344_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0403_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -883,11 +886,8 @@
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-18T22:20:26.423288-03:00",
-  "desde": "2026-12-19T23:20:37.856988-03:00",
-  "ultimo": "2026-12-20T00:20:21.448331-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-20T01:10:22.603608-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-20T01:00:32.198179-03:00",
