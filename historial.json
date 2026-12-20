@@ -1501,5 +1501,30 @@
    "escenarios": 122,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-20T16:16:21.794528-03:00",
+  "aviso": "sube",
+  "id": "int:calor",
+  "fuente": "pronostico",
+  "fenomeno": "calor",
+  "nivel": 2,
+  "desde": "2026-12-21T00:00:00-03:00",
+  "hasta": "2026-12-24T00:00:00-03:00",
+  "comunas": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "max": {
+   "tmax": 35.1
+  },
+  "prob": {
+   "nivel": 1,
+   "amarillo": 9,
+   "escenarios": 82,
+   "confianza": "baja"
+  }
  }
 ]
