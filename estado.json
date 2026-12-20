@@ -887,10 +887,10 @@
    "notificado": "2026-12-19T11:20:40.901393-03:00"
   },
   "int:calor": {
-   "nivel": 1,
+   "nivel": 2,
    "nombre": "Temperaturas extremas · calor",
    "ausente": 0,
-   "notificado": "2026-12-19T16:40:33.545529-03:00"
+   "notificado": "2026-12-20T05:50:23.266696-03:00"
   },
   "smn:tormentas": {
    "nivel": 1,
@@ -916,8 +916,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T05:40:36.669910-03:00",
-  "texto": "📡 Seguimiento · Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO (hasta hoy 09:13)\n05:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 35 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 0 · 4 mm\n💨 Viento: ráfagas de hasta 45 km/h (sin alerta)\n⛈️ Tormentas: probables 08 h · Comuna 8\n🌡️ 24° ahora · mínima 23°\n\nHora por hora (máx. en la Ciudad):\n05h 🌤️ 0,2 mm · 💨 35 km/h\n06h 🌤️ 0,0 mm · 💨 42 km/h\n07h 🌤️ 0,0 mm · 💨 45 km/h\n08h ⛈️ 1,3 mm · 💨 38 km/h · 1 com.\n09h 🌧️ 2,5 mm · 💨 44 km/h · 15 com.\n10h 🌤️ 0,1 mm · 💨 38 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-20T05:50:23.266577-03:00",
+  "texto": "🟠 ⬆️ SUBE A ALERTA NARANJA · Temperaturas extremas · calor\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: hoy al 22/12\n📍 Dónde: Comunas 8, 9, 10, 11 (aprox.)\n🌡️ Temperaturas máximas de hasta 36 °C, con noches cálidas\n\nAbrir las alertas en el tablero"
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
