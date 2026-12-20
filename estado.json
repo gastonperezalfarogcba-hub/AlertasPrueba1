@@ -500,9 +500,6 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220084434_Lluvia_Patagonia_alertas_alertas_5.xml": {
    "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_1205_cap_es.xml": {
-   "caba": false
   }
  },
  "eventos": {
@@ -523,17 +520,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-20T10:20:26.603186-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 8, 9, 10, 11\n💧 Intensidad: débil (hasta 0,8 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 11 h aprox. · hasta 1 mm más (Comuna 9)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-20T11:10:23.785194-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 09:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-20",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-20T06:30:31.211762-03:00",
-  "desde": "2026-12-20T09:20:24.154639-03:00",
-  "ultimo": "2026-12-20T10:20:26.603297-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-20T11:10:23.785299-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-20T11:00:30.819952-03:00",
