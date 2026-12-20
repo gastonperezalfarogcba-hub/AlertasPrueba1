@@ -841,6 +841,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0133_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0214_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -867,14 +870,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-19T20:00:29.874067-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nLunes 21/12 · 23° / 36° · 💧 63 %\n   🟡 Temperaturas extremas · calor: máximas de hasta 36 °C · prob. 35 % · Comunas 2, 3, 4, 5, 7, 8, 9, 10, 11\n   🟡 Tormentas: tormentas (probabilidad 63 %) · Comunas 8, 9, 10, 11\n   confianza media\nMartes 22/12 · 23° / 35° · 💧 75 %\n   🟡 Tormentas: tormentas (probabilidad 75 %) · Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n   🟡 Temperaturas extremas · calor: máximas de hasta 35 °C · prob. 22 % · Comunas 2, 3, 4, 5, 7, 8, 9, 10, 11\n   confianza media\nMiércoles 23/12 · 21° / 33° · 💧 75 %\n   🟡 Tormentas: tormentas (probabilidad 69 %) · Comuna 8\n   confianza baja\nJueves 24/12 · 23° / 35° · 💧 40 %\nViernes 25/12 · 18° / 31°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-19T23:20:37.856926-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 01 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-19",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-18T22:20:26.423288-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-18T22:20:26.423288-03:00",
+  "desde": "2026-12-19T23:20:37.856988-03:00",
+  "ultimo": "2026-12-19T23:20:37.856990-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-19T23:00:31.406640-03:00",
