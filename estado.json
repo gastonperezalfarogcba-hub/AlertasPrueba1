@@ -842,9 +842,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0133_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0214_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0232_cap_es.xml": {
    "caba": false
   }
@@ -889,7 +886,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-18T22:20:26.423288-03:00",
   "desde": "2026-12-19T23:20:37.856988-03:00",
-  "ultimo": "2026-12-19T23:20:37.856990-03:00",
+  "ultimo": "2026-12-20T00:20:21.448331-03:00",
   "secos": 0
  },
  "ensambles": {
