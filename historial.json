@@ -1526,5 +1526,34 @@
    "escenarios": 82,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-20T18:14:38.595149-03:00",
+  "aviso": "nueva",
+  "id": "smn:tormentas",
+  "fuente": "smn",
+  "fenomeno": "Tormentas",
+  "nivel": 1,
+  "desde": "2026-12-21T21:00:00-03:00",
+  "hasta": "2026-12-22T02:59:59-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": null,
+  "prob": null
  }
 ]
