@@ -1475,5 +1475,31 @@
    "escenarios": 82,
    "confianza": "media"
   }
+ },
+ {
+  "fecha": "2026-12-20T16:00:29.004365-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-21T19:00:00-03:00",
+  "hasta": "2026-12-21T20:00:00-03:00",
+  "comunas": [
+   11,
+   12,
+   14,
+   15
+  ],
+  "max": {
+   "lluvia_12h": 24.5,
+   "lluvia_1h": 21.4
+  },
+  "prob": {
+   "nivel": 5,
+   "amarillo": 5,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
