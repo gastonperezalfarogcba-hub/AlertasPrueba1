@@ -939,17 +939,17 @@
    "ausente": 0,
    "notificado": "2026-12-19T11:20:40.901393-03:00"
   },
-  "int:calor": {
-   "nivel": 1,
-   "nombre": "Temperaturas extremas · calor",
-   "ausente": 0,
-   "notificado": "2026-12-20T23:20:33.408936-03:00"
-  },
   "smn:tormentas": {
    "nivel": 1,
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-20T18:14:38.595159-03:00"
+  },
+  "int:calor": {
+   "nivel": 1,
+   "nombre": "Temperaturas extremas · calor",
+   "ausente": 1,
+   "notificado": "2026-12-20T23:20:33.408936-03:00"
   }
  },
  "seguimiento": {
