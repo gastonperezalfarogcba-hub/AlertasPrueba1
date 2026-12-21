@@ -1592,5 +1592,21 @@
   "aviso": "fin",
   "id": "int:calor",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-21T06:50:28.096816-03:00",
+  "aviso": "nueva",
+  "id": "smn:tormentas fuertes",
+  "fuente": "smn",
+  "fenomeno": "TORMENTAS FUERTES",
+  "nivel": 2,
+  "desde": "2026-12-21T09:41:00-03:00",
+  "hasta": "2026-12-21T11:41:00-03:00",
+  "comunas": [
+   11,
+   12
+  ],
+  "max": null,
+  "prob": null
  }
 ]
