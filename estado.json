@@ -1070,9 +1070,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225539_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2305_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2327_cap_es.xml": {
    "caba": false
   }
@@ -1111,7 +1108,7 @@
   "seco_desde": "2026-12-20T11:10:23.785299-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-20T20:10:27.010048-03:00",
+  "calculado": "2026-12-20T21:10:42.999403-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1132,8 +1129,8 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 15,
-    "naranja": 2,
+    "amarillo": 12,
+    "naranja": 4,
     "rojo": 0,
     "escenarios": 82
    },
@@ -1185,8 +1182,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 6,
-     "naranja": 2,
+     "amarillo": 5,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1199,7 +1196,7 @@
    },
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 9,
+     "amarillo": 7,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1211,7 +1208,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 7,
+     "amarillo": 6,
      "naranja": 2,
      "rojo": 0,
      "escenarios": 82
@@ -1237,8 +1234,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 10,
-     "naranja": 2,
+     "amarillo": 9,
+     "naranja": 4,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1251,7 +1248,7 @@
    },
    "2026-12-24": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1264,7 +1261,7 @@
     },
     "calor": {
      "amarillo": 7,
-     "naranja": 1,
+     "naranja": 4,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1283,14 +1280,14 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 4,
-     "naranja": 0,
+     "amarillo": 2,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1309,14 +1306,14 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "calor": {
      "amarillo": 2,
-     "naranja": 0,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
