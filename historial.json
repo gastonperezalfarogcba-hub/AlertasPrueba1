@@ -1614,5 +1614,31 @@
   "aviso": "fin",
   "id": "smn:tormentas fuertes",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-21T16:30:30.706275-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-21T17:00:00-03:00",
+  "hasta": "2026-12-21T22:00:00-03:00",
+  "comunas": [
+   5,
+   6,
+   7,
+   10
+  ],
+  "max": {
+   "lluvia_12h": 40.5,
+   "lluvia_1h": 13.2
+  },
+  "prob": {
+   "nivel": 20,
+   "amarillo": 20,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
