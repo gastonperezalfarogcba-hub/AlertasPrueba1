@@ -871,6 +871,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221123142_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_1347_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -891,8 +894,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-21T10:20:35.979736-03:00",
-  "texto": "📡 Seguimiento finalizado\nYa no hay alertas vigentes para la Ciudad. Se dejan de enviar los partes cada 30 minutos."
+  "fecha": "2026-12-21T10:50:24.859127-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 4,5 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 11 h aprox. · hasta 5 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
@@ -900,7 +903,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-21T09:30:44.691651-03:00",
   "desde": "2026-12-21T09:50:36.630938-03:00",
-  "ultimo": "2026-12-21T09:50:36.630943-03:00",
+  "ultimo": "2026-12-21T10:50:24.859222-03:00",
   "secos": 0
  },
  "ensambles": {
