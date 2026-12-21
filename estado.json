@@ -943,7 +943,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-21T20:00:39.175181-03:00",
+  "ultimo": "2026-12-21T20:30:36.197379-03:00",
   "prev": {
    "lluvia_max": 14.1,
    "rafaga_max": 25.9
@@ -952,8 +952,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-21T20:00:39.595023-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMiércoles 23/12 · 22° / 32° · 💧 69 %\n   🟡 Tormentas: tormentas (probabilidad 69 %) · Comunas 8, 9, 10, 11\n   confianza media\nJueves 24/12 · 23° / 33° · 💧 39 %\nViernes 25/12 · 21° / 29° · 💧 51 %\nSábado 26/12 · 18° / 28°\nDomingo 27/12 · 16° / 30°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-21T20:30:36.197204-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)\n20:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 10,3 mm en Comuna 1) · ráfagas hasta 26 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 10: 23 · 13 mm · pico 20 h\n   • Comuna 11: 23 · 13 mm · pico 20 h\n   • Comuna 5: 23 · 14 mm · pico 20 h\n   • Comuna 6: 23 · 14 mm · pico 20 h\n   • Otras 11 comunas: entre 14 y 22 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 26 km/h (sin alerta)\n⛈️ Tormentas: probables 20 h · Comunas 1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 15 · posible granizo\n🌡️ 25° ahora · mínima 24°\n\nHora por hora (máx. en la Ciudad):\n20h ⛈️ 10,3 mm · 💨 26 km/h · 15 com.\n21h 🌧️ 0,7 mm · 💨 21 km/h · 11 com.\n22h 🌧️ 1,7 mm · 💨 22 km/h · 15 com.\n23h 🌧️ 2,2 mm · 💨 21 km/h · 15 com.\n00h ☁️ 0,3 mm · 💨 23 km/h\n01h ☁️ 0,0 mm · 💨 23 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
