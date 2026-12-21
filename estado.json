@@ -891,18 +891,11 @@
   }
  },
  "seguimiento": {
-  "activo": true,
-  "ultimo": "2026-12-21T09:50:36.625905-03:00",
-  "prev": {
-   "lluvia_max": 8.9,
-   "rafaga_max": 38.9
-  },
-  "motivo": "Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)",
-  "ausente": 1
+  "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-21T09:50:36.625769-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 14:59)\n09:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 4,1 mm en Comuna 8) · ráfagas hasta 23 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 1: 8 · 4 mm · pico 09 h\n   • Comuna 8: 8 · 9 mm · pico 09 h\n   • Comuna 2: 7 · 4 mm · pico 09 h\n   • Comuna 14: 6 · 4 mm · pico 09 h\n   • Otras 11 comunas: entre 1 y 6 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 39 km/h (sin alerta)\n🌡️ 22° ahora · mínima 22°\n📈 Desde el parte anterior: ⬆️ más lluvia prevista (+9 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n09h 🌧️ 4,1 mm · 💨 23 km/h · 15 com.\n10h 🌧️ 4,5 mm · 💨 39 km/h · 15 com.\n11h ☁️ 0,3 mm · 💨 24 km/h\n12h ☁️ 0,0 mm · 💨 27 km/h\n13h ☁️ 0,0 mm · 💨 28 km/h\n14h ☁️ 0,0 mm · 💨 26 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-21T10:20:35.979736-03:00",
+  "texto": "📡 Seguimiento finalizado\nYa no hay alertas vigentes para la Ciudad. Se dejan de enviar los partes cada 30 minutos."
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
@@ -914,7 +907,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-21T09:20:28.054426-03:00",
+  "calculado": "2026-12-21T10:20:34.847954-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
