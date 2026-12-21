@@ -969,7 +969,7 @@
   "seco_desde": "2026-12-20T11:10:23.785299-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-21T02:20:26.041305-03:00",
+  "calculado": "2026-12-21T03:20:28.525638-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -978,7 +978,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 3,
+    "amarillo": 4,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
@@ -990,8 +990,8 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 11,
-    "naranja": 2,
+    "amarillo": 10,
+    "naranja": 0,
     "rojo": 0,
     "escenarios": 82
    },
@@ -1017,7 +1017,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
+     "amarillo": 6,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1031,7 +1031,7 @@
    },
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 5,
+     "amarillo": 7,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1044,7 +1044,7 @@
     },
     "calor": {
      "amarillo": 6,
-     "naranja": 1,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1057,7 +1057,7 @@
    },
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 6,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1069,8 +1069,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
-     "naranja": 2,
+     "amarillo": 1,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1095,8 +1095,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
-     "naranja": 2,
+     "amarillo": 2,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1115,14 +1115,14 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "calor": {
      "amarillo": 2,
-     "naranja": 1,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1147,8 +1147,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 2,
-     "naranja": 1,
+     "amarillo": 1,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1173,8 +1173,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
-     "naranja": 1,
+     "amarillo": 0,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
