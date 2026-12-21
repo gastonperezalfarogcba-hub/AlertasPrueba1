@@ -1586,5 +1586,11 @@
    "escenarios": 82,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-21T04:40:28.270637-03:00",
+  "aviso": "fin",
+  "id": "int:calor",
+  "nivel": 0
  }
 ]
