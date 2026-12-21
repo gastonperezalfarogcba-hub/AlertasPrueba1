@@ -1016,7 +1016,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-21T07:50:30.489862-03:00",
+  "ultimo": "2026-12-21T08:20:32.701052-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 42.8
@@ -1025,8 +1025,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-21T08:00:33.699558-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMiércoles 23/12 · 22° / 32° · 💧 55 %\n   🟡 Tormentas: tormentas (probabilidad 55 %) · Comunas 1, 2, 3, 5, 6, 11, 12, 13, 14, 15\n   confianza media\nJueves 24/12 · 22° / 34° · 💧 35 %\nViernes 25/12 · 22° / 31° · 💧 69 %\nSábado 26/12 · 18° / 31°\nDomingo 27/12 · 19° / 32°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-21T08:20:32.700910-03:00",
+  "texto": "📡 Seguimiento · Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS (hasta hoy 11:41)\n08:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 0,6 mm en Comuna 9) · ráfagas hasta 22 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 1: 8 · 0 mm · pico 09 h\n   • Comuna 8: 8 · 0 mm · pico 09 h\n   • Comuna 2: 8 · 0 mm · pico 09 h\n   • Comuna 14: 8 · 1 mm · pico 09 h\n   • Otras 10 comunas: entre 2 y 7 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 43 km/h (sin alerta)\n🌡️ 26° ahora · mínima 26°\n\nHora por hora (máx. en la Ciudad):\n08h 🌧️ 0,6 mm · 💨 22 km/h · 15 com.\n09h ☁️ 0,1 mm · 💨 31 km/h\n10h ☁️ 0,0 mm · 💨 32 km/h\n11h ☁️ 0,0 mm · 💨 40 km/h\n12h ☁️ 0,0 mm · 💨 43 km/h\n13h ☁️ 0,0 mm · 💨 41 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
@@ -1038,7 +1038,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-21T07:20:30.219433-03:00",
+  "calculado": "2026-12-21T08:20:29.958945-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1047,8 +1047,8 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 6,
-    "naranja": 0,
+    "amarillo": 11,
+    "naranja": 1,
     "rojo": 0,
     "escenarios": 122
    },
@@ -1074,13 +1074,13 @@
   "dias": {
    "2026-12-21": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 7,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1100,7 +1100,7 @@
    },
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 7,
+     "amarillo": 9,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1178,8 +1178,8 @@
    },
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 1,
-     "naranja": 1,
+     "amarillo": 0,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
