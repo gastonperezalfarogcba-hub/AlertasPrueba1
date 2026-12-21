@@ -883,6 +883,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_1935_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_2008_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -919,7 +922,7 @@
   "seco_desde": "2026-12-21T11:10:48.524443-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-21T16:20:31.408426-03:00",
+  "calculado": "2026-12-21T17:20:24.527971-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
