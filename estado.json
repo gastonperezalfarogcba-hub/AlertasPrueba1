@@ -661,8 +661,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-22T03:20:32.059968-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 3,1 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 06 h aprox. · hasta 4 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-22T04:20:34.221720-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 3,1 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 10 h aprox. · hasta 6 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
@@ -671,11 +671,11 @@
   "seco_desde": "2026-12-22T00:20:38.554068-03:00",
   "anticipado": "2026-12-22T03:00:29.346634-03:00",
   "desde": "2026-12-22T03:20:32.060076-03:00",
-  "ultimo": "2026-12-22T03:20:32.060080-03:00",
+  "ultimo": "2026-12-22T04:20:34.221872-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-22T03:20:30.946158-03:00",
+  "calculado": "2026-12-22T04:20:33.079451-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
