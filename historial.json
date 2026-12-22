@@ -1646,5 +1646,27 @@
   "aviso": "fin",
   "id": "int:lluvia",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-21T23:10:52.181981-03:00",
+  "aviso": "nueva",
+  "id": "int:calor",
+  "fuente": "pronostico",
+  "fenomeno": "calor",
+  "nivel": 1,
+  "desde": "2026-12-23T00:00:00-03:00",
+  "hasta": "2026-12-25T00:00:00-03:00",
+  "comunas": [
+   8
+  ],
+  "max": {
+   "tmax": 34.4
+  },
+  "prob": {
+   "nivel": 10,
+   "amarillo": 10,
+   "escenarios": 82,
+   "confianza": "baja"
+  }
  }
 ]
