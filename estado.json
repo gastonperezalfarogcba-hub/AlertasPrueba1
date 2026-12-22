@@ -940,9 +940,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Viento_Cordillera_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1411_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1419_cap_es.xml": {
    "caba": false
   },
@@ -959,6 +956,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1607_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1611_cap_es.xml": {
    "caba": false
   }
  },
@@ -1002,7 +1002,7 @@
   "seco_desde": "2026-12-22T11:40:29.561111-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-22T12:20:27.153206-03:00",
+  "calculado": "2026-12-22T13:20:32.054185-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1011,7 +1011,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 25,
+    "amarillo": 27,
     "naranja": 5,
     "rojo": 1,
     "escenarios": 122
