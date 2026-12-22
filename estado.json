@@ -939,9 +939,6 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Viento_Cordillera_alertas_alertas_9.xml": {
    "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1902_cap_es.xml": {
-   "caba": false
   }
  },
  "eventos": {
