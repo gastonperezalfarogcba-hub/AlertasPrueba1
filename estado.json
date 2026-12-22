@@ -945,6 +945,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2109_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2118_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -975,7 +978,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-22T18:00:27.891062-03:00",
+  "ultimo": "2026-12-22T18:30:31.243386-03:00",
   "prev": {
    "lluvia_max": 10.8,
    "rafaga_max": 42.8
@@ -984,8 +987,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-22T18:00:27.890942-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)\n18:00 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 14 de 15 comunas (máx. 1,3 mm en Comuna 12) · ráfagas hasta 43 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   🟡 Comuna 8: 28 · 11 mm · pico 19 h\n   🟡 Comuna 4: 25 · 8 mm · pico 19 h\n   🟡 Comuna 7: 24 · 8 mm · pico 19 h\n   🟡 Comuna 9: 23 · 10 mm · pico 19 h\n   • Otras 11 comunas: entre 11 y 22 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 43 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 19 y las 21 h · Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11\n🌡️ 27° ahora · mínima 24°\n\nHora por hora (máx. en la Ciudad):\n18h 🌧️ 1,3 mm · 💨 43 km/h · 14 com.\n19h ⛈️ 3,3 mm · 💨 26 km/h · 15 com.\n20h ⛈️ 6,9 mm · 💨 26 km/h · 15 com.\n21h 🌧️ 1,7 mm · 💨 24 km/h · 15 com.\n22h ☁️ 0,2 mm · 💨 27 km/h\n23h ☁️ 0,0 mm · 💨 25 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-22T18:30:31.243260-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)\n18:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 14 de 15 comunas (máx. 1,3 mm en Comuna 12) · ráfagas hasta 43 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   🟡 Comuna 8: 28 · 11 mm · pico 19 h\n   🟡 Comuna 4: 25 · 8 mm · pico 19 h\n   🟡 Comuna 7: 24 · 8 mm · pico 19 h\n   🟡 Comuna 9: 23 · 10 mm · pico 19 h\n   • Otras 11 comunas: entre 11 y 22 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 43 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 19 y las 21 h · Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11\n🌡️ 27° ahora · mínima 24°\n\nHora por hora (máx. en la Ciudad):\n18h 🌧️ 1,3 mm · 💨 43 km/h · 14 com.\n19h ⛈️ 3,3 mm · 💨 26 km/h · 15 com.\n20h ⛈️ 6,9 mm · 💨 26 km/h · 15 com.\n21h 🌧️ 1,7 mm · 💨 24 km/h · 15 com.\n22h ☁️ 0,2 mm · 💨 27 km/h\n23h ☁️ 0,0 mm · 💨 25 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
