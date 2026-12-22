@@ -66,9 +66,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1004_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222090113_Tormenta_Llanura_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -720,9 +717,6 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222090115_Nevada_Cordillera_alertas_alertas_1.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1104_cap_es.xml": {
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1124_cap_es.xml": {
