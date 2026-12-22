@@ -66,9 +66,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_2207_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221210937_Tormenta_Llanura_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -928,6 +925,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_2351_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0010_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -970,11 +970,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-21T11:10:48.524443-03:00",
   "desde": "2026-12-21T18:20:47.163074-03:00",
-  "ultimo": "2026-12-21T20:20:49.463031-03:00",
+  "ultimo": "2026-12-21T21:20:53.104449-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-21T20:20:29.087585-03:00",
+  "calculado": "2026-12-21T21:20:52.769390-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -983,8 +983,8 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 15,
-    "naranja": 2,
+    "amarillo": 20,
+    "naranja": 4,
     "rojo": 0,
     "escenarios": 122
    },
@@ -995,8 +995,8 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 16,
-    "naranja": 1,
+    "amarillo": 10,
+    "naranja": 0,
     "rojo": 0,
     "escenarios": 82
    },
@@ -1010,7 +1010,7 @@
   "dias": {
    "2026-12-21": {
     "lluvia": {
-     "amarillo": 10,
+     "amarillo": 6,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1022,7 +1022,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 6,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1036,8 +1036,8 @@
    },
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 12,
-     "naranja": 1,
+     "amarillo": 13,
+     "naranja": 2,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1048,7 +1048,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 6,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1062,8 +1062,8 @@
    },
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 11,
-     "naranja": 2,
+     "amarillo": 18,
+     "naranja": 4,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1074,8 +1074,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 6,
-     "naranja": 1,
+     "amarillo": 5,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1088,8 +1088,8 @@
    },
    "2026-12-24": {
     "lluvia": {
-     "amarillo": 4,
-     "naranja": 0,
+     "amarillo": 5,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1100,8 +1100,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 12,
-     "naranja": 1,
+     "amarillo": 6,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1126,8 +1126,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 7,
-     "naranja": 1,
+     "amarillo": 1,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1146,7 +1146,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1172,7 +1172,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
