@@ -922,6 +922,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0113_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0124_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -940,7 +943,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-21T22:00:31.795062-03:00",
+  "ultimo": "2026-12-21T22:30:32.895550-03:00",
   "prev": {
    "lluvia_max": 6.8,
    "rafaga_max": 45.7
@@ -949,8 +952,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-21T22:10:45.780044-03:00",
-  "texto": "✅ FINALIZÓ · Lluvias · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-21T22:30:32.895407-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)\n22:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 1,7 mm en Comuna 8) · ráfagas hasta 22 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 4: 0 · 5 mm\n   • Comuna 8: 0 · 7 mm\n   • Comuna 1: 0 · 5 mm\n   • Comuna 2: 0 · 5 mm\n   • Otras 11 comunas: entre 0 y 0 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 46 km/h (sin alerta)\n⛈️ Tormentas: probables 03 h · Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 · posible granizo\n🌡️ 25° ahora · mínima 22°\n\nHora por hora (máx. en la Ciudad):\n22h 🌧️ 1,7 mm · 💨 22 km/h · 15 com.\n23h 🌧️ 2,2 mm · 💨 21 km/h · 15 com.\n00h ☁️ 0,3 mm · 💨 23 km/h\n01h ☁️ 0,0 mm · 💨 23 km/h\n02h ☁️ 0,0 mm · 💨 29 km/h\n03h ⛈️ 3,9 mm · 💨 46 km/h · 11 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
