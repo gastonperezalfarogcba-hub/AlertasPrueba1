@@ -1,71 +1,5 @@
 {
  "cap_cache": {
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87007_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87016_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87046_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87047_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87078_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87097_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87121_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87129_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87148_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87155_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87162_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87163_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87166_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87178_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87217_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87257_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87289_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87320_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87328_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135450_Lluvia_Patagonia_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -947,6 +881,72 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2118_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87007_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87016_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87046_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87047_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87078_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87097_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87121_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87129_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87148_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87155_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87162_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87163_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87166_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87178_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87217_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87257_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87311_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87320_cap_es.xml": {
+   "caba": false
+  },
+  "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2140_cap_es.xml": {
    "caba": false
   }
  },
