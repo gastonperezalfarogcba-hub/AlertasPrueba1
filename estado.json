@@ -721,6 +721,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1124_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1212_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -747,17 +750,20 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-22T08:00:52.374973-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nJueves 24/12 · 22° / 33° · 💧 50 %\n   🟡 Tormentas: tormentas (probabilidad 50 %) · Comunas 4, 7, 8\n   🟡 Temperaturas extremas · calor: máximas de hasta 33 °C · prob. 12 % · Comuna 8\n   confianza media\nViernes 25/12 · 20° / 30° · 💧 69 %\n   🔴 Tormentas: tormentas (probabilidad 69 %) · Toda la Ciudad\n   🟠 Lluvias: lluvia de hasta 114 mm en el día · prob. 1 % · Toda la Ciudad\n   🟡 Viento: ráfagas de hasta 71 km/h · prob. 0 % · Comunas 1, 2, 3, 4, 5, 6, 7, 8, 12, 13, 14, 15\n   confianza media\nSábado 26/12 · 17° / 27° · 💧 55 %\nDomingo 27/12 · 16° / 27°\nLunes 28/12 · 18° / 27°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-22T09:20:32.463199-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 1,7 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 12 h aprox. · hasta 6 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-22T06:10:28.231055-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-22T06:10:28.231055-03:00",
+  "desde": "2026-12-22T09:20:32.463312-03:00",
+  "ultimo": "2026-12-22T09:20:32.463316-03:00",
+  "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-22T08:20:27.977905-03:00",
+  "calculado": "2026-12-22T09:20:28.701814-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -766,9 +772,9 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 15,
-    "naranja": 2,
-    "rojo": 0,
+    "amarillo": 25,
+    "naranja": 5,
+    "rojo": 1,
     "escenarios": 122
    },
    "viento": {
@@ -778,7 +784,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 12,
+    "amarillo": 10,
     "naranja": 4,
     "rojo": 0,
     "escenarios": 82
@@ -793,8 +799,8 @@
   "dias": {
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 7,
-     "naranja": 1,
+     "amarillo": 13,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -805,7 +811,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 4,
+     "amarillo": 5,
      "naranja": 4,
      "rojo": 0,
      "escenarios": 82
@@ -819,8 +825,8 @@
    },
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 12,
-     "naranja": 2,
+     "amarillo": 18,
+     "naranja": 4,
      "rojo": 0,
      "escenarios": 82
     },
@@ -831,7 +837,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 11,
+     "amarillo": 10,
      "naranja": 4,
      "rojo": 0,
      "escenarios": 82
@@ -845,8 +851,8 @@
    },
    "2026-12-24": {
     "lluvia": {
-     "amarillo": 4,
-     "naranja": 1,
+     "amarillo": 5,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -857,7 +863,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 12,
+     "amarillo": 9,
      "naranja": 4,
      "rojo": 0,
      "escenarios": 82
@@ -871,7 +877,7 @@
    },
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 6,
+     "amarillo": 7,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
@@ -883,7 +889,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -929,7 +935,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
