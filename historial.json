@@ -1680,5 +1680,27 @@
   "aviso": "fin",
   "id": "smn:tormentas",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-22T06:10:27.792883-03:00",
+  "aviso": "nueva",
+  "id": "int:calor",
+  "fuente": "pronostico",
+  "fenomeno": "calor",
+  "nivel": 1,
+  "desde": "2026-12-23T00:00:00-03:00",
+  "hasta": "2026-12-25T00:00:00-03:00",
+  "comunas": [
+   8
+  ],
+  "max": {
+   "tmax": 32.7
+  },
+  "prob": {
+   "nivel": 5,
+   "amarillo": 5,
+   "escenarios": 82,
+   "confianza": "baja"
+  }
  }
 ]

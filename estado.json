@@ -646,24 +646,26 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-19T11:20:40.901393-03:00"
+  },
+  "int:calor": {
+   "nivel": 1,
+   "nombre": "Temperaturas extremas · calor",
+   "ausente": 0,
+   "notificado": "2026-12-22T06:10:27.792902-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-22T05:20:32.136014-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 8, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,8 mm/h en Comuna 8)\n⏳ Próximas horas: lluvia hasta las 11 h aprox. · hasta 5 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-22T06:10:28.231009-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 03:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-22T00:20:38.554068-03:00",
-  "anticipado": "2026-12-22T03:00:29.346634-03:00",
-  "desde": "2026-12-22T03:20:32.060076-03:00",
-  "ultimo": "2026-12-22T05:20:32.136127-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-22T06:10:28.231055-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-22T05:20:29.344552-03:00",
