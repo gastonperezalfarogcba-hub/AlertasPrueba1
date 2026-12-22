@@ -896,9 +896,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261221211056_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0016_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0032_cap_es.xml": {
    "caba": false
   },
@@ -906,9 +903,6 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0103_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0124_cap_es.xml": {
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_0143_cap_es.xml": {
@@ -939,27 +933,21 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-20T18:14:38.595159-03:00"
-  },
-  "int:calor": {
-   "nivel": 1,
-   "nombre": "Temperaturas extremas · calor",
-   "ausente": 1,
-   "notificado": "2026-12-21T23:10:52.181994-03:00"
   }
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-21T23:00:42.408218-03:00",
+  "ultimo": "2026-12-21T23:30:27.223839-03:00",
   "prev": {
-   "lluvia_max": 13.7,
-   "rafaga_max": 47.2
+   "lluvia_max": 3.2,
+   "rafaga_max": 55.4
   },
   "motivo": "Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)",
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-21T23:10:52.181854-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Temperaturas extremas · calor\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: 23/12 al 24/12\n📍 Dónde: Comuna 8 (aprox.)\n🌡️ Temperaturas máximas de hasta 34 °C, con noches cálidas\n\nAbrir las alertas en el tablero"
+  "fecha": "2026-12-21T23:30:27.223795-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)\n23:30 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 27 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 1: 0 · 2 mm\n   • Comuna 2: 0 · 2 mm\n   • Comuna 3: 0 · 2 mm\n   • Comuna 4: 0 · 2 mm\n   • Otras 10 comunas: entre 0 y 0 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 55 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 03 y las 05 h · Toda la Ciudad · posible granizo\n🌡️ 26° ahora · mínima 21°\n📈 Desde el parte anterior: ⬇️ menos lluvia prevista (-10 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n23h ☁️ 0,1 mm · 💨 27 km/h\n00h ☁️ 0,0 mm · 💨 28 km/h\n01h ☁️ 0,0 mm · 💨 18 km/h\n02h ☁️ 0,0 mm · 💨 19 km/h\n03h ⛈️ 0,9 mm · 💨 48 km/h · 1 com.\n04h ⛈️ 3,1 mm · 💨 55 km/h · 15 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-21",
  "tg_offset": 253065134,
