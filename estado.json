@@ -874,12 +874,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Viento_Cordillera_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2105_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2109_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2118_cap_es.xml": {
    "caba": false
   },
@@ -957,12 +951,6 @@
    "ausente": 0,
    "notificado": "2026-12-19T11:20:40.901393-03:00"
   },
-  "int:calor": {
-   "nivel": 1,
-   "nombre": "Temperaturas extremas · calor",
-   "ausente": 0,
-   "notificado": "2026-12-22T06:10:27.792902-03:00"
-  },
   "int:lluvia": {
    "nivel": 1,
    "nombre": "Lluvias",
@@ -974,6 +962,12 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-22T07:10:43.177878-03:00"
+  },
+  "int:calor": {
+   "nivel": 1,
+   "nombre": "Temperaturas extremas · calor",
+   "ausente": 1,
+   "notificado": "2026-12-22T06:10:27.792902-03:00"
   }
  },
  "seguimiento": {
@@ -997,7 +991,7 @@
   "seco_desde": "2026-12-22T11:40:29.561111-03:00",
   "desde": "2026-12-22T17:20:36.001841-03:00",
   "ultimo": "2026-12-22T18:20:31.634930-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-22T18:20:30.316774-03:00",
