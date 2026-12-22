@@ -66,9 +66,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1212_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1254_cap_es.xml": {
    "caba": false
   },
@@ -951,6 +948,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222135452_Viento_Cordillera_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_1411_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -977,8 +977,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-22T10:20:34.063076-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 3,1 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 12 h aprox. · hasta 5 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-22T11:20:36.447988-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 3,1 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 12 h aprox. · hasta 4 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
@@ -986,11 +986,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-22T06:10:28.231055-03:00",
   "desde": "2026-12-22T09:20:32.463312-03:00",
-  "ultimo": "2026-12-22T10:20:34.063184-03:00",
+  "ultimo": "2026-12-22T11:20:36.448129-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-22T10:20:25.936095-03:00",
+  "calculado": "2026-12-22T11:20:29.987141-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
