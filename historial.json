@@ -1731,5 +1731,32 @@
   ],
   "max": null,
   "prob": null
+ },
+ {
+  "fecha": "2026-12-22T12:00:37.263407-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-24T11:00:00-03:00",
+  "hasta": "2026-12-24T12:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   12,
+   15
+  ],
+  "max": {
+   "lluvia_12h": 30.0,
+   "lluvia_1h": 29.6
+  },
+  "prob": {
+   "nivel": 25,
+   "amarillo": 25,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
