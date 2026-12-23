@@ -602,6 +602,42 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2032_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2040_cap_es.xml": {
+   "caba": true,
+   "comunas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "identificador": "urn:oid:2.49.0.1.32.0.2026.12.23.20.40.00",
+   "tipo": "Alert",
+   "enviado": "2026-12-23T20:40:00-03:00",
+   "evento": "TORMENTAS FUERTES",
+   "severidad": "Severe",
+   "urgencia": "Immediate",
+   "certeza": "Observed",
+   "desde": "2026-12-23T20:40:00-03:00",
+   "hasta": "2026-12-23T21:40:00-03:00",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
+   "descripcion": "TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
+   "instrucciones": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "web": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2040_cap_es.xml",
+   "areas": [
+    "BUENOS AIRES: AVELLANEDA - GRAL RODRIGUEZ - GRAL SAN MARTIN - HURLINGHAM - ITUZAINGO - LA MATANZA - LANUS - LUJAN - MARCOS PAZ - MERLO - MORENO - MORON - TRES DE FEBRERO - VICENTE LOPEZ. CAPITAL FEDERAL: CABA."
+   ]
   }
  },
  "eventos": {
@@ -610,14 +646,27 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-23T09:50:41.204385-03:00"
+  },
+  "smn:tormentas fuertes": {
+   "nivel": 2,
+   "nombre": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
+   "ausente": 0,
+   "notificado": "2026-12-23T17:50:37.785431-03:00"
   }
  },
  "seguimiento": {
-  "activo": false
+  "activo": true,
+  "ultimo": "2026-12-23T17:50:38.204293-03:00",
+  "prev": {
+   "lluvia_max": 0,
+   "rafaga_max": 24.8
+  },
+  "motivo": "Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO (hasta hoy 21:40)",
+  "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T17:40:31.755337-03:00",
-  "texto": "✅ FINALIZÓ · Lluvias · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-23T17:50:38.204254-03:00",
+  "texto": "📡 Seguimiento · Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO (hasta hoy 21:40)\n17:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 25 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 25 km/h (sin alerta)\n🌡️ 28° ahora · mínima 25°\n\nHora por hora (máx. en la Ciudad):\n17h ☁️ 0,0 mm · 💨 25 km/h\n18h ☁️ 0,0 mm · 💨 20 km/h\n19h ☁️ 0,0 mm · 💨 17 km/h\n20h ☁️ 0,0 mm · 💨 17 km/h\n21h 🌤️ 0,0 mm · 💨 16 km/h\n22h 🌤️ 0,0 mm · 💨 14 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-23",
  "tg_offset": 253065134,

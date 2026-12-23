@@ -2029,5 +2029,34 @@
   "aviso": "fin",
   "id": "int:lluvia",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-23T17:50:37.785419-03:00",
+  "aviso": "nueva",
+  "id": "smn:tormentas fuertes",
+  "fuente": "smn",
+  "fenomeno": "TORMENTAS FUERTES",
+  "nivel": 2,
+  "desde": "2026-12-23T20:40:00-03:00",
+  "hasta": "2026-12-23T21:40:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": null,
+  "prob": null
  }
 ]
