@@ -63,12 +63,6 @@
   "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0537_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0543_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0601_cap_es.xml": {
    "caba": false
   },
@@ -874,6 +868,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0719_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0738_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0743_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -892,17 +892,17 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-23T04:20:31.302596-03:00",
+  "ultimo": "2026-12-23T04:50:25.092816-03:00",
   "prev": {
-   "lluvia_max": 19.8,
-   "rafaga_max": 31.7
+   "lluvia_max": 0,
+   "rafaga_max": 37.1
   },
   "motivo": "Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)",
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T04:30:35.141165-03:00",
-  "texto": "✅ FINALIZÓ · Tormentas · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-23T04:50:25.092672-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n04:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 37 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 14 · 1 mm · pico 08 h\n   • Comuna 4: 14 · 1 mm · pico 08 h\n   • Comuna 2: 13 · 1 mm · pico 08 h\n   • Comuna 14: 13 · 0 mm · pico 08 h\n   • Otras 11 comunas: entre 8 y 13 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 37 km/h (sin alerta)\n🌡️ 23° ahora · mínima 22°\n📈 Desde el parte anterior: ⬇️ menos lluvia prevista (-20 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n04h ☁️ 0,0 mm · 💨 37 km/h\n05h ☁️ 0,0 mm · 💨 35 km/h\n06h ☁️ 0,0 mm · 💨 37 km/h\n07h ☁️ 0,1 mm · 💨 35 km/h\n08h 🌧️ 1,3 mm · 💨 31 km/h · 11 com.\n09h ☁️ 0,2 mm · 💨 27 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
