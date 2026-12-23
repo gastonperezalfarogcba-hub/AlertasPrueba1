@@ -63,12 +63,6 @@
   "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2213_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2215_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2221_cap_es.xml": {
    "caba": false
   },
@@ -1084,6 +1078,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261222232528_Tormenta_Llanura_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0004_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0010_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -1126,11 +1126,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-22T11:40:29.561111-03:00",
   "desde": "2026-12-22T17:20:36.001841-03:00",
-  "ultimo": "2026-12-22T20:20:48.498036-03:00",
+  "ultimo": "2026-12-22T21:20:55.944954-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-22T20:20:27.719165-03:00",
+  "calculado": "2026-12-22T21:20:54.992745-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1139,8 +1139,8 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 24,
-    "naranja": 2,
+    "amarillo": 10,
+    "naranja": 1,
     "rojo": 0,
     "escenarios": 122
    },
@@ -1166,8 +1166,8 @@
   "dias": {
    "2026-12-22": {
     "lluvia": {
-     "amarillo": 6,
-     "naranja": 0,
+     "amarillo": 7,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1178,7 +1178,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1192,8 +1192,8 @@
    },
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 20,
-     "naranja": 4,
+     "amarillo": 5,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1218,7 +1218,7 @@
    },
    "2026-12-24": {
     "lluvia": {
-     "amarillo": 7,
+     "amarillo": 6,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1230,7 +1230,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
+     "amarillo": 6,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1250,7 +1250,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1276,7 +1276,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
