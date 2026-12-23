@@ -901,6 +901,9 @@
   },
   "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261223031513_Zonda_Cordillera_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0533_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -944,7 +947,7 @@
   "seco_desde": "2026-12-22T11:40:29.561111-03:00",
   "desde": "2026-12-22T17:20:36.001841-03:00",
   "ultimo": "2026-12-23T02:20:37.308826-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-23T02:20:26.194142-03:00",
