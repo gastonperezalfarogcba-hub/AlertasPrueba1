@@ -63,9 +63,6 @@
   "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_1605_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261223124524_Lluvia_Patagonia_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -619,8 +616,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T15:00:49.937632-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: 25/12 14:00 a 25/12 15:00\n📍 Dónde: Toda la Ciudad\n🌧️ Acumulado hasta 8 mm en 12 h (máx. 4,7 mm en 1 h)\n🧮 WRF-SMN 43 mm ⚪ · Open-Meteo 8 mm 🟡 · más lluvia en Comunas 14, 13, 2 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-23T15:10:31.566809-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 1,5 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 21 h aprox. · hasta 6 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-23",
  "tg_offset": 253065134,
@@ -628,7 +625,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-23T09:10:24.403476-03:00",
   "desde": "2026-12-23T11:10:28.554995-03:00",
-  "ultimo": "2026-12-23T14:10:24.982408-03:00",
+  "ultimo": "2026-12-23T15:10:31.566934-03:00",
   "secos": 0
  },
  "ensambles": {
