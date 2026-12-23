@@ -51,12 +51,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2123_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2128_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2134_cap_es.xml": {
    "caba": false
   },
@@ -978,6 +972,12 @@
    "caba": false
   },
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2215_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2222_cap_es.xml": {
    "caba": false
   }
  },
