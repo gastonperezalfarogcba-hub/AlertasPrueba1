@@ -63,9 +63,6 @@
   "http://www3.smn.gob.ar/feeds/CAP/oladecalor/87416_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0533_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0537_cap_es.xml": {
    "caba": false
   },
@@ -910,11 +907,8 @@
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-23T03:20:27.790115-03:00",
-  "desde": "2026-12-23T04:20:31.306477-03:00",
-  "ultimo": "2026-12-23T04:20:31.306483-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-23T04:40:43.575697-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-23T04:20:30.369383-03:00",
