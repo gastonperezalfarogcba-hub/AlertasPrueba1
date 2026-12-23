@@ -913,6 +913,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0629_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0638_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -937,7 +940,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-23T03:20:27.787353-03:00",
+  "ultimo": "2026-12-23T03:50:38.250099-03:00",
   "prev": {
    "lluvia_max": 19.2,
    "rafaga_max": 31.7
@@ -946,8 +949,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T03:20:27.787223-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n03:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 25 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 2: 17 · 19 mm · pico 08 h\n   • Comuna 14: 17 · 12 mm · pico 08 h\n   • Comuna 3: 17 · 19 mm · pico 08 h\n   • Comuna 1: 17 · 19 mm · pico 08 h\n   • Otras 11 comunas: entre 13 y 16 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 32 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 06 y las 09 h · Toda la Ciudad\n🌡️ 23° ahora · mínima 22°\n\nHora por hora (máx. en la Ciudad):\n03h ☁️ 0,0 mm · 💨 25 km/h\n04h ☁️ 0,0 mm · 💨 30 km/h\n05h 🌧️ 0,7 mm · 💨 31 km/h · 12 com.\n06h ⛈️ 16,7 mm · 💨 32 km/h · 15 com.\n07h 🌧️ 1,6 mm · 💨 27 km/h · 15 com.\n08h ⛈️ 1,6 mm · 💨 18 km/h · 8 com.\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-23T03:50:38.249961-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n03:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 25 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 2: 17 · 19 mm · pico 08 h\n   • Comuna 14: 17 · 12 mm · pico 08 h\n   • Comuna 3: 17 · 19 mm · pico 08 h\n   • Comuna 1: 17 · 19 mm · pico 08 h\n   • Otras 11 comunas: entre 13 y 16 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 32 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 06 y las 09 h · Toda la Ciudad\n🌡️ 23° ahora · mínima 22°\n\nHora por hora (máx. en la Ciudad):\n03h ☁️ 0,0 mm · 💨 25 km/h\n04h ☁️ 0,0 mm · 💨 30 km/h\n05h 🌧️ 0,7 mm · 💨 31 km/h · 12 com.\n06h ⛈️ 16,7 mm · 💨 32 km/h · 15 com.\n07h 🌧️ 1,6 mm · 💨 27 km/h · 15 com.\n08h ⛈️ 1,6 mm · 💨 18 km/h · 8 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
