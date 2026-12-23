@@ -1801,5 +1801,42 @@
    "escenarios": 122,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-23T00:00:40.849633-03:00",
+  "aviso": "sube",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 3,
+  "desde": "2026-12-23T00:00:00-03:00",
+  "hasta": "2026-12-23T10:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "lluvia_12h": 137.9,
+   "lluvia_1h": 92.0
+  },
+  "prob": {
+   "nivel": 0,
+   "amarillo": 7,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
