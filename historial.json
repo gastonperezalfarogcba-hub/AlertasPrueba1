@@ -1910,5 +1910,17 @@
   ],
   "max": null,
   "prob": null
+ },
+ {
+  "fecha": "2026-12-23T07:20:32.906715-03:00",
+  "aviso": "fin",
+  "id": "smn:tormentas fuertes",
+  "nivel": 0
+ },
+ {
+  "fecha": "2026-12-23T07:20:33.492811-03:00",
+  "aviso": "fin",
+  "id": "smn:tormentas",
+  "nivel": 0
  }
 ]
