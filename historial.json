@@ -1979,5 +1979,11 @@
    "granizo": true
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-12-23T13:11:36.855396-03:00",
+  "aviso": "fin",
+  "id": "int:lluvia",
+  "nivel": 0
  }
 ]
