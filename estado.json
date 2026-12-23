@@ -904,6 +904,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0607_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0613_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -928,29 +931,26 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-23T02:50:23.622799-03:00",
+  "ultimo": "2026-12-23T03:20:27.787353-03:00",
   "prev": {
-   "lluvia_max": 19.0,
+   "lluvia_max": 19.2,
    "rafaga_max": 31.7
   },
   "motivo": "Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)",
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T02:50:23.622663-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n02:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 27 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 14: 10 · 10 mm · pico 03 h\n   • Comuna 13: 9 · 10 mm · pico 07 h\n   • Comuna 2: 9 · 19 mm · pico 03 h\n   • Comuna 11: 9 · 10 mm · pico 03 h\n   • Otras 11 comunas: entre 8 y 9 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 32 km/h (sin alerta)\n⛈️ Tormentas: probables 06 h · Toda la Ciudad\n🌡️ 23° ahora · mínima 22°\n\nHora por hora (máx. en la Ciudad):\n02h ☁️ 0,2 mm · 💨 27 km/h\n03h ☁️ 0,0 mm · 💨 25 km/h\n04h ☁️ 0,0 mm · 💨 30 km/h\n05h 🌧️ 0,7 mm · 💨 31 km/h · 12 com.\n06h ⛈️ 16,7 mm · 💨 32 km/h · 15 com.\n07h 🌧️ 1,6 mm · 💨 27 km/h · 15 com.\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-23T03:20:27.787223-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n03:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 25 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 2: 17 · 19 mm · pico 08 h\n   • Comuna 14: 17 · 12 mm · pico 08 h\n   • Comuna 3: 17 · 19 mm · pico 08 h\n   • Comuna 1: 17 · 19 mm · pico 08 h\n   • Otras 11 comunas: entre 13 y 16 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 32 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 06 y las 09 h · Toda la Ciudad\n🌡️ 23° ahora · mínima 22°\n\nHora por hora (máx. en la Ciudad):\n03h ☁️ 0,0 mm · 💨 25 km/h\n04h ☁️ 0,0 mm · 💨 30 km/h\n05h 🌧️ 0,7 mm · 💨 31 km/h · 12 com.\n06h ⛈️ 16,7 mm · 💨 32 km/h · 15 com.\n07h 🌧️ 1,6 mm · 💨 27 km/h · 15 com.\n08h ⛈️ 1,6 mm · 💨 18 km/h · 8 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-22T11:40:29.561111-03:00",
-  "desde": "2026-12-22T17:20:36.001841-03:00",
-  "ultimo": "2026-12-23T02:20:37.308826-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-23T03:20:27.790115-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-23T02:20:26.194142-03:00",
+  "calculado": "2026-12-23T03:20:26.735509-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -959,8 +959,8 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 5,
-    "naranja": 1,
+    "amarillo": 4,
+    "naranja": 0,
     "rojo": 0,
     "escenarios": 122
    },
@@ -971,7 +971,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 1,
+    "amarillo": 0,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -986,8 +986,8 @@
   "dias": {
    "2026-12-23": {
     "lluvia": {
-     "amarillo": 5,
-     "naranja": 1,
+     "amarillo": 9,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -998,7 +998,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1024,7 +1024,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1044,7 +1044,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1070,7 +1070,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1128,7 +1128,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1154,7 +1154,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
