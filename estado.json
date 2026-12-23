@@ -1120,17 +1120,17 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-22T23:50:24.841328-03:00",
+  "ultimo": "2026-12-23T00:20:51.409805-03:00",
   "prev": {
-   "lluvia_max": 8.7,
+   "lluvia_max": 4.0,
    "rafaga_max": 33.1
   },
   "motivo": "Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)",
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T00:00:40.849512-03:00",
-  "texto": "🔴 ⬆️ SUBE A ALERTA ROJA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: hoy 00:00 a hoy 10:00\n📍 Dónde: Toda la Ciudad\n🌧️ Acumulado hasta 138 mm en 12 h (máx. 92,0 mm en 1 h)\n🧮 WRF-SMN 138 mm 🔴 · Open-Meteo 35 mm ⚪ · más lluvia en Comunas 8, 7, 9 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-23T00:20:51.409662-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n00:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 3,1 mm en Comuna 8) · ráfagas hasta 32 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   🔴 Comuna 8: 121 · 4 mm · pico 00 h\n   🟠 Comuna 7: 90 · 4 mm · pico 00 h\n   🟠 Comuna 9: 84 · 3 mm · pico 00 h\n   🟠 Comuna 10: 77 · 3 mm · pico 00 h\n   • Otras 11 comunas: entre 38 y 74 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 33 km/h (sin alerta)\n🌡️ 23° ahora · mínima 22°\n📈 Desde el parte anterior: ⬇️ menos lluvia prevista (-5 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n00h 🌧️ 3,1 mm · 💨 32 km/h · 15 com.\n01h ☁️ 0,4 mm · 💨 33 km/h\n02h ☁️ 0,2 mm · 💨 27 km/h\n03h ☁️ 0,0 mm · 💨 25 km/h\n04h ☁️ 0,0 mm · 💨 30 km/h\n05h 🌧️ 0,7 mm · 💨 31 km/h · 12 com.\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-22",
  "tg_offset": 253065134,
@@ -1138,11 +1138,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-22T11:40:29.561111-03:00",
   "desde": "2026-12-22T17:20:36.001841-03:00",
-  "ultimo": "2026-12-22T23:20:25.490619-03:00",
+  "ultimo": "2026-12-23T00:20:51.413256-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-22T23:20:24.652682-03:00",
+  "calculado": "2026-12-23T00:20:50.303330-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1151,19 +1151,19 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 7,
+    "amarillo": 6,
     "naranja": 1,
     "rojo": 0,
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 1,
+    "amarillo": 0,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 4,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -1176,32 +1176,6 @@
    }
   },
   "dias": {
-   "2026-12-22": {
-    "lluvia": {
-     "amarillo": 7,
-     "naranja": 1,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "viento": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "calor": {
-     "amarillo": 2,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "frio": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    }
-   },
    "2026-12-23": {
     "lluvia": {
      "amarillo": 5,
@@ -1210,13 +1184,13 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 4,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1230,7 +1204,7 @@
    },
    "2026-12-24": {
     "lluvia": {
-     "amarillo": 6,
+     "amarillo": 5,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1256,13 +1230,13 @@
    },
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 4,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1346,7 +1320,33 @@
      "escenarios": 82
     },
     "calor": {
+     "amarillo": 1,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "frio": {
      "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    }
+   },
+   "2026-12-29": {
+    "lluvia": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "viento": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "calor": {
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
