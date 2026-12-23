@@ -976,6 +976,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261223211536_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
