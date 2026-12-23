@@ -1985,5 +1985,43 @@
   "aviso": "fin",
   "id": "int:lluvia",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-23T15:00:49.937744-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-25T14:00:00-03:00",
+  "hasta": "2026-12-25T15:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "lluvia_12h": 8.2,
+   "lluvia_24h": 13.6,
+   "lluvia_1h": 4.7
+  },
+  "prob": {
+   "nivel": 0,
+   "amarillo": 0,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
