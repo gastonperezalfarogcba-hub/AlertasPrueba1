@@ -534,42 +534,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261223124530_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2040_cap_es.xml": {
-   "caba": true,
-   "comunas": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
-   "identificador": "urn:oid:2.49.0.1.32.0.2026.12.23.20.40.00",
-   "tipo": "Alert",
-   "enviado": "2026-12-23T20:40:00-03:00",
-   "evento": "TORMENTAS FUERTES",
-   "severidad": "Severe",
-   "urgencia": "Immediate",
-   "certeza": "Observed",
-   "desde": "2026-12-23T20:40:00-03:00",
-   "hasta": "2026-12-23T21:40:00-03:00",
-   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
-   "descripcion": "TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
-   "instrucciones": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "web": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2040_cap_es.xml",
-   "areas": [
-    "BUENOS AIRES: AVELLANEDA - GRAL RODRIGUEZ - GRAL SAN MARTIN - HURLINGHAM - ITUZAINGO - LA MATANZA - LANUS - LUJAN - MARCOS PAZ - MERLO - MORENO - MORON - TRES DE FEBRERO - VICENTE LOPEZ. CAPITAL FEDERAL: CABA."
-   ]
-  },
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87007_cap_es.xml": {
    "caba": false
   },
@@ -626,6 +590,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2128_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2134_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2142_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -638,7 +608,7 @@
   "smn:tormentas fuertes": {
    "nivel": 2,
    "nombre": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-12-23T17:50:37.785431-03:00"
   }
  },
@@ -650,7 +620,7 @@
    "rafaga_max": 22.0
   },
   "motivo": "Alerta naranja del SMN por AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO (hasta hoy 21:40)",
-  "ausente": 0
+  "ausente": 1
  },
  "ultimo_envio": {
   "fecha": "2026-12-23T18:20:32.053301-03:00",
