@@ -2058,5 +2058,40 @@
   ],
   "max": null,
   "prob": null
+ },
+ {
+  "fecha": "2026-12-23T19:01:14.988180-03:00",
+  "aviso": "nueva",
+  "id": "smn:tormentas",
+  "fuente": "smn",
+  "fenomeno": "Tormentas",
+  "nivel": 1,
+  "desde": "2026-12-24T03:00:00-03:00",
+  "hasta": "2026-12-24T08:59:59-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": null,
+  "prob": null
+ },
+ {
+  "fecha": "2026-12-23T19:01:15.506466-03:00",
+  "aviso": "fin",
+  "id": "smn:tormentas fuertes",
+  "nivel": 0
  }
 ]
