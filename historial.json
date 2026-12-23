@@ -2023,5 +2023,11 @@
    "escenarios": 122,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-23T17:40:31.755443-03:00",
+  "aviso": "fin",
+  "id": "int:lluvia",
+  "nivel": 0
  }
 ]

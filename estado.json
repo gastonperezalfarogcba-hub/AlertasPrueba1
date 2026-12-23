@@ -599,6 +599,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2020_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2032_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -607,20 +610,14 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-23T09:50:41.204385-03:00"
-  },
-  "int:lluvia": {
-   "nivel": 1,
-   "nombre": "Lluvias",
-   "ausente": 1,
-   "notificado": "2026-12-23T15:00:49.937757-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T17:30:31.331945-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 11:10.\nInformación, no es una alerta."
+  "fecha": "2026-12-23T17:40:31.755337-03:00",
+  "texto": "✅ FINALIZÓ · Lluvias · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-23",
  "tg_offset": 253065134,
