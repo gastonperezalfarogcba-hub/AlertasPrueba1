@@ -54,9 +54,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0929_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224112537_Tormenta_Cordillera_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -652,17 +649,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-24T09:20:40.338683-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,7 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 12 h aprox. · hasta 2 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-24T09:40:31.845529-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 09:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-24",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-24T01:20:28.804428-03:00",
-  "desde": "2026-12-24T09:20:40.338798-03:00",
-  "ultimo": "2026-12-24T09:20:40.338803-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-24T09:40:31.845644-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-24T09:20:30.348334-03:00",
