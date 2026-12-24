@@ -723,9 +723,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0412_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0420_cap_es.xml": {
    "caba": false
   },
@@ -736,9 +733,6 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0452_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0506_cap_es.xml": {
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0522_cap_es.xml": {
@@ -757,6 +751,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0604_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0606_cap_es.xml": {
    "caba": false
   }
  },
@@ -788,7 +785,7 @@
   "seco_desde": "2026-12-24T01:20:28.804428-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-24T02:20:30.823294-03:00",
+  "calculado": "2026-12-24T03:20:31.282382-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -797,13 +794,13 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 3,
+    "amarillo": 4,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 5,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -856,7 +853,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 2,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -966,7 +963,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -980,7 +977,7 @@
    },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 1,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -992,7 +989,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
