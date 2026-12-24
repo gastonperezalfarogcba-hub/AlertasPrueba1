@@ -652,17 +652,20 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-24T08:00:33.605935-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nSábado 26/12 · 18° / 28° · 💧 63 %\nDomingo 27/12 · 16° / 28°\nLunes 28/12 · 18° / 29°\nMartes 29/12 · 21° / 33°\nMiércoles 30/12 · 18° / 35° · 💧 39 %\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-24T09:20:40.338683-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,7 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 12 h aprox. · hasta 2 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-24",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-24T01:20:28.804428-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-24T01:20:28.804428-03:00",
+  "desde": "2026-12-24T09:20:40.338798-03:00",
+  "ultimo": "2026-12-24T09:20:40.338803-03:00",
+  "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-24T08:20:24.116230-03:00",
+  "calculado": "2026-12-24T09:20:30.348334-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -677,7 +680,7 @@
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 2,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -730,7 +733,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -756,7 +759,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 4,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -834,13 +837,13 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -854,19 +857,19 @@
    },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
