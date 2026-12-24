@@ -2168,5 +2168,36 @@
   "aviso": "fin",
   "id": "smn:tormentas",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-24T04:50:29.979712-03:00",
+  "aviso": "baja",
+  "id": "int:tormenta",
+  "fuente": "pronostico",
+  "fenomeno": "tormenta",
+  "nivel": 1,
+  "desde": "2026-12-25T15:00:00-03:00",
+  "hasta": "2026-12-25T22:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "granizo": true
+  },
+  "prob": null
  }
 ]
