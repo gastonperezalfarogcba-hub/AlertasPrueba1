@@ -54,9 +54,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2243_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2248_cap_es.xml": {
    "caba": false
   },
@@ -1003,11 +1000,17 @@
   }
  },
  "eventos": {
-  "int:tormenta": {
+  "int:lluvia": {
    "nivel": 1,
+   "nombre": "Lluvias",
+   "ausente": 0,
+   "notificado": "2026-12-23T21:50:27.079413-03:00"
+  },
+  "int:tormenta": {
+   "nivel": 2,
    "nombre": "Tormentas",
    "ausente": 0,
-   "notificado": "2026-12-23T09:50:41.204385-03:00"
+   "notificado": "2026-12-23T21:50:27.630835-03:00"
   },
   "smn:tormentas": {
    "nivel": 1,
@@ -1020,14 +1023,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T20:00:51.960004-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nViernes 25/12 · 20° / 27° · 💧 65 %\n   🟡 Tormentas: tormentas (probabilidad 65 %) · Toda la Ciudad\n   confianza media\nSábado 26/12 · 18° / 28° · 💧 47 %\nDomingo 27/12 · 16° / 28°\nLunes 28/12 · 18° / 29°\nMartes 29/12 · 21° / 33°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-23T21:50:28.278026-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 9, 10, 11, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,6 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 22 h aprox. · hasta 1 mm más (Comuna 9)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-23",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-23T17:30:31.332073-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-23T17:30:31.332073-03:00",
+  "desde": "2026-12-23T21:50:28.278065-03:00",
+  "ultimo": "2026-12-23T21:50:28.278068-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-23T21:20:47.056024-03:00",

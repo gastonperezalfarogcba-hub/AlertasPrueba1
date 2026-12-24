@@ -2093,5 +2093,74 @@
   "aviso": "fin",
   "id": "smn:tormentas fuertes",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-23T21:50:27.079399-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-25T13:00:00-03:00",
+  "hasta": "2026-12-25T21:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "lluvia_12h": 69.3,
+   "lluvia_24h": 69.3,
+   "lluvia_1h": 28.1
+  },
+  "prob": {
+   "nivel": 3,
+   "amarillo": 3,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
+ },
+ {
+  "fecha": "2026-12-23T21:50:27.630821-03:00",
+  "aviso": "sube",
+  "id": "int:tormenta",
+  "fuente": "pronostico",
+  "fenomeno": "tormenta",
+  "nivel": 2,
+  "desde": "2026-12-24T09:00:00-03:00",
+  "hasta": "2026-12-25T21:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "granizo": true
+  },
+  "prob": null
  }
 ]
