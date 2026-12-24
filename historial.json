@@ -2162,5 +2162,11 @@
    "granizo": true
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-12-24T01:10:24.567472-03:00",
+  "aviso": "fin",
+  "id": "smn:tormentas",
+  "nivel": 0
  }
 ]

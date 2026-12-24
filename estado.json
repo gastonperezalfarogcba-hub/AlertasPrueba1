@@ -54,9 +54,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0201_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0217_cap_es.xml": {
    "caba": false
   },
@@ -757,27 +754,14 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-23T21:50:27.630835-03:00"
-  },
-  "smn:tormentas": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-23T19:01:14.988192-03:00"
   }
  },
  "seguimiento": {
-  "activo": true,
-  "ultimo": "2026-12-24T00:31:07.316992-03:00",
-  "prev": {
-   "lluvia_max": 0,
-   "rafaga_max": 24.8
-  },
-  "motivo": "Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)",
-  "ausente": 1
+  "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-24T00:31:07.316898-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n00:31 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 17 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 25 km/h (sin alerta)\n🌡️ 24° ahora · mínima 23°\n\nHora por hora (máx. en la Ciudad):\n00h ☁️ 0,2 mm · 💨 17 km/h\n01h ☁️ 0,0 mm · 💨 10 km/h\n02h 🌤️ 0,0 mm · 💨 16 km/h\n03h 🌤️ 0,0 mm · 💨 22 km/h\n04h 🌤️ 0,0 mm · 💨 17 km/h\n05h 🌤️ 0,0 mm · 💨 25 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-24T01:10:25.162642-03:00",
+  "texto": "📡 Seguimiento finalizado\nYa no hay alertas vigentes para la Ciudad. Se dejan de enviar los partes cada 30 minutos."
  },
  "resumen_fecha": "2026-12-23",
  "tg_offset": 253065134,
@@ -786,7 +770,7 @@
   "seco_desde": "2026-12-23T22:10:36.196811-03:00",
   "desde": "2026-12-23T23:10:33.125756-03:00",
   "ultimo": "2026-12-24T00:10:30.760664-03:00",
-  "secos": 0
+  "secos": 1
  },
  "ensambles": {
   "calculado": "2026-12-24T00:20:32.859398-03:00",
