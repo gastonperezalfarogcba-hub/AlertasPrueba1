@@ -1021,17 +1021,17 @@
    "ausente": 0,
    "notificado": "2026-12-24T17:00:33.155680-03:00"
   },
-  "int:tormenta": {
-   "nivel": 1,
-   "nombre": "Tormentas",
-   "ausente": 0,
-   "notificado": "2026-12-24T04:50:29.979728-03:00"
-  },
   "smn:tormentas": {
    "nivel": 1,
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-24T18:11:05.179350-03:00"
+  },
+  "int:tormenta": {
+   "nivel": 1,
+   "nombre": "Tormentas",
+   "ausente": 0,
+   "notificado": "2026-12-24T04:50:29.979728-03:00"
   }
  },
  "seguimiento": {
