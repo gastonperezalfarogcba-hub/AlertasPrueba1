@@ -740,6 +740,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0412_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -760,20 +763,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-24T01:10:25.162642-03:00",
-  "texto": "📡 Seguimiento finalizado\nYa no hay alertas vigentes para la Ciudad. Se dejan de enviar los partes cada 30 minutos."
+  "fecha": "2026-12-24T01:20:28.804279-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 23:10.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-23",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-23T22:10:36.196811-03:00",
-  "desde": "2026-12-23T23:10:33.125756-03:00",
-  "ultimo": "2026-12-24T00:10:30.760664-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-24T01:20:28.804428-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-24T00:20:32.859398-03:00",
+  "calculado": "2026-12-24T01:20:27.880004-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -782,7 +782,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 2,
+    "amarillo": 3,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
