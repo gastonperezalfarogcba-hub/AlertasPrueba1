@@ -723,9 +723,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0606_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0626_cap_es.xml": {
    "caba": false
   },
@@ -735,9 +732,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0655_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0712_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0801_cap_es.xml": {
    "caba": false
   },
@@ -745,6 +739,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0804_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0806_cap_es.xml": {
    "caba": false
   }
  },
@@ -770,7 +767,7 @@
   "seco_desde": "2026-12-24T01:20:28.804428-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-24T04:20:30.878607-03:00",
+  "calculado": "2026-12-24T05:20:46.298736-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -785,7 +782,7 @@
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 2,
+    "amarillo": 4,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
