@@ -2199,5 +2199,11 @@
    "granizo": true
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-12-24T04:51:00.576884-03:00",
+  "aviso": "fin",
+  "id": "int:lluvia",
+  "nivel": 0
  }
 ]
