@@ -42,16 +42,7 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87178_cap_es.xml": {
    "caba": false
   },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87217_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87257_cap_es.xml": {
-   "caba": false
-  },
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
-   "caba": false
-  },
-  "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87222_cap_es.xml": {
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_2010_cap_es.xml": {
@@ -1020,6 +1011,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224205707_Zonda_Cordillera_alertas_alertas_9.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_2133_cap_es.xml": {
    "caba": false
   }
  },
