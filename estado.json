@@ -803,6 +803,12 @@
   }
  },
  "eventos": {
+  "int:lluvia": {
+   "nivel": 1,
+   "nombre": "Lluvias",
+   "ausente": 0,
+   "notificado": "2026-12-24T17:00:33.155680-03:00"
+  },
   "int:tormenta": {
    "nivel": 1,
    "nombre": "Tormentas",
@@ -814,8 +820,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-24T13:10:31.373889-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 10:10.\nInformación, no es una alerta."
+  "fecha": "2026-12-24T17:00:33.155545-03:00",
+  "texto": "🟡 ALERTA AMARILLA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: mañana 13:00 a 26/12 01:00\n📍 Dónde: Toda la Ciudad\n🌧️ Acumulado hasta 58 mm en 12 h (máx. 23,0 mm en 1 h)\n🧮 WRF-SMN 19 mm ⚪ · Open-Meteo 58 mm 🟡 · más lluvia en Comunas 9, 8, 7 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-24",
  "tg_offset": 253065134,
