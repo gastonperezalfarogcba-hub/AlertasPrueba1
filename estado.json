@@ -1023,11 +1023,18 @@
   }
  },
  "seguimiento": {
-  "activo": false
+  "activo": true,
+  "ultimo": "2026-12-24T00:00:30.814885-03:00",
+  "prev": {
+   "lluvia_max": 0,
+   "rafaga_max": 24.8
+  },
+  "motivo": "Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)",
+  "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-23T23:10:33.125626-03:00",
-  "texto": "🌦️ AVISO · Está lloviendo en la Ciudad\nInformación, no es una alerta.\n🛩️ Aeroparque (23:00, observado): lluvia débil\n🛩️ Ezeiza (23:00, observado): lluvia débil\n\nVer el radar en el tablero"
+  "fecha": "2026-12-24T00:00:30.814752-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n00:00 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 17 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 25 km/h (sin alerta)\n🌡️ 24° ahora · mínima 23°\n\nHora por hora (máx. en la Ciudad):\n00h ☁️ 0,2 mm · 💨 17 km/h\n01h ☁️ 0,0 mm · 💨 10 km/h\n02h 🌤️ 0,0 mm · 💨 16 km/h\n03h 🌤️ 0,0 mm · 💨 22 km/h\n04h 🌤️ 0,0 mm · 💨 17 km/h\n05h 🌤️ 0,0 mm · 💨 25 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-23",
  "tg_offset": 253065134,
