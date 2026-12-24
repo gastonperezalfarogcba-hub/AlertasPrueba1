@@ -983,9 +983,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261223235707_Lluvia_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0013_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0108_cap_es.xml": {
    "caba": false
   },
@@ -999,6 +996,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0201_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0206_cap_es.xml": {
    "caba": false
   }
  },
@@ -1039,7 +1039,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-23T22:20:27.670905-03:00",
+  "calculado": "2026-12-23T23:20:30.895071-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1048,13 +1048,13 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 3,
+    "amarillo": 4,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 0,
+    "amarillo": 2,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
