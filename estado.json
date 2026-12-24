@@ -649,8 +649,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-24T11:10:30.666100-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 8, 9, 10, 11\n💧 Intensidad: débil (hasta 0,8 mm/h en Comuna 9)\n🛩️ Aeroparque (11:00, observado): chaparrones\n⏳ Próximas horas: lluvia hasta las 13 h aprox. · hasta 2 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-24T12:10:40.981022-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 9, 10, 11, 12, 13, 14, 15\n💧 Intensidad: débil (hasta 0,7 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 13 h aprox. · hasta 1 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-24",
  "tg_offset": 253065134,
@@ -658,7 +658,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-24T09:40:31.845644-03:00",
   "desde": "2026-12-24T10:10:34.474433-03:00",
-  "ultimo": "2026-12-24T11:10:30.666215-03:00",
+  "ultimo": "2026-12-24T12:10:40.981128-03:00",
   "secos": 0
  },
  "ensambles": {
