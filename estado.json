@@ -957,8 +957,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T12:10:30.738211-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: hoy 19:00 a hoy 21:00\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 8, 12, 13, 14, 15 (aprox.)\n🌧️ Acumulado hasta 36 mm en 12 h (máx. 25,1 mm en 1 h)\n🧮 WRF-SMN 36 mm 🟡 · Open-Meteo 25 mm ⚪ · más lluvia en Comunas 8, 7, 4 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-25T12:20:29.519736-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n💧 Intensidad: débil (hasta 0,5 mm/h en Comuna 1)\n⏳ Próximas horas: lluvia hasta las 18 h aprox. · hasta 9 mm más (Comuna 12)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
@@ -966,11 +966,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-24T13:10:31.373997-03:00",
   "desde": "2026-12-25T11:20:52.082064-03:00",
-  "ultimo": "2026-12-25T11:20:52.082068-03:00",
+  "ultimo": "2026-12-25T12:20:29.519866-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-25T11:20:47.359281-03:00",
+  "calculado": "2026-12-25T12:20:25.327445-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -979,8 +979,8 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 6,
-    "naranja": 1,
+    "amarillo": 7,
+    "naranja": 0,
     "rojo": 0,
     "escenarios": 122
    },
@@ -1006,13 +1006,13 @@
   "dias": {
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 9,
-     "naranja": 1,
+     "amarillo": 11,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1038,7 +1038,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 4,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1136,7 +1136,7 @@
    },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 10,
+     "amarillo": 9,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
