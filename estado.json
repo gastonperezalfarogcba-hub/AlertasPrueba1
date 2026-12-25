@@ -1084,15 +1084,18 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033359_Lluvia_Patagonia_alertas_alertas_8.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0735_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0740_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0745_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
-  "int:lluvia": {
-   "nivel": 1,
-   "nombre": "Lluvias",
-   "ausente": 0,
-   "notificado": "2026-12-24T17:00:33.155680-03:00"
-  },
   "int:tormenta": {
    "nivel": 1,
    "nombre": "Tormentas",
@@ -1104,6 +1107,12 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-24T18:11:05.179350-03:00"
+  },
+  "int:lluvia": {
+   "nivel": 1,
+   "nombre": "Lluvias",
+   "ausente": 1,
+   "notificado": "2026-12-24T17:00:33.155680-03:00"
   }
  },
  "seguimiento": {
