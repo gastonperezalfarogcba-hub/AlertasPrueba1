@@ -45,9 +45,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1631_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1639_cap_es.xml": {
    "caba": false
   },
@@ -1023,6 +1020,15 @@
    "caba": false
   },
   "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225151108_Viento_Patagonia_alertas_alertas_9.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1727_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1730_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1732_cap_es.xml": {
    "caba": false
   }
  },
