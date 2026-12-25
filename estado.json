@@ -1027,6 +1027,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225170920_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2010_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2014_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -1053,8 +1059,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T16:20:31.089772-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 3,5 mm/h en Comuna 12)\n🛩️ Aeroparque (16:00, observado): lluvia débil\n🛩️ El Palomar (16:00, observado): lluvia débil\n🛩️ Ezeiza (16:00, observado): lluvia débil, neblina\n⏳ Próximas horas: lluvia hasta las 22 h aprox. · hasta 20 mm más (Comuna 12)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-25T17:20:29.153545-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: débil (hasta 2,2 mm/h en Comuna 8)\n🛩️ Aeroparque (17:18, observado): lluvia fuerte\n🛩️ El Palomar (17:14, observado): lluvia débil\n⏳ Próximas horas: lluvia hasta las 23 h aprox. · hasta 10 mm más (Comuna 8)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
@@ -1062,11 +1068,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-24T13:10:31.373997-03:00",
   "desde": "2026-12-25T11:20:52.082064-03:00",
-  "ultimo": "2026-12-25T16:20:31.089940-03:00",
+  "ultimo": "2026-12-25T17:20:29.153761-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-25T16:20:30.012995-03:00",
+  "calculado": "2026-12-25T17:20:28.099593-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1075,7 +1081,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 6,
+    "amarillo": 3,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
