@@ -934,6 +934,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225092347_Zonda_Cordillera_alertas_alertas_7.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1046_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -954,10 +957,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T05:00:57.262903-03:00",
-  "texto": "✅ FINALIZÓ · Lluvias · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-25T08:00:37.235795-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nDomingo 27/12 · 17° / 30°\nLunes 28/12 · 18° / 30°\nMartes 29/12 · 21° / 33°\nMiércoles 30/12 · 17° / 35° · 💧 47 %\nJueves 31/12 · 13° / 22°\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-24",
+ "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "seco",
@@ -1182,5 +1185,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-24@20"
+ "resumen_turno": "2026-12-25@8"
 }
