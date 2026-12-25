@@ -1785,15 +1785,15 @@
   "activo": true,
   "motivo": "Alerta naranja del SMN por Tormentas (hasta mañana 02:59)",
   "ausente": 0,
-  "ultimo": "2026-12-25T20:12:31.655468-03:00",
+  "ultimo": "2026-12-25T20:40:49.200654-03:00",
   "prev": {
    "lluvia_max": 4.300000000000001,
    "rafaga_max": 47.9
   }
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T20:12:31.655425-03:00",
-  "texto": "📡 Seguimiento · Alerta naranja del SMN por Tormentas (hasta mañana 02:59)\n20:12 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 2,7 mm en Comuna 1) · ráfagas hasta 23 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 14: 10 · 4 mm · pico 23 h\n   • Comuna 13: 9 · 4 mm · pico 23 h\n   • Comuna 2: 9 · 4 mm · pico 23 h\n   • Comuna 8: 9 · 4 mm · pico 22 h\n   • Otras 11 comunas: entre 7 y 9 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 48 km/h (sin alerta)\n🌡️ 24° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n20h 🌧️ 2,7 mm · 💨 23 km/h · 15 com.\n21h ☁️ 0,2 mm · 💨 30 km/h\n22h 🌧️ 1,4 mm · 💨 37 km/h · 15 com.\n23h ☁️ 0,3 mm · 💨 40 km/h\n00h ☁️ 0,0 mm · 💨 48 km/h\n01h ☁️ 0,0 mm · 💨 48 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-25T20:40:49.200523-03:00",
+  "texto": "📡 Seguimiento · Alerta naranja del SMN por Tormentas (hasta mañana 02:59)\n20:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 2,7 mm en Comuna 1) · ráfagas hasta 23 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 14: 10 · 4 mm · pico 23 h\n   • Comuna 13: 9 · 4 mm · pico 23 h\n   • Comuna 2: 9 · 4 mm · pico 23 h\n   • Comuna 8: 9 · 4 mm · pico 22 h\n   • Otras 11 comunas: entre 7 y 9 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 48 km/h (sin alerta)\n🌡️ 24° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n20h 🌧️ 2,7 mm · 💨 23 km/h · 15 com.\n21h ☁️ 0,2 mm · 💨 30 km/h\n22h 🌧️ 1,4 mm · 💨 37 km/h · 15 com.\n23h ☁️ 0,3 mm · 💨 40 km/h\n00h ☁️ 0,0 mm · 💨 48 km/h\n01h ☁️ 0,0 mm · 💨 48 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
