@@ -1107,20 +1107,14 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-24T18:11:05.179350-03:00"
-  },
-  "int:lluvia": {
-   "nivel": 1,
-   "nombre": "Lluvias",
-   "ausente": 1,
-   "notificado": "2026-12-24T17:00:33.155680-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-24T20:00:34.101793-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nSábado 26/12 · 18° / 29° · 💧 43 %\nDomingo 27/12 · 17° / 28°\nLunes 28/12 · 18° / 29°\nMartes 29/12 · 21° / 33°\nMiércoles 30/12 · 14° / 29° · 💧 49 %\n   🟡 Viento: ráfagas de hasta 78 km/h · prob. 1 % · Toda la Ciudad\n   confianza baja\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-25T05:00:57.262903-03:00",
+  "texto": "✅ FINALIZÓ · Lluvias · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-24",
  "tg_offset": 253065134,
