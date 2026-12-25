@@ -1004,9 +1004,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224205707_Zonda_Cordillera_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_2212_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_2226_cap_es.xml": {
    "caba": false
   },
@@ -1051,7 +1048,7 @@
   "seco_desde": "2026-12-24T13:10:31.373997-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-24T20:20:27.745415-03:00",
+  "calculado": "2026-12-24T21:20:26.630944-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1066,7 +1063,7 @@
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 4,
+    "amarillo": 5,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -1145,7 +1142,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 1,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1243,7 +1240,7 @@
    },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 5,
+     "amarillo": 2,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
