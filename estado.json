@@ -1085,12 +1085,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033359_Lluvia_Patagonia_alertas_alertas_8.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0740_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0745_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0902_cap_es.xml": {
    "caba": false
   },
@@ -1101,6 +1095,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0918_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0938_cap_es.xml": {
    "caba": false
   }
  },
