@@ -1062,15 +1062,15 @@
   "activo": true,
   "motivo": "Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)",
   "ausente": 0,
-  "ultimo": "2026-12-25T18:10:27.877728-03:00",
+  "ultimo": "2026-12-25T18:40:23.766728-03:00",
   "prev": {
    "lluvia_max": 8.3,
    "rafaga_max": 40.3
   }
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T18:20:33.157240-03:00",
-  "texto": "✅ FINALIZÓ · Lluvias · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-25T18:40:23.766605-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)\n18:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 2,2 mm en Comuna 8) · ráfagas hasta 37 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 14: 11 · 5 mm · pico 23 h\n   • Comuna 13: 10 · 5 mm · pico 23 h\n   • Comuna 2: 10 · 6 mm · pico 23 h\n   • Comuna 12: 10 · 5 mm · pico 22 h\n   • Otras 11 comunas: entre 8 y 9 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 40 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 18 y las 20 h · Toda la Ciudad\n🌡️ 27° ahora · mínima 22°\n\nHora por hora (máx. en la Ciudad):\n18h ⛈️ 2,2 mm · 💨 37 km/h · 15 com.\n19h ⛈️ 2,3 mm · 💨 25 km/h · 15 com.\n20h 🌧️ 2,7 mm · 💨 23 km/h · 15 com.\n21h ☁️ 0,2 mm · 💨 30 km/h\n22h 🌧️ 1,4 mm · 💨 37 km/h · 15 com.\n23h ☁️ 0,3 mm · 💨 40 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
