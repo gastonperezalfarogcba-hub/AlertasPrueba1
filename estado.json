@@ -928,6 +928,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1134_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_1211_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -958,7 +961,7 @@
   "seco_desde": "2026-12-24T13:10:31.373997-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-25T08:20:26.693712-03:00",
+  "calculado": "2026-12-25T09:20:28.057467-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -967,7 +970,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 7,
+    "amarillo": 6,
     "naranja": 1,
     "rojo": 0,
     "escenarios": 122
@@ -994,7 +997,7 @@
   "dias": {
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 10,
+     "amarillo": 9,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
@@ -1124,13 +1127,13 @@
    },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 10,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 2,
+     "amarillo": 4,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1151,7 +1154,7 @@
    "2026-12-31": {
     "lluvia": {
      "amarillo": 1,
-     "naranja": 0,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
