@@ -1012,6 +1012,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0202_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0210_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0214_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -1048,7 +1054,7 @@
   "seco_desde": "2026-12-24T13:10:31.373997-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-24T22:20:43.458679-03:00",
+  "calculado": "2026-12-24T23:20:46.471164-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1226,7 +1232,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1252,7 +1258,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 1,
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
