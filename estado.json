@@ -42,9 +42,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2014_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2031_cap_es.xml": {
    "caba": false
   },
@@ -907,11 +904,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-24T13:10:31.373997-03:00",
   "desde": "2026-12-25T11:20:52.082064-03:00",
-  "ultimo": "2026-12-25T18:20:33.160240-03:00",
+  "ultimo": "2026-12-25T19:20:31.638516-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-25T18:20:26.642259-03:00",
+  "calculado": "2026-12-25T19:20:26.957568-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -920,7 +917,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 3,
+    "amarillo": 2,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
@@ -932,7 +929,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 0,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -1063,7 +1060,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1089,7 +1086,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
