@@ -1768,6 +1768,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2306_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -1798,11 +1801,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-24T13:10:31.373997-03:00",
   "desde": "2026-12-25T11:20:52.082064-03:00",
-  "ultimo": "2026-12-25T19:20:31.638516-03:00",
+  "ultimo": "2026-12-25T20:20:30.457709-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-25T19:20:26.957568-03:00",
+  "calculado": "2026-12-25T20:20:29.253264-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1811,13 +1814,13 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 2,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 5,
+    "amarillo": 6,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -1838,13 +1841,13 @@
   "dias": {
    "2026-12-25": {
     "lluvia": {
-     "amarillo": 11,
-     "naranja": 0,
+     "amarillo": 10,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 0,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1870,7 +1873,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 9,
+     "amarillo": 10,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
