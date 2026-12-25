@@ -1028,9 +1028,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225170920_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2010_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2014_cap_es.xml": {
    "caba": false
   },
@@ -1059,12 +1056,6 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-24T18:11:05.179350-03:00"
-  },
-  "int:lluvia": {
-   "nivel": 1,
-   "nombre": "Lluvias",
-   "ausente": 1,
-   "notificado": "2026-12-25T12:10:30.738391-03:00"
   }
  },
  "seguimiento": {
@@ -1078,8 +1069,8 @@
   }
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T18:10:27.877601-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta mañana 02:59)\n18:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 2,2 mm en Comuna 8) · ráfagas hasta 37 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 14: 11 · 5 mm · pico 23 h\n   • Comuna 13: 10 · 5 mm · pico 23 h\n   • Comuna 2: 10 · 6 mm · pico 23 h\n   • Comuna 12: 10 · 5 mm · pico 22 h\n   • Otras 11 comunas: entre 8 y 9 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 40 km/h (sin alerta)\n⛈️ Tormentas: probables entre las 18 y las 20 h · Toda la Ciudad\n🌡️ 27° ahora · mínima 22°\n\nHora por hora (máx. en la Ciudad):\n18h ⛈️ 2,2 mm · 💨 37 km/h · 15 com.\n19h ⛈️ 2,3 mm · 💨 25 km/h · 15 com.\n20h 🌧️ 2,7 mm · 💨 23 km/h · 15 com.\n21h ☁️ 0,2 mm · 💨 30 km/h\n22h 🌧️ 1,4 mm · 💨 37 km/h · 15 com.\n23h ☁️ 0,3 mm · 💨 40 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-25T18:20:33.157240-03:00",
+  "texto": "✅ FINALIZÓ · Lluvias · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
@@ -1087,11 +1078,11 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-24T13:10:31.373997-03:00",
   "desde": "2026-12-25T11:20:52.082064-03:00",
-  "ultimo": "2026-12-25T17:20:29.153761-03:00",
+  "ultimo": "2026-12-25T18:20:33.160240-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-25T17:20:28.099593-03:00",
+  "calculado": "2026-12-25T18:20:26.642259-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
