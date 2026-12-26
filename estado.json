@@ -1748,9 +1748,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0101_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0152_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0157_cap_es.xml": {
    "caba": false
   },
@@ -1780,7 +1777,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "motivo": "Alerta naranja del SMN por Tormentas (hasta mañana 02:59)",
+  "motivo": "Alerta naranja del SMN por Tormentas (hasta hoy 02:59)",
   "ausente": 0,
   "ultimo": "2026-12-25T23:40:23.905675-03:00",
   "prev": {
