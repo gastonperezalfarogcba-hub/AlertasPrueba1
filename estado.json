@@ -486,9 +486,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226064644_Viento_Llanura_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0813_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0844_cap_es.xml": {
    "caba": false
   },
@@ -496,6 +493,9 @@
    "caba": false
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0852_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0910_cap_es.xml": {
    "caba": false
   }
  },
@@ -514,7 +514,7 @@
   "seco_desde": "2026-12-26T01:20:32.282580-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-26T05:20:39.545216-03:00",
+  "calculado": "2026-12-26T06:20:25.510194-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
