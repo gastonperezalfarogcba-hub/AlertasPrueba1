@@ -329,9 +329,6 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226133150_Lluvia_Patagonia_alertas_alertas_1.xml": {
    "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_2008_cap_es.xml": {
-   "caba": false
   }
  },
  "eventos": {},
@@ -349,7 +346,7 @@
   "seco_desde": "2026-12-26T01:20:32.282580-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-26T19:20:24.895537-03:00",
+  "calculado": "2026-12-26T20:20:44.905650-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -489,7 +486,7 @@
    },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 2,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
