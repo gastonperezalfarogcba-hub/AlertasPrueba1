@@ -42,9 +42,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2304_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -1751,13 +1748,10 @@
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2340_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2356_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0001_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0036_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0101_cap_es.xml": {
    "caba": false
   }
  },
@@ -1773,15 +1767,15 @@
   "activo": true,
   "motivo": "Alerta naranja del SMN por Tormentas (hasta mañana 02:59)",
   "ausente": 0,
-  "ultimo": "2026-12-25T21:40:25.963820-03:00",
+  "ultimo": "2026-12-25T22:10:23.102632-03:00",
   "prev": {
    "lluvia_max": 4.9,
    "rafaga_max": 54.0
   }
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T21:40:25.963741-03:00",
-  "texto": "📡 Seguimiento · Alerta naranja del SMN por Tormentas (hasta mañana 02:59)\n21:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 23 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 9 · 5 mm · pico 22 h\n   • Comuna 9: 9 · 4 mm · pico 22 h\n   • Comuna 14: 8 · 3 mm · pico 23 h\n   • Comuna 4: 8 · 3 mm · pico 22 h\n   • Otras 11 comunas: entre 7 y 8 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 54 km/h (sin alerta)\n🌡️ 24° ahora · mínima 20°\n📈 Desde el parte anterior: ⬆️ más lluvia prevista (+5 mm en la comuna más afectada)\n\nHora por hora (máx. en la Ciudad):\n21h ☁️ 0,1 mm · 💨 23 km/h\n22h ☁️ 0,4 mm · 💨 17 km/h\n23h 🌧️ 4,0 mm · 💨 22 km/h · 15 com.\n00h 🌧️ 0,6 mm · 💨 45 km/h · 11 com.\n01h ☁️ 0,1 mm · 💨 54 km/h\n02h ☁️ 0,0 mm · 💨 49 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-25T22:10:23.102508-03:00",
+  "texto": "📡 Seguimiento · Alerta naranja del SMN por Tormentas (hasta mañana 02:59)\n22:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 17 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 9: 8 · 4 mm · pico 22 h\n   • Comuna 4: 8 · 3 mm · pico 22 h\n   • Comuna 8: 8 · 5 mm · pico 22 h\n   • Comuna 7: 8 · 3 mm · pico 22 h\n   • Otras 11 comunas: entre 6 y 7 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 54 km/h (sin alerta)\n🌡️ 24° ahora · mínima 20°\n\nHora por hora (máx. en la Ciudad):\n22h ☁️ 0,4 mm · 💨 17 km/h\n23h 🌧️ 4,0 mm · 💨 22 km/h · 15 com.\n00h 🌧️ 0,6 mm · 💨 45 km/h · 11 com.\n01h ☁️ 0,1 mm · 💨 54 km/h\n02h ☁️ 0,0 mm · 💨 49 km/h\n03h ☁️ 0,1 mm · 💨 47 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
