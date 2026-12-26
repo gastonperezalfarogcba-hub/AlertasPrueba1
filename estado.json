@@ -1793,11 +1793,11 @@
   "seco_desde": "2026-12-25T21:40:25.966461-03:00",
   "anticipado": "2026-12-25T22:00:32.706469-03:00",
   "desde": "2026-12-25T22:20:31.030380-03:00",
-  "ultimo": "2026-12-25T23:20:28.939462-03:00",
+  "ultimo": "2026-12-26T00:20:25.931148-03:00",
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-25T23:20:28.522928-03:00",
+  "calculado": "2026-12-26T00:20:25.659518-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1812,7 +1812,7 @@
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 0,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -1831,32 +1831,6 @@
    }
   },
   "dias": {
-   "2026-12-25": {
-    "lluvia": {
-     "amarillo": 10,
-     "naranja": 1,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "viento": {
-     "amarillo": 2,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "calor": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "frio": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    }
-   },
    "2026-12-26": {
     "lluvia": {
      "amarillo": 0,
@@ -1865,7 +1839,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 4,
+     "amarillo": 6,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1963,7 +1937,7 @@
    },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 7,
+     "amarillo": 6,
      "naranja": 2,
      "rojo": 0,
      "escenarios": 82
@@ -1996,6 +1970,32 @@
     },
     "viento": {
      "amarillo": 2,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "calor": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "frio": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    }
+   },
+   "2027-01-01": {
+    "lluvia": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "viento": {
+     "amarillo": 0,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
