@@ -1765,6 +1765,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0221_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0226_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -1779,15 +1782,15 @@
   "activo": true,
   "motivo": "Alerta naranja del SMN por Tormentas (hasta mañana 02:59)",
   "ausente": 0,
-  "ultimo": "2026-12-25T23:10:33.956198-03:00",
+  "ultimo": "2026-12-25T23:40:23.905675-03:00",
   "prev": {
    "lluvia_max": 4.5,
    "rafaga_max": 54.0
   }
  },
  "ultimo_envio": {
-  "fecha": "2026-12-25T23:10:33.956055-03:00",
-  "texto": "📡 Seguimiento · Alerta naranja del SMN por Tormentas (hasta mañana 02:59)\n23:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 4,0 mm en Comuna 8) · ráfagas hasta 22 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 1: 4 · 3 mm · pico 23 h\n   • Comuna 9: 4 · 3 mm · pico 23 h\n   • Comuna 10: 4 · 3 mm · pico 23 h\n   • Comuna 11: 4 · 3 mm · pico 23 h\n   • Otras 11 comunas: entre 3 y 4 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 54 km/h (sin alerta)\n🌡️ 24° ahora · mínima 19°\n\nHora por hora (máx. en la Ciudad):\n23h 🌧️ 4,0 mm · 💨 22 km/h · 15 com.\n00h 🌧️ 0,6 mm · 💨 45 km/h · 11 com.\n01h ☁️ 0,1 mm · 💨 54 km/h\n02h ☁️ 0,0 mm · 💨 49 km/h\n03h ☁️ 0,1 mm · 💨 47 km/h\n04h 🌤️ 0,0 mm · 💨 28 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-25T23:40:23.905512-03:00",
+  "texto": "📡 Seguimiento · Alerta naranja del SMN por Tormentas (hasta mañana 02:59)\n23:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 15 de 15 comunas (máx. 4,0 mm en Comuna 8) · ráfagas hasta 22 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 1: 4 · 3 mm · pico 23 h\n   • Comuna 9: 4 · 3 mm · pico 23 h\n   • Comuna 10: 4 · 3 mm · pico 23 h\n   • Comuna 11: 4 · 3 mm · pico 23 h\n   • Otras 11 comunas: entre 3 y 4 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 54 km/h (sin alerta)\n🌡️ 24° ahora · mínima 19°\n\nHora por hora (máx. en la Ciudad):\n23h 🌧️ 4,0 mm · 💨 22 km/h · 15 com.\n00h 🌧️ 0,6 mm · 💨 45 km/h · 11 com.\n01h ☁️ 0,1 mm · 💨 54 km/h\n02h ☁️ 0,0 mm · 💨 49 km/h\n03h ☁️ 0,1 mm · 💨 47 km/h\n04h 🌤️ 0,0 mm · 💨 28 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
