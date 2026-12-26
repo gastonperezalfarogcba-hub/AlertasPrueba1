@@ -42,12 +42,6 @@
   "http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0847_cap_es.xml": {
-   "caba": false
-  },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0852_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1003_cap_es.xml": {
    "caba": false
   },
@@ -341,6 +335,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261226090058_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1053_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_1057_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {},
@@ -348,10 +348,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-26T01:20:32.282550-03:00",
-  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 22:20.\nInformación, no es una alerta."
+  "fecha": "2026-12-26T08:00:30.058806-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nLunes 28/12 · 18° / 31°\nMartes 29/12 · 20° / 34°\nMiércoles 30/12 · 14° / 32° · 💧 43 %\n   🟡 Viento: ráfagas de hasta 76 km/h · prob. 4 % · Toda la Ciudad\n   confianza baja\nJueves 31/12 · 12° / 27°\nViernes 01/01 · 16° / 31°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-25",
+ "resumen_fecha": "2026-12-26",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "seco",
@@ -576,5 +576,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-25@20"
+ "resumen_turno": "2026-12-26@8"
 }
