@@ -700,40 +700,22 @@
    "caba": false
   }
  },
- "eventos": {
-  "smn:tormentas": {
-   "nivel": 2,
-   "nombre": "Tormentas",
-   "ausente": 1,
-   "notificado": "2026-12-25T19:12:10.012937-03:00"
-  }
- },
+ "eventos": {},
  "seguimiento": {
-  "activo": true,
-  "motivo": "Alerta naranja del SMN por Tormentas (hasta hoy 02:59)",
-  "ausente": 1,
-  "ultimo": "2026-12-26T00:40:42.506164-03:00",
-  "prev": {
-   "lluvia_max": 0,
-   "rafaga_max": 54.0
-  }
+  "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-26T00:40:42.506049-03:00",
-  "texto": "📡 Seguimiento · Alerta naranja del SMN por Tormentas (hasta hoy 02:59)\n00:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: lluvia en 11 de 15 comunas (máx. 0,6 mm en Comuna 1) · ráfagas hasta 45 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 54 km/h (sin alerta)\n🌡️ 23° ahora · mínima 18°\n\nHora por hora (máx. en la Ciudad):\n00h 🌧️ 0,6 mm · 💨 45 km/h · 11 com.\n01h ☁️ 0,1 mm · 💨 54 km/h\n02h ☁️ 0,0 mm · 💨 49 km/h\n03h ☁️ 0,1 mm · 💨 47 km/h\n04h 🌤️ 0,0 mm · 💨 28 km/h\n05h 🌤️ 0,0 mm · 💨 32 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-26T01:20:32.282550-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 22:20.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-25",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-25T21:40:25.966461-03:00",
-  "anticipado": "2026-12-25T22:00:32.706469-03:00",
-  "desde": "2026-12-25T22:20:31.030380-03:00",
-  "ultimo": "2026-12-26T00:20:25.931148-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-26T01:20:32.282580-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-26T00:20:25.659518-03:00",
+  "calculado": "2026-12-26T01:20:29.926311-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -748,7 +730,7 @@
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 1,
+    "amarillo": 0,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
