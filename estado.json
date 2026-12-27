@@ -303,10 +303,10 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-26T20:00:35.843852-03:00",
-  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nLunes 28/12 · 18° / 30°\nMartes 29/12 · 20° / 34°\nMiércoles 30/12 · 14° / 30° · 💧 53 %\n   🟡 Viento: ráfagas de hasta 81 km/h · prob. 2 % · Toda la Ciudad\n   🟡 Tormentas: tormentas (probabilidad 53 %) · Comunas 4, 7, 8, 9, 10\n   confianza baja\nJueves 31/12 · 11° / 26°\nViernes 01/01 · 15° / 30°\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-27T08:00:31.323538-03:00",
+  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMartes 29/12 · 20° / 34°\nMiércoles 30/12 · 15° / 28° · 💧 59 %\n   🟡 Viento: ráfagas de hasta 74 km/h · prob. 5 % · Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n   🟡 Tormentas: tormentas (probabilidad 59 %) · Comunas 1, 2, 3, 4, 5, 6, 7\n   confianza media\nJueves 31/12 · 12° / 26°\nViernes 01/01 · 16° / 30°\nSábado 02/01 · 21° / 32°\n\nVer la perspectiva en el tablero"
  },
- "resumen_fecha": "2026-12-26",
+ "resumen_fecha": "2026-12-27",
  "tg_offset": 253065134,
  "lluvia": {
   "estado": "seco",
@@ -531,5 +531,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-26@20"
+ "resumen_turno": "2026-12-27@8"
 }
