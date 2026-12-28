@@ -656,7 +656,7 @@
   "int:lluvia": {
    "nivel": 1,
    "nombre": "Lluvias",
-   "ausente": 0,
+   "ausente": 1,
    "notificado": "2026-12-28T09:30:29.902615-03:00"
   }
  },
@@ -664,8 +664,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-28T09:30:29.902446-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: 30/12 06:00 a 30/12 07:00\n📍 Dónde: Comunas 1, 2, 13, 14 (aprox.)\n🌧️ Acumulado hasta 32 mm en 12 h (máx. 21,9 mm en 1 h)\n🧮 WRF-SMN 32 mm 🟡 · Open-Meteo 11 mm ⚪ · más lluvia en Comunas 13, 14, 12 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-28T20:01:02.381801-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nMiércoles 30/12 · 15° / 29° · 💧 84 %\n   🟡 Viento: ráfagas de hasta 67 km/h · prob. 0 % · Comunas 1, 2, 3, 4, 5, 6, 7\n   🟡 Tormentas: tormentas (probabilidad 84 %) · Comunas 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15\n   confianza media\nJueves 31/12 · 12° / 27°\nViernes 01/01 · 15° / 31°\nSábado 02/01 · 20° / 32°\nDomingo 03/01 · 22° / 31°\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-28",
  "tg_offset": 253065134,
@@ -892,5 +892,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-28@8"
+ "resumen_turno": "2026-12-28@20"
 }
