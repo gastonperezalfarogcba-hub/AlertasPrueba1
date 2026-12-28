@@ -2389,5 +2389,31 @@
    "granizo": false
   },
   "prob": null
+ },
+ {
+  "fecha": "2026-12-28T09:30:29.902601-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-30T06:00:00-03:00",
+  "hasta": "2026-12-30T07:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   13,
+   14
+  ],
+  "max": {
+   "lluvia_12h": 31.900000000000002,
+   "lluvia_1h": 21.9
+  },
+  "prob": {
+   "nivel": 0,
+   "amarillo": 0,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
