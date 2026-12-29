@@ -1277,8 +1277,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-29T19:14:16.026850-03:00",
-  "texto": "🟡 ALERTA AMARILLA · Viento\n🏛️ Oficial SMN\n🕒 Cuándo: mañana 15:00 a mañana 20:59\n📍 Dónde: Toda la Ciudad\n\nEl área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.\nQué hacer: 1- Evitá salir. 2- Retirá o asegurá objetos que puedan ser arrastrados por el viento, como macetas, sillas o toldos. 3- Cerrá y alejate de puertas y ventanas. 4- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. 5- Tené…\nAlerta completa y recomendaciones en el SMN"
+  "fecha": "2026-12-29T19:20:25.510146-03:00",
+  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 2,6 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 21 h aprox. · hasta 4 mm más (Comuna 9)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-29",
  "tg_offset": 253065134,
@@ -1286,7 +1286,7 @@
   "estado": "lloviendo",
   "seco_desde": "2026-12-26T01:20:32.282580-03:00",
   "desde": "2026-12-29T18:20:30.304786-03:00",
-  "ultimo": "2026-12-29T18:20:30.304795-03:00",
+  "ultimo": "2026-12-29T19:20:25.510251-03:00",
   "secos": 0
  },
  "ensambles": {
