@@ -1,8 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2035_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2111_cap_es.xml": {
    "caba": false
   },
@@ -1244,6 +1241,9 @@
    "caba": false
   },
   "https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261229214112_Zonda_Cordillera_alertas_alertas_1.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2233_cap_es.xml": {
    "caba": false
   }
  },
