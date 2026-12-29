@@ -1,8 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0623_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261228115020_Tormenta_Llanura_alertas_alertas_1.xml": {
    "caba": false
   },
@@ -648,10 +645,10 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261228115102_Viento_Llanura_alertas_alertas_6.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0720_cap_es.xml": {
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0726_cap_es.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0726_cap_es.xml": {
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0816_cap_es.xml": {
    "caba": false
   }
  },
