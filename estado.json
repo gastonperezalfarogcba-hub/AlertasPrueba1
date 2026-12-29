@@ -1,8 +1,5 @@
 {
  "cap_cache": {
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2130_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2233_cap_es.xml": {
    "caba": false
   },
@@ -992,7 +989,7 @@
   "secos": 0
  },
  "ensambles": {
-  "calculado": "2026-12-29T19:29:23.664119-03:00",
+  "calculado": "2026-12-29T20:30:32.226726-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1007,7 +1004,7 @@
     "escenarios": 122
    },
    "viento": {
-    "amarillo": 4,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 82
@@ -1060,7 +1057,7 @@
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 4,
+     "amarillo": 2,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
