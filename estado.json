@@ -665,6 +665,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2035_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2111_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -679,14 +682,17 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-29T08:00:34.684477-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nJueves 31/12 · 12° / 27°\nViernes 01/01 · 16° / 30°\nSábado 02/01 · 20° / 31°\nDomingo 03/01 · 22° / 32°\nLunes 04/01 · 22° / 32°\n\n✅ Sin señales de eventos significativos en estos días.\n\nVer la perspectiva en el tablero"
+  "fecha": "2026-12-29T18:20:30.304629-03:00",
+  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n💧 Intensidad: moderada (hasta 2,5 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 21 h aprox. · hasta 4 mm más (Comuna 9)\n\nVer el radar en el tablero"
  },
  "resumen_fecha": "2026-12-29",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "seco",
-  "seco_desde": "2026-12-26T01:20:32.282580-03:00"
+  "estado": "lloviendo",
+  "seco_desde": "2026-12-26T01:20:32.282580-03:00",
+  "desde": "2026-12-29T18:20:30.304786-03:00",
+  "ultimo": "2026-12-29T18:20:30.304795-03:00",
+  "secos": 0
  },
  "ensambles": {
   "calculado": "2026-12-29T17:30:31.684621-03:00",
