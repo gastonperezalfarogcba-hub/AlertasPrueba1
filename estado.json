@@ -662,6 +662,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2111_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2130_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -670,14 +673,20 @@
    "nombre": "Tormentas",
    "ausente": 0,
    "notificado": "2026-12-28T08:00:34.198560-03:00"
+  },
+  "int:lluvia": {
+   "nivel": 1,
+   "nombre": "Lluvias",
+   "ausente": 0,
+   "notificado": "2026-12-29T18:40:26.303408-03:00"
   }
  },
  "seguimiento": {
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-29T18:20:30.304629-03:00",
-  "texto": "🌦️ AVISO · Lluvia probable en este momento (según el pronóstico, sin confirmar)\nInformación, no es una alerta.\n📍 Dónde: Comunas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\n💧 Intensidad: moderada (hasta 2,5 mm/h en Comuna 9)\n⏳ Próximas horas: lluvia hasta las 21 h aprox. · hasta 4 mm más (Comuna 9)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-29T18:40:26.303247-03:00",
+  "texto": "🟡 ALERTA AMARILLA · Lluvias\n📊 Por pronóstico (no oficial) · confianza baja: los escenarios no lo confirman\n🕒 Cuándo: hoy 22:00 a mañana 09:00\n📍 Dónde: Comunas 4, 8, 12, 13 (aprox.)\n🌧️ Acumulado hasta 49 mm en 12 h (máx. 19,7 mm en 1 h)\n🧮 WRF-SMN 49 mm 🟡 · Open-Meteo 8 mm ⚪ · más lluvia en Comunas 8, 12, 13 · ⚠️ no coinciden\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-29",
  "tg_offset": 253065134,

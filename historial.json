@@ -2421,5 +2421,31 @@
   "aviso": "fin",
   "id": "int:lluvia",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-29T18:40:26.303396-03:00",
+  "aviso": "nueva",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 1,
+  "desde": "2026-12-29T22:00:00-03:00",
+  "hasta": "2026-12-30T09:00:00-03:00",
+  "comunas": [
+   4,
+   8,
+   12,
+   13
+  ],
+  "max": {
+   "lluvia_12h": 49.3,
+   "lluvia_1h": 19.7
+  },
+  "prob": {
+   "nivel": 0,
+   "amarillo": 0,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
