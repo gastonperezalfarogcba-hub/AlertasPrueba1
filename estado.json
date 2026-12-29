@@ -1248,6 +1248,12 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2241_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2245_cap_es.xml": {
+   "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_2250_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -1280,8 +1286,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-29T19:20:25.510146-03:00",
-  "texto": "🌧️ AVISO · Sigue lloviendo en la Ciudad\nInformación, no es una alerta.\n📍 Dónde: Toda la Ciudad\n💧 Intensidad: moderada (hasta 2,6 mm/h en Comuna 12)\n⏳ Próximas horas: lluvia hasta las 21 h aprox. · hasta 4 mm más (Comuna 9)\n\nVer el radar en el tablero"
+  "fecha": "2026-12-29T20:00:48.033295-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nJueves 31/12 · 12° / 27°\nViernes 01/01 · 16° / 31°\nSábado 02/01 · 21° / 32°\nDomingo 03/01 · 22° / 32°\n   🟡 Temperaturas extremas · calor: máximas de hasta 32 °C · prob. 4 % · Comuna 8\n   confianza baja\nLunes 04/01 · 22° / 33°\n   🟡 Temperaturas extremas · calor: máximas de hasta 33 °C · prob. 4 % · Comuna 8\n   confianza baja\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2026-12-29",
  "tg_offset": 253065134,
@@ -1511,5 +1517,5 @@
    }
   }
  },
- "resumen_turno": "2026-12-29@8"
+ "resumen_turno": "2026-12-29@20"
 }
