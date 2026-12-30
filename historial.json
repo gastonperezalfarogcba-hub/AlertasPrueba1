@@ -2580,5 +2580,11 @@
    "escenarios": 122,
    "confianza": "baja"
   }
+ },
+ {
+  "fecha": "2026-12-30T07:10:23.519603-03:00",
+  "aviso": "fin",
+  "id": "smn:tormentas",
+  "nivel": 0
  }
 ]
