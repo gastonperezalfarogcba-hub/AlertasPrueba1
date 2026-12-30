@@ -558,6 +558,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1753_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1759_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -572,15 +575,15 @@
   "activo": true,
   "motivo": "Alerta amarilla del SMN por Viento (hasta hoy 20:59)",
   "ausente": 0,
-  "ultimo": "2026-12-30T14:50:25.835883-03:00",
+  "ultimo": "2026-12-30T15:20:27.828568-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 71.6
   }
  },
  "ultimo_envio": {
-  "fecha": "2026-12-30T14:50:25.835735-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Viento (hasta hoy 20:59)\n14:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 58 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: 🟡 ráfagas de hasta 72 km/h cerca de las 17 h · Comunas 1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 15\n🌡️ 22° ahora · mínima 19°\n\nHora por hora (máx. en la Ciudad):\n14h 🌤️ 0,0 mm · 💨 58 km/h\n15h 🌤️ 0,0 mm · 💨 58 km/h\n16h 🌤️ 0,0 mm · 💨 63 km/h\n17h 🌤️ 0,0 mm · 💨 72 km/h\n18h 🌤️ 0,0 mm · 💨 60 km/h\n19h 🌤️ 0,0 mm · 💨 53 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-30T15:20:27.828491-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Viento (hasta hoy 20:59)\n15:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 58 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 13: 5 · 0 mm · pico 16 h\n   • Comuna 14: 3 · 0 mm · pico 16 h\n   • Comuna 12: 2 · 0 mm · pico 16 h\n💨 Viento: 🟡 ráfagas de hasta 72 km/h cerca de las 17 h · Comunas 1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 15\n🌡️ 23° ahora · mínima 19°\n\nHora por hora (máx. en la Ciudad):\n15h 🌤️ 0,0 mm · 💨 58 km/h\n16h 🌤️ 0,0 mm · 💨 63 km/h\n17h 🌤️ 0,0 mm · 💨 72 km/h\n18h 🌤️ 0,0 mm · 💨 60 km/h\n19h 🌤️ 0,0 mm · 💨 53 km/h\n20h 🌤️ 0,0 mm · 💨 48 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-30",
  "tg_offset": 253065134,
