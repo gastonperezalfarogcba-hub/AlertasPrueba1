@@ -546,17 +546,17 @@
    "ausente": 0,
    "notificado": "2026-12-29T21:20:28.766391-03:00"
   },
-  "int:lluvia": {
-   "nivel": 2,
-   "nombre": "Lluvias",
-   "ausente": 0,
-   "notificado": "2026-12-30T08:00:33.559263-03:00"
-  },
   "smn:viento": {
    "nivel": 1,
    "nombre": "Viento",
    "ausente": 0,
    "notificado": "2026-12-29T19:14:16.026887-03:00"
+  },
+  "int:lluvia": {
+   "nivel": 2,
+   "nombre": "Lluvias",
+   "ausente": 1,
+   "notificado": "2026-12-30T08:00:33.559263-03:00"
   }
  },
  "seguimiento": {
