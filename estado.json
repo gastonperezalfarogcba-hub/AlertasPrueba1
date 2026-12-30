@@ -944,6 +944,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0247_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0322_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {
@@ -993,7 +996,7 @@
   "seco_desde": "2026-12-29T23:10:25.436623-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-29T23:30:33.651463-03:00",
+  "calculado": "2026-12-30T00:30:34.760787-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -1002,7 +1005,7 @@
   "escenarios": 122,
   "horizonte": {
    "lluvia": {
-    "amarillo": 0,
+    "amarillo": 1,
     "naranja": 0,
     "rojo": 0,
     "escenarios": 122
@@ -1014,8 +1017,8 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 0,
-    "naranja": 0,
+    "amarillo": 1,
+    "naranja": 1,
     "rojo": 0,
     "escenarios": 82
    },
@@ -1027,41 +1030,15 @@
    }
   },
   "dias": {
-   "2026-12-29": {
-    "lluvia": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "viento": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "calor": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    },
-    "frio": {
-     "amarillo": 0,
-     "naranja": 0,
-     "rojo": 0,
-     "escenarios": 82
-    }
-   },
    "2026-12-30": {
     "lluvia": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
     "viento": {
-     "amarillo": 2,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -1172,7 +1149,7 @@
     },
     "calor": {
      "amarillo": 1,
-     "naranja": 0,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -1197,8 +1174,34 @@
      "escenarios": 82
     },
     "calor": {
+     "amarillo": 10,
+     "naranja": 1,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "frio": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    }
+   },
+   "2027-01-05": {
+    "lluvia": {
+     "amarillo": 0,
+     "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "viento": {
      "amarillo": 1,
      "naranja": 0,
+     "rojo": 0,
+     "escenarios": 82
+    },
+    "calor": {
+     "amarillo": 10,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
