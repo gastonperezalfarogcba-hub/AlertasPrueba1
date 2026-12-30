@@ -419,15 +419,15 @@
   "activo": true,
   "motivo": "Alerta amarilla del SMN por Viento (hasta hoy 20:59)",
   "ausente": 0,
-  "ultimo": "2026-12-30T17:50:34.586412-03:00",
+  "ultimo": "2026-12-30T18:20:28.905136-03:00",
   "prev": {
    "lluvia_max": 0,
-   "rafaga_max": 65.5
+   "rafaga_max": 57.2
   }
  },
  "ultimo_envio": {
-  "fecha": "2026-12-30T17:50:34.586288-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Viento (hasta hoy 20:59)\n17:50 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 66 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: 🟡 ráfagas de hasta 66 km/h cerca de las 17 h · Comunas 1, 2, 3, 4, 5, 6, 7\n🌡️ 20° ahora · mínima 16°\n\nHora por hora (máx. en la Ciudad):\n17h 🌤️ 0,0 mm · 💨 66 km/h\n18h 🌤️ 0,0 mm · 💨 57 km/h\n19h 🌤️ 0,0 mm · 💨 44 km/h\n20h 🌤️ 0,0 mm · 💨 37 km/h\n21h 🌤️ 0,0 mm · 💨 30 km/h\n22h 🌤️ 0,0 mm · 💨 22 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-30T18:20:28.904969-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Viento (hasta hoy 20:59)\n18:20 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 57 km/h\n🌧️ Lluvia: ninguno de los dos modelos espera lluvia significativa.\n💨 Viento: ráfagas de hasta 57 km/h (sin alerta)\n🌡️ 19° ahora · mínima 16°\n\nHora por hora (máx. en la Ciudad):\n18h 🌤️ 0,0 mm · 💨 57 km/h\n19h 🌤️ 0,0 mm · 💨 44 km/h\n20h 🌤️ 0,0 mm · 💨 37 km/h\n21h 🌤️ 0,0 mm · 💨 30 km/h\n22h 🌤️ 0,0 mm · 💨 22 km/h\n23h 🌤️ 0,0 mm · 💨 19 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-30",
  "tg_offset": 253065134,
