@@ -836,7 +836,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-30T04:10:24.751985-03:00",
+  "ultimo": "2026-12-30T04:40:47.942393-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 41.4
@@ -845,8 +845,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-30T04:10:24.751857-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n04:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 13 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 31 · 0 mm · pico 06 h\n   • Comuna 4: 26 · 0 mm · pico 07 h\n   • Comuna 11: 25 · 0 mm · pico 07 h\n   • Comuna 7: 24 · 0 mm · pico 07 h\n   • Otras 11 comunas: entre 19 y 24 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 41 km/h (sin alerta)\n🌡️ 24° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n04h ☁️ 0,0 mm · 💨 13 km/h\n05h ☁️ 0,0 mm · 💨 22 km/h\n06h ☁️ 0,0 mm · 💨 23 km/h\n07h ☁️ 0,0 mm · 💨 25 km/h\n08h 🌤️ 0,0 mm · 💨 27 km/h\n09h 🌤️ 0,0 mm · 💨 41 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-30T04:40:47.942266-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n04:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 13 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 31 · 0 mm · pico 06 h\n   • Comuna 4: 26 · 0 mm · pico 07 h\n   • Comuna 11: 25 · 0 mm · pico 07 h\n   • Comuna 7: 24 · 0 mm · pico 07 h\n   • Otras 11 comunas: entre 19 y 24 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 41 km/h (sin alerta)\n🌡️ 24° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n04h ☁️ 0,0 mm · 💨 13 km/h\n05h ☁️ 0,0 mm · 💨 22 km/h\n06h ☁️ 0,0 mm · 💨 23 km/h\n07h ☁️ 0,0 mm · 💨 25 km/h\n08h 🌤️ 0,0 mm · 💨 27 km/h\n09h 🌤️ 0,0 mm · 💨 41 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-29",
  "tg_offset": 253065134,
