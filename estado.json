@@ -792,9 +792,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230033259_Viento_Llanura_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0655_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0700_cap_es.xml": {
    "caba": false
   }
