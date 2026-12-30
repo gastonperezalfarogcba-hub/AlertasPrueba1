@@ -2586,5 +2586,38 @@
   "aviso": "fin",
   "id": "smn:tormentas",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-30T08:00:33.559248-03:00",
+  "aviso": "baja",
+  "id": "int:lluvia",
+  "fuente": "pronostico",
+  "fenomeno": "lluvia",
+  "nivel": 2,
+  "desde": "2026-12-30T08:00:00-03:00",
+  "hasta": "2026-12-30T09:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "lluvia_12h": 82.9,
+   "lluvia_1h": 8.7
+  },
+  "prob": {
+   "nivel": 0,
+   "amarillo": 0,
+   "escenarios": 122,
+   "confianza": "baja"
+  }
  }
 ]
