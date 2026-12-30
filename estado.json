@@ -554,17 +554,14 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2026-12-30T09:40:28.679915-03:00",
-  "texto": "✅ FINALIZÓ · Viento · por pronóstico\nYa no se prevén condiciones de alerta para la Ciudad."
+  "fecha": "2026-12-30T10:20:24.720119-03:00",
+  "texto": "🌤️ AVISO · Dejó de llover en la Ciudad\nLlovió desde las 03:10.\nInformación, no es una alerta."
  },
  "resumen_fecha": "2026-12-30",
  "tg_offset": 253065134,
  "lluvia": {
-  "estado": "lloviendo",
-  "seco_desde": "2026-12-29T23:10:25.436623-03:00",
-  "desde": "2026-12-30T03:10:43.826728-03:00",
-  "ultimo": "2026-12-30T09:10:26.438815-03:00",
-  "secos": 1
+  "estado": "seco",
+  "seco_desde": "2026-12-30T10:20:24.720241-03:00"
  },
  "ensambles": {
   "calculado": "2026-12-30T09:30:31.224545-03:00",
