@@ -2625,5 +2625,11 @@
   "aviso": "fin",
   "id": "int:lluvia",
   "nivel": 0
+ },
+ {
+  "fecha": "2026-12-30T09:40:28.680023-03:00",
+  "aviso": "fin",
+  "id": "int:viento",
+  "nivel": 0
  }
 ]
