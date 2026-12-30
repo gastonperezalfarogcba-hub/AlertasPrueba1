@@ -792,9 +792,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230033259_Viento_Llanura_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0637_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0655_cap_es.xml": {
    "caba": false
   },
@@ -830,7 +827,7 @@
  },
  "seguimiento": {
   "activo": true,
-  "ultimo": "2026-12-30T05:10:33.969834-03:00",
+  "ultimo": "2026-12-30T05:40:26.400978-03:00",
   "prev": {
    "lluvia_max": 0,
    "rafaga_max": 43.2
@@ -839,8 +836,8 @@
   "ausente": 0
  },
  "ultimo_envio": {
-  "fecha": "2026-12-30T05:10:33.969712-03:00",
-  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n05:10 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 22 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 31 · 0 mm · pico 06 h\n   • Comuna 4: 26 · 0 mm · pico 07 h\n   • Comuna 11: 25 · 0 mm · pico 07 h\n   • Comuna 7: 24 · 0 mm · pico 07 h\n   • Otras 11 comunas: entre 19 y 24 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 43 km/h (sin alerta)\n🌡️ 23° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n05h ☁️ 0,0 mm · 💨 22 km/h\n06h ☁️ 0,0 mm · 💨 23 km/h\n07h ☁️ 0,0 mm · 💨 25 km/h\n08h 🌤️ 0,0 mm · 💨 27 km/h\n09h 🌤️ 0,0 mm · 💨 41 km/h\n10h 🌤️ 0,0 mm · 💨 43 km/h\n\nVer la lluvia por comuna en el tablero"
+  "fecha": "2026-12-30T05:40:26.400821-03:00",
+  "texto": "📡 Seguimiento · Alerta amarilla del SMN por Tormentas (hasta hoy 08:59)\n05:40 · próximas 6 h · WRF-SMN y Open-Meteo · por comuna, aproximado\n\n🕒 Esta hora: sin lluvia significativa · ráfagas hasta 22 km/h\n🌧️ Lluvia por comuna (WRF · Open-Meteo):\n   • Comuna 8: 31 · 0 mm · pico 06 h\n   • Comuna 4: 26 · 0 mm · pico 07 h\n   • Comuna 11: 25 · 0 mm · pico 07 h\n   • Comuna 7: 24 · 0 mm · pico 07 h\n   • Otras 11 comunas: entre 19 y 24 mm (WRF-SMN)\n💨 Viento: ráfagas de hasta 43 km/h (sin alerta)\n🌡️ 23° ahora · mínima 21°\n\nHora por hora (máx. en la Ciudad):\n05h ☁️ 0,0 mm · 💨 22 km/h\n06h ☁️ 0,0 mm · 💨 23 km/h\n07h ☁️ 0,0 mm · 💨 25 km/h\n08h 🌤️ 0,0 mm · 💨 27 km/h\n09h 🌤️ 0,0 mm · 💨 41 km/h\n10h 🌤️ 0,0 mm · 💨 43 km/h\n\nVer la lluvia por comuna en el tablero"
  },
  "resumen_fecha": "2026-12-29",
  "tg_offset": 253065134,
