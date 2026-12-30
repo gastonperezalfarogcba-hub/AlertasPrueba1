@@ -2505,5 +2505,38 @@
   ],
   "max": null,
   "prob": null
+ },
+ {
+  "fecha": "2026-12-29T21:20:28.766376-03:00",
+  "aviso": "nueva",
+  "id": "int:viento",
+  "fuente": "pronostico",
+  "fenomeno": "viento",
+  "nivel": 1,
+  "desde": "2026-12-29T21:00:00-03:00",
+  "hasta": "2026-12-30T19:00:00-03:00",
+  "comunas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   12,
+   13,
+   14,
+   15
+  ],
+  "max": {
+   "viento": 28.6,
+   "rafagas": 79.2
+  },
+  "prob": {
+   "nivel": 1,
+   "amarillo": 1,
+   "escenarios": 82,
+   "confianza": "baja"
+  }
  }
 ]
