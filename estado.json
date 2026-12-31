@@ -135,9 +135,6 @@
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230210547_Viento_Patagonia_alertas_alertas_9.xml": {
    "caba": false
   },
-  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_2225_cap_es.xml": {
-   "caba": false
-  },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_2340_cap_es.xml": {
    "caba": false
   }
@@ -157,7 +154,7 @@
   "seco_desde": "2026-12-30T10:20:24.720241-03:00"
  },
  "ensambles": {
-  "calculado": "2026-12-30T20:30:44.161188-03:00",
+  "calculado": "2026-12-30T21:30:29.474500-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -178,7 +175,7 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 5,
+    "amarillo": 6,
     "naranja": 1,
     "rojo": 0,
     "escenarios": 82
@@ -297,7 +294,7 @@
    },
    "2027-01-03": {
     "lluvia": {
-     "amarillo": 0,
+     "amarillo": 1,
      "naranja": 0,
      "rojo": 0,
      "escenarios": 82
@@ -309,7 +306,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 5,
+     "amarillo": 6,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
@@ -335,7 +332,7 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 11,
+     "amarillo": 12,
      "naranja": 1,
      "rojo": 0,
      "escenarios": 82
