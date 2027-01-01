@@ -322,7 +322,7 @@
   "seco_desde": "2026-12-30T10:20:24.720241-03:00"
  },
  "ensambles": {
-  "calculado": "2027-01-01T18:30:28.342119-03:00",
+  "calculado": "2027-01-01T19:29:12.098694-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
@@ -343,8 +343,8 @@
     "escenarios": 82
    },
    "calor": {
-    "amarillo": 13,
-    "naranja": 9,
+    "amarillo": 6,
+    "naranja": 1,
     "rojo": 0,
     "escenarios": 82
    },
@@ -448,8 +448,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 6,
-     "naranja": 6,
+     "amarillo": 0,
+     "naranja": 0,
      "rojo": 0,
      "escenarios": 82
     },
@@ -474,8 +474,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 13,
-     "naranja": 9,
+     "amarillo": 6,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -500,8 +500,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 13,
-     "naranja": 9,
+     "amarillo": 6,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
@@ -526,8 +526,8 @@
      "escenarios": 82
     },
     "calor": {
-     "amarillo": 2,
-     "naranja": 2,
+     "amarillo": 1,
+     "naranja": 1,
      "rojo": 0,
      "escenarios": 82
     },
