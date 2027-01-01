@@ -152,6 +152,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101085647_Viento_Patagonia_alertas_alertas_7.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_1922_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {},
@@ -169,7 +172,7 @@
   "seco_desde": "2026-12-30T10:20:24.720241-03:00"
  },
  "ensambles": {
-  "calculado": "2027-01-01T15:30:31.429438-03:00",
+  "calculado": "2027-01-01T16:30:34.099432-03:00",
   "modelos": [
    "ecmwf_ifs025 (51)",
    "gfs_seamless (31)",
