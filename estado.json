@@ -312,8 +312,8 @@
   "activo": false
  },
  "ultimo_envio": {
-  "fecha": "2027-01-01T08:00:26.487078-03:00",
-  "texto": "🗓️ Perspectiva · próximos días\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nDomingo 03/01 · 20° / 31°\nLunes 04/01 · 23° / 32°\nMartes 05/01 · 24° / 30° · 💧 33 %\nMiércoles 06/01 · 24° / 32° · 💧 36 %\nJueves 07/01 · 21° / 31° · 💧 67 %\n   🟡 Tormentas: tormentas (probabilidad 67 %) · Toda la Ciudad\n   confianza baja\n\nVer la perspectiva en el tablero"
+  "fecha": "2027-01-01T20:00:28.558788-03:00",
+  "texto": "🗓️ Perspectiva · próximos días · actualización de la tarde\nPronóstico extendido de menor certeza. No es una alerta: sirve para anticipar.\n\nDomingo 03/01 · 21° / 30°\nLunes 04/01 · 23° / 32°\nMartes 05/01 · 23° / 31° · 💧 32 %\nMiércoles 06/01 · 23° / 30°\nJueves 07/01 · 21° / 33° · 💧 63 %\n   🟡 Tormentas: tormentas (probabilidad 63 %) · Toda la Ciudad\n   confianza baja\n\nVer la perspectiva en el tablero"
  },
  "resumen_fecha": "2027-01-01",
  "tg_offset": 253065134,
@@ -540,5 +540,5 @@
    }
   }
  },
- "resumen_turno": "2027-01-01@8"
+ "resumen_turno": "2027-01-01@20"
 }
