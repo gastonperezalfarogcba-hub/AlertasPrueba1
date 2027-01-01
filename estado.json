@@ -287,6 +287,9 @@
   },
   "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_2123_cap_es.xml": {
    "caba": false
+  },
+  "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_2132_cap_es.xml": {
+   "caba": false
   }
  },
  "eventos": {},
